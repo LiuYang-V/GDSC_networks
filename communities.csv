@@ -1,0 +1,1848 @@
+network,node,community
+sj_container,CHI-LUNG,1
+sj_container,CHIBA KO,1
+sj_container,HAKATA,1
+sj_container,INCHON,1
+sj_container,KAWASAKI KO,1
+sj_container,KOBE,1
+sj_container,KURE,1
+sj_container,MASAN,1
+sj_container,NAGOYA KO,1
+sj_container,NINGBO,1
+sj_container,OMAEZAKI KO,1
+sj_container,OSAKA,1
+sj_container,PUSAN,1
+sj_container,QINGDAO GANG,1
+sj_container,SHIMIZU KO,1
+sj_container,TAI-CHUNG KANG,1
+sj_container,TAICANG,1
+sj_container,TAN-SHUI,1
+sj_container,TIANJIN XIN GANG,1
+sj_container,TOKYO KO,1
+sj_container,ULSAN,1
+sj_container,VOSTOCHNYY,1
+sj_container,XIAMEN,1
+sj_container,YANTAI,1
+sj_container,YEOSU,1
+sj_container,YOKKAICHI,1
+sj_container,YOKOHAMA KO,1
+sj_container,BELAWAN,2
+sj_container,BUGO,2
+sj_container,CHENNAI (MADRAS),2
+sj_container,CHITTAGONG,2
+sj_container,JAKARTA,2
+sj_container,JOHOR,2
+sj_container,KAMARAJAR PORT,2
+sj_container,KUALA TANJUNG,2
+sj_container,KUANTAN NEW PORT,2
+sj_container,MUARA HARBOR,2
+sj_container,PANJANG,2
+sj_container,PORT KLANG,2
+sj_container,PULAU PINANG,2
+sj_container,PULAU SAMBU,2
+sj_container,PYEONGTAEK HANG,2
+sj_container,RANGOON,2
+sj_container,SEKUPANG,2
+sj_container,SEMARANG,2
+sj_container,SERANGOON HARBOR,2
+sj_container,SIAM SEAPORT,2
+sj_container,SINGAPORE,2
+sj_container,SURABAYA,2
+sj_container,TANJUNG PELEPAS,2
+sj_container,TAWA,2
+sj_container,VILLANUEVA,2
+sj_container,BATANGAS CITY,3
+sj_container,CAT LAI,3
+sj_container,CEBU,3
+sj_container,DA NANG,3
+sj_container,GUANGZHOU,3
+sj_container,HAI PHONG,3
+sj_container,HONG KONG,3
+sj_container,KAO-HSIUNG,3
+sj_container,KO SI CHANG TERMINAL,3
+sj_container,LAEM CHABANG,3
+sj_container,MANILA,3
+sj_container,MUI VUNG TAU,3
+sj_container,PHU MY,3
+sj_container,QINZHOU,3
+sj_container,QUI NHON,3
+sj_container,SHANGHAI,3
+sj_container,SHEKOU,3
+sj_container,SUBIC BAY,3
+sj_container,THANH HO CHI MINH,3
+sj_container,YANGPU,3
+sj_container,YANTIAN,3
+sj_container,BRISBANE,4
+sj_container,FREMANTLE,4
+sj_container,GLADSTONE,4
+sj_container,MELBOURNE,4
+sj_container,NEWCASTLE,4
+sj_container,PORT ADELAIDE,4
+sj_container,PORT KEMBLA,4
+sj_container,SYDNEY,4
+sj_container,TANJUNG SEKONG,4
+sj_container,BAYUQUAN,5
+sj_container,GAOGANG,5
+sj_container,ZHANGZHOU,5
+sj_container,HACHINOHE KO,6
+sj_container,TOMAKOMAI KO,6
+sj_other_cargo,BALIKPAPAN,1
+sj_other_cargo,BANGKOK,1
+sj_other_cargo,BANTEN,1
+sj_other_cargo,BATANGAS CITY,1
+sj_other_cargo,BELAWAN,1
+sj_other_cargo,BENOA,1
+sj_other_cargo,BINTULU PORT,1
+sj_other_cargo,BONTANG LNG TERMINAL,1
+sj_other_cargo,CAGAYAN DE ORO,1
+sj_other_cargo,CALCUTTA,1
+sj_other_cargo,CAPE CUVIER,1
+sj_other_cargo,CAT LAI,1
+sj_other_cargo,CEBU,1
+sj_other_cargo,CHENNAI (MADRAS),1
+sj_other_cargo,CHI-LUNG,1
+sj_other_cargo,CHITTAGONG,1
+sj_other_cargo,CILACAP,1
+sj_other_cargo,DAESAN HANG,1
+sj_other_cargo,DAVAO,1
+sj_other_cargo,DUMAI,1
+sj_other_cargo,EASTERN PART OF NIIGATA-KO,1
+sj_other_cargo,FANG-CHENG,1
+sj_other_cargo,GOPALPUR,1
+sj_other_cargo,GRESIK,1
+sj_other_cargo,GUANGZHOU,1
+sj_other_cargo,HAI PHONG,1
+sj_other_cargo,HALDIA PORT,1
+sj_other_cargo,HONG KONG,1
+sj_other_cargo,HUA-LIEN KANG,1
+sj_other_cargo,HUANGPU,1
+sj_other_cargo,HUANGPUXINGANG,1
+sj_other_cargo,JAKARTA,1
+sj_other_cargo,JOHOR,1
+sj_other_cargo,KAKINADA BAY,1
+sj_other_cargo,KAMARAJAR PORT,1
+sj_other_cargo,KAO-HSIUNG,1
+sj_other_cargo,KEMAMAN HARBOR,1
+sj_other_cargo,KIJANG,1
+sj_other_cargo,KO SI CHANG TERMINAL,1
+sj_other_cargo,KOCHI KO,1
+sj_other_cargo,KOTA KINABALU,1
+sj_other_cargo,KUANTAN NEW PORT,1
+sj_other_cargo,KUCHING,1
+sj_other_cargo,KURE,1
+sj_other_cargo,LAEM CHABANG,1
+sj_other_cargo,LINGKAS,1
+sj_other_cargo,LUMUT,1
+sj_other_cargo,LUTONG,1
+sj_other_cargo,MANGKASA OIL TERMINAL,1
+sj_other_cargo,MANILA,1
+sj_other_cargo,MAP TA PHUT,1
+sj_other_cargo,MERAK MAS TERMINAL,1
+sj_other_cargo,MONGLA,1
+sj_other_cargo,MUARA HARBOR,1
+sj_other_cargo,MUI VUNG TAU,1
+sj_other_cargo,ONSLOW,1
+sj_other_cargo,PALEMBANG,1
+sj_other_cargo,PANJANG,1
+sj_other_cargo,PARADIP,1
+sj_other_cargo,PHU MY,1
+sj_other_cargo,PHUKET,1
+sj_other_cargo,PORT BONYTHON,1
+sj_other_cargo,PORT KLANG,1
+sj_other_cargo,PORT PIRIE,1
+sj_other_cargo,PROBOLINGGO,1
+sj_other_cargo,PULAU PINANG,1
+sj_other_cargo,PULAU SAMBU,1
+sj_other_cargo,QUI NHON,1
+sj_other_cargo,RANGOON,1
+sj_other_cargo,RAYONG TPI TERMINAL,1
+sj_other_cargo,RIZHAO,1
+sj_other_cargo,SAPANGAR BAY,1
+sj_other_cargo,SATTAHIP,1
+sj_other_cargo,SEKUPANG,1
+sj_other_cargo,SEMARANG,1
+sj_other_cargo,SERANGOON HARBOR,1
+sj_other_cargo,SHEKOU,1
+sj_other_cargo,SI RACHA,1
+sj_other_cargo,SIAM SEAPORT,1
+sj_other_cargo,SINGAPORE,1
+sj_other_cargo,SUBIC BAY,1
+sj_other_cargo,SUNGAIGERONG,1
+sj_other_cargo,SUNGAIPAKNING,1
+sj_other_cargo,SURABAYA,1
+sj_other_cargo,TAI-CHUNG KANG,1
+sj_other_cargo,TAN-SHUI,1
+sj_other_cargo,TANJUNG BENETE,1
+sj_other_cargo,TANJUNG GEREM,1
+sj_other_cargo,TANJUNG SEKONG,1
+sj_other_cargo,TANJUNGUBAN,1
+sj_other_cargo,TAWA,1
+sj_other_cargo,TELUK BAYUR,1
+sj_other_cargo,TG. MANI,1
+sj_other_cargo,THANH HO CHI MINH,1
+sj_other_cargo,TONDA,1
+sj_other_cargo,TRINCOMALEE HARBOR,1
+sj_other_cargo,USELESS LOOP,1
+sj_other_cargo,VINH CAM RANH,1
+sj_other_cargo,VISHAKHAPATNAM,1
+sj_other_cargo,VUNG TAU,1
+sj_other_cargo,XIAMEN,1
+sj_other_cargo,ZHANGZHOU,1
+sj_other_cargo,ZHENJIANG,1
+sj_other_cargo,AMAGASAKI,2
+sj_other_cargo,AOMORI KO,2
+sj_other_cargo,ATSUMI,2
+sj_other_cargo,CHAOZHOU,2
+sj_other_cargo,CHIBA KO,2
+sj_other_cargo,FUKUYAMA,2
+sj_other_cargo,GAMAGORI KO,2
+sj_other_cargo,HABU KO,2
+sj_other_cargo,HACHINOHE KO,2
+sj_other_cargo,HAMADA KO,2
+sj_other_cargo,HANNAN KO,2
+sj_other_cargo,HIKARI,2
+sj_other_cargo,HIMEJI,2
+sj_other_cargo,HIROHATA,2
+sj_other_cargo,HIROSHIMA,2
+sj_other_cargo,HITACHI,2
+sj_other_cargo,IMABARI KO,2
+sj_other_cargo,ISHINOMAKI KO,2
+sj_other_cargo,IWAKUNI KO,2
+sj_other_cargo,KAKOGAWA,2
+sj_other_cargo,KAMAISHI KO,2
+sj_other_cargo,KANAZAWA,2
+sj_other_cargo,KANDA,2
+sj_other_cargo,KASHIMA KO,2
+sj_other_cargo,KAWASAKI KO,2
+sj_other_cargo,KINUURA KO,2
+sj_other_cargo,KISARAZU KO,2
+sj_other_cargo,KOBE,2
+sj_other_cargo,KUDAMATSU,2
+sj_other_cargo,KUSHIRO KO,2
+sj_other_cargo,MARUGAME KO,2
+sj_other_cargo,MATSUSAKA,2
+sj_other_cargo,MATSUYAMA,2
+sj_other_cargo,MIKAWA,2
+sj_other_cargo,MISHIMA-KAWANOE KO,2
+sj_other_cargo,MISUMI KO,2
+sj_other_cargo,MIZUSHIMA KO,2
+sj_other_cargo,MOJI KO,2
+sj_other_cargo,MURORAN KO,2
+sj_other_cargo,NAGOYA KO,2
+sj_other_cargo,NAHA KO,2
+sj_other_cargo,NIIGATA KO,2
+sj_other_cargo,NIIHAMA,2
+sj_other_cargo,OFUNATO,2
+sj_other_cargo,OMAEZAKI KO,2
+sj_other_cargo,ONAHAMA KO,2
+sj_other_cargo,ONOMICHI-ITOZAKI,2
+sj_other_cargo,OSAKA,2
+sj_other_cargo,OTARU KO,2
+sj_other_cargo,POHANG,2
+sj_other_cargo,SAIKI KO,2
+sj_other_cargo,SAIPAN,2
+sj_other_cargo,SAKAI-SENBOKU,2
+sj_other_cargo,SENDAI-SHIOGAMA,2
+sj_other_cargo,SHIBUSHI WAN,2
+sj_other_cargo,SHIKAMA,2
+sj_other_cargo,SHIMIZU KO,2
+sj_other_cargo,SOMA,2
+sj_other_cargo,TAGONOURA KO,2
+sj_other_cargo,TAKUMA,2
+sj_other_cargo,TOBATA,2
+sj_other_cargo,TOKUYAMA,2
+sj_other_cargo,TOKYO KO,2
+sj_other_cargo,TOMAKOMAI KO,2
+sj_other_cargo,TOWNSVILLE,2
+sj_other_cargo,VLADIVOSTOK,2
+sj_other_cargo,WAKAYAMA-SHIMOTSU KO,2
+sj_other_cargo,WEIHAI,2
+sj_other_cargo,YAHATA,2
+sj_other_cargo,YANGZHOU,2
+sj_other_cargo,YOKKAICHI,2
+sj_other_cargo,YOKOHAMA KO,2
+sj_other_cargo,YOKOSUKA KO,2
+sj_other_cargo,APRA HARBOR,3
+sj_other_cargo,BAYUQUAN,3
+sj_other_cargo,BRISBANE,3
+sj_other_cargo,BUNBURY,3
+sj_other_cargo,BURNIE,3
+sj_other_cargo,CAM PHA,3
+sj_other_cargo,CHANGSHU,3
+sj_other_cargo,CHANGZHOU,3
+sj_other_cargo,DARWIN,3
+sj_other_cargo,DE KASTRI,3
+sj_other_cargo,DEVONPORT,3
+sj_other_cargo,FREMANTLE,3
+sj_other_cargo,GEELONG,3
+sj_other_cargo,GERALDTON,3
+sj_other_cargo,GLADSTONE,3
+sj_other_cargo,HAIMEN,3
+sj_other_cargo,HAKATA,3
+sj_other_cargo,HOBART,3
+sj_other_cargo,INCHON,3
+sj_other_cargo,ISABEL,3
+sj_other_cargo,JIANGYIN,3
+sj_other_cargo,KHOLMSK,3
+sj_other_cargo,KUNSAN,3
+sj_other_cargo,LAE,3
+sj_other_cargo,LAHAD DATU,3
+sj_other_cargo,LIANYUNGANG,3
+sj_other_cargo,MACKAY,3
+sj_other_cargo,MASAN,3
+sj_other_cargo,MELBOURNE,3
+sj_other_cargo,MOKPO,3
+sj_other_cargo,NAKHODKA,3
+sj_other_cargo,NEWCASTLE,3
+sj_other_cargo,NOUMEA,3
+sj_other_cargo,PELABUHAN SANDAKAN,3
+sj_other_cargo,PELABUHAN SUNGAI UDANG,3
+sj_other_cargo,PORT ADELAIDE,3
+sj_other_cargo,PORT ALMA,3
+sj_other_cargo,PORT DALRYMPLE,3
+sj_other_cargo,PORT GILES,3
+sj_other_cargo,PORT KEMBLA,3
+sj_other_cargo,PORT LINCOLN,3
+sj_other_cargo,PORT MORESBY,3
+sj_other_cargo,PORTLAND,3
+sj_other_cargo,PYEONGTAEK HANG,3
+sj_other_cargo,QINGDAO GANG,3
+sj_other_cargo,QINHUANGDAO,3
+sj_other_cargo,RUMOI KO,3
+sj_other_cargo,SHANGHAI,3
+sj_other_cargo,SYDNEY,3
+sj_other_cargo,TIANJIN XIN GANG,3
+sj_other_cargo,TONGHAE,3
+sj_other_cargo,UGLEGORSK,3
+sj_other_cargo,ULSAN,3
+sj_other_cargo,VICTORIA,3
+sj_other_cargo,VOSTOCHNYY,3
+sj_other_cargo,WHYALLA,3
+sj_other_cargo,YANTAI,3
+sj_other_cargo,YEOSU,3
+sj_other_cargo,YURA,3
+sj_other_cargo,ZHOUSHAN,3
+sj_other_cargo,ABASHIRI KO,4
+sj_other_cargo,AIOI,4
+sj_other_cargo,BUKHTA VANINO,4
+sj_other_cargo,DAGU TANGGU,4
+sj_other_cargo,DAMPIER,4
+sj_other_cargo,DANDONG,4
+sj_other_cargo,ESPERANCE,4
+sj_other_cargo,HIBI KO,4
+sj_other_cargo,HIBIKINADA,4
+sj_other_cargo,KAGOSHIMA KO,4
+sj_other_cargo,KOKURA KO,4
+sj_other_cargo,MUTUREZIMA KO,4
+sj_other_cargo,NAGASAKI,4
+sj_other_cargo,NANTONG,4
+sj_other_cargo,NINGBO,4
+sj_other_cargo,OITA KO,4
+sj_other_cargo,PENGLAI,4
+sj_other_cargo,PORT HEDLAND,4
+sj_other_cargo,PORT WALCOTT,4
+sj_other_cargo,POS'YET,4
+sj_other_cargo,PULAU BAAI,4
+sj_other_cargo,PUSAN,4
+sj_other_cargo,QINZHOU,4
+sj_other_cargo,SAGANOSEKI KO,4
+sj_other_cargo,SAKAIDE KO,4
+sj_other_cargo,SHIMONOSEKI,4
+sj_other_cargo,SUSAKI KO,4
+sj_other_cargo,TAICANG,4
+sj_other_cargo,TANGSHAN (JINGTANG),4
+sj_other_cargo,UNO KO,4
+sj_other_cargo,VILLANUEVA,4
+sj_other_cargo,WYNDHAM,4
+sj_other_cargo,YANGPU,4
+sj_other_cargo,YATSUSHIRO KO,4
+sj_other_cargo,ZHANGJIANGANG,4
+sj_other_cargo,ZHANJIANG,4
+sj_other_cargo,AKITA-FUNAKAWA KO,5
+sj_other_cargo,BAIE UGUE,5
+sj_other_cargo,CAIRNS,5
+sj_other_cargo,DILI,5
+sj_other_cargo,FUKUI KO,5
+sj_other_cargo,HAKODATE KO,5
+sj_other_cargo,HOSOSHIMA KO,5
+sj_other_cargo,MAIZURU KO,5
+sj_other_cargo,MIIKE KO,5
+sj_other_cargo,NAOETSU KO,5
+sj_other_cargo,NORTH PULAU LAUT COAL TERMINAL,5
+sj_other_cargo,NOSHIRO KO,5
+sj_other_cargo,SAKAI KO,5
+sj_other_cargo,SHIMMINATO,5
+sj_other_cargo,STAGEN,5
+sj_other_cargo,TSUKUMI KO,5
+sj_other_cargo,TSURUGA KO,5
+sj_other_cargo,YANAI,5
+sj_other_cargo,BANG SAPHAN,6
+sj_other_cargo,CHIWAN,6
+sj_other_cargo,HON GAI,6
+sj_other_cargo,NAKAGUSUKU,6
+sj_other_cargo,SU-AO,6
+sj_other_cargo,UBE KO,6
+sj_other_cargo,BUGO,7
+sj_other_cargo,FUNABASHI,7
+sj_other_cargo,ISHIGAKI,7
+sj_other_cargo,KATSUNAN KO,7
+sj_other_cargo,WAKKANAI,7
+sj_tanker,ANYER LOR,1
+sj_tanker,APRA HARBOR,1
+sj_tanker,BALIKPAPAN,1
+sj_tanker,BANTEN,1
+sj_tanker,BELAWAN,1
+sj_tanker,BONTANG LNG TERMINAL,1
+sj_tanker,BROOME,1
+sj_tanker,CHENNAI (MADRAS),1
+sj_tanker,CHITTAGONG,1
+sj_tanker,CILACAP,1
+sj_tanker,EASTERN PART OF NIIGATA-KO,1
+sj_tanker,ESPERANCE,1
+sj_tanker,GRESIK,1
+sj_tanker,HACHINOHE KO,1
+sj_tanker,HALDIA PORT,1
+sj_tanker,HIROHATA,1
+sj_tanker,JAKARTA,1
+sj_tanker,KAMARAJAR PORT,1
+sj_tanker,KOTA KINABALU,1
+sj_tanker,KUDAMATSU,1
+sj_tanker,LALANG MARINE TERMINAL,1
+sj_tanker,MARIVELES,1
+sj_tanker,MERAK MAS TERMINAL,1
+sj_tanker,MOKPO,1
+sj_tanker,MUARA HARBOR,1
+sj_tanker,MUI VUNG TAU,1
+sj_tanker,NAGASAKI,1
+sj_tanker,NORTH PULAU LAUT COAL TERMINAL,1
+sj_tanker,PANJANG,1
+sj_tanker,PARADIP,1
+sj_tanker,PELABUHAN SUNGAI UDANG,1
+sj_tanker,PORT HEDLAND,1
+sj_tanker,PROBOLINGGO,1
+sj_tanker,QINZHOU,1
+sj_tanker,SAIPAN,1
+sj_tanker,SAPANGAR BAY,1
+sj_tanker,SHIBUSHI WAN,1
+sj_tanker,SHIMIZU KO,1
+sj_tanker,SINGAPORE,1
+sj_tanker,SOMA,1
+sj_tanker,STAGEN,1
+sj_tanker,SUNGAIPAKNING,1
+sj_tanker,TANJUNG GEREM,1
+sj_tanker,TANJUNG PELEPAS,1
+sj_tanker,TANJUNG SEKONG,1
+sj_tanker,TOMAKOMAI KO,1
+sj_tanker,TRINCOMALEE HARBOR,1
+sj_tanker,TUBAN,1
+sj_tanker,VICTORIA,1
+sj_tanker,VISHAKHAPATNAM,1
+sj_tanker,YANGPU,1
+sj_tanker,ZHANGZHOU,1
+sj_tanker,CHI-LUNG,2
+sj_tanker,CHIBA KO,2
+sj_tanker,DAMPIER,2
+sj_tanker,DARWIN,2
+sj_tanker,HANNAN KO,2
+sj_tanker,HITACHI,2
+sj_tanker,HONG KONG,2
+sj_tanker,ISHIKARI BAY NEW PORT,2
+sj_tanker,IWAKUNI KO,2
+sj_tanker,KAKINADA BAY,2
+sj_tanker,KARATSU,2
+sj_tanker,KASHIMA KO,2
+sj_tanker,KAWASAKI KO,2
+sj_tanker,KIIRE,2
+sj_tanker,KISARAZU KO,2
+sj_tanker,KOBE,2
+sj_tanker,KURE,2
+sj_tanker,MAILIAO,2
+sj_tanker,MATSUSAKA,2
+sj_tanker,MEGA,2
+sj_tanker,MITSUKOJIMA,2
+sj_tanker,MIZUSHIMA KO,2
+sj_tanker,MOJI KO,2
+sj_tanker,NAGOYA KO,2
+sj_tanker,NAOETSU KO,2
+sj_tanker,OITA KO,2
+sj_tanker,OMAEZAKI KO,2
+sj_tanker,ONAHAMA KO,2
+sj_tanker,PUSAN,2
+sj_tanker,PYEONGTAEK HANG,2
+sj_tanker,QINGDAO GANG,2
+sj_tanker,SAKAI-SENBOKU,2
+sj_tanker,SAKAIDE KO,2
+sj_tanker,SENDAI-SHIOGAMA,2
+sj_tanker,SHEKOU,2
+sj_tanker,TAI-CHUNG KANG,2
+sj_tanker,TAN-SHUI,2
+sj_tanker,TIANJIN XIN GANG,2
+sj_tanker,TOBATA,2
+sj_tanker,TOKUYAMA,2
+sj_tanker,TONDA,2
+sj_tanker,TSUKUMI KO,2
+sj_tanker,WAKAMATSU KO,2
+sj_tanker,WAKAYAMA-SHIMOTSU KO,2
+sj_tanker,XIUYU,2
+sj_tanker,YANAI,2
+sj_tanker,YEOSU,2
+sj_tanker,YOKKAICHI,2
+sj_tanker,YOKOHAMA KO,2
+sj_tanker,YOKOSUKA KO,2
+sj_tanker,BANGKOK,3
+sj_tanker,BASUO,3
+sj_tanker,BATANGAS CITY,3
+sj_tanker,BEIHAI,3
+sj_tanker,BINTULU PORT,3
+sj_tanker,BITUNG,3
+sj_tanker,CAT LAI,3
+sj_tanker,DUMAI,3
+sj_tanker,FANG-CHENG,3
+sj_tanker,JIMENEZ,3
+sj_tanker,JOHOR,3
+sj_tanker,KAO-HSIUNG,3
+sj_tanker,KIRTEH OIL TERMINAL,3
+sj_tanker,KO SI CHANG TERMINAL,3
+sj_tanker,KUALA TANJUNG,3
+sj_tanker,KUANTAN NEW PORT,3
+sj_tanker,KUNSAN,3
+sj_tanker,LAHAD DATU,3
+sj_tanker,LUMUT,3
+sj_tanker,MANILA,3
+sj_tanker,MAP TA PHUT,3
+sj_tanker,NOUMEA,3
+sj_tanker,ONOMICHI-ITOZAKI,3
+sj_tanker,PHU MY,3
+sj_tanker,PORT KLANG,3
+sj_tanker,PULAU PINANG,3
+sj_tanker,RAYONG TPI TERMINAL,3
+sj_tanker,SAGANOSEKI KO,3
+sj_tanker,SATTAHIP,3
+sj_tanker,SERANGOON HARBOR,3
+sj_tanker,SHUI DONG,3
+sj_tanker,SI RACHA TERMINAL,3
+sj_tanker,SURIGAO CITY,3
+sj_tanker,TANJUNGUBAN,3
+sj_tanker,UNO KO,3
+sj_tanker,VILLANUEVA,3
+sj_tanker,VUNG TAU,3
+sj_tanker,ZAMBOANGA,3
+sj_tanker,BAYUQUAN,4
+sj_tanker,CHANGSHU,4
+sj_tanker,CHANGZHOU,4
+sj_tanker,DAESAN HANG,4
+sj_tanker,DAGU TANGGU,4
+sj_tanker,GAOGANG,4
+sj_tanker,HIBI KO,4
+sj_tanker,HON GAI,4
+sj_tanker,HUANGPUXINGANG,4
+sj_tanker,HUIZHOU,4
+sj_tanker,INCHON,4
+sj_tanker,JINZHOU WAN,4
+sj_tanker,KEMAMAN HARBOR,4
+sj_tanker,LIANYUNGANG,4
+sj_tanker,MATSUYAMA,4
+sj_tanker,MELAKA,4
+sj_tanker,MINAMATA KO,4
+sj_tanker,MUTUREZIMA KO,4
+sj_tanker,NIIGATA KO,4
+sj_tanker,NINGBO,4
+sj_tanker,OSAKA,4
+sj_tanker,OTARU KO,4
+sj_tanker,PULAU SAMBU,4
+sj_tanker,RIZHAO,4
+sj_tanker,SHANGHAI,4
+sj_tanker,SIAM SEAPORT,4
+sj_tanker,SLAVYANKA,4
+sj_tanker,SUBIC BAY,4
+sj_tanker,SURABAYA,4
+sj_tanker,TONGHAE,4
+sj_tanker,ULSAN,4
+sj_tanker,VLADIVOSTOK,4
+sj_tanker,ZHANGJIANGANG,4
+sj_tanker,ZHAPU,4
+sj_tanker,ZHEN HAI,4
+sj_tanker,ZHOUSHAN,4
+sj_tanker,BRISBANE,5
+sj_tanker,CAIRNS,5
+sj_tanker,DAI HANG,5
+sj_tanker,DALIAN,5
+sj_tanker,FREMANTLE,5
+sj_tanker,GEELONG,5
+sj_tanker,GLADSTONE,5
+sj_tanker,HOBART,5
+sj_tanker,KIKUMA KO,5
+sj_tanker,LONGKOU GANG,5
+sj_tanker,MACKAY,5
+sj_tanker,MELBOURNE,5
+sj_tanker,NAKHODKA,5
+sj_tanker,NAMIKATA,5
+sj_tanker,NEWCASTLE,5
+sj_tanker,PORT ADELAIDE,5
+sj_tanker,PORT ALMA,5
+sj_tanker,PORT BONYTHON,5
+sj_tanker,PORT KEMBLA,5
+sj_tanker,PORT LINCOLN,5
+sj_tanker,PORT MORESBY,5
+sj_tanker,PORT PIRIE,5
+sj_tanker,SYDNEY,5
+sj_tanker,TOWNSVILLE,5
+sj_tanker,VOSTOCHNYY,5
+sj_tanker,GINGOOG,6
+sj_tanker,PELABUHAN SANDAKAN,6
+sa_container,BRISBANE,1
+sa_container,ESPERANCE,1
+sa_container,FREMANTLE,1
+sa_container,GLADSTONE,1
+sa_container,JAKARTA,1
+sa_container,KAMARAJAR PORT,1
+sa_container,LAE,1
+sa_container,LAEM CHABANG,1
+sa_container,MADANG,1
+sa_container,MELBOURNE,1
+sa_container,NEWCASTLE,1
+sa_container,NOUMEA,1
+sa_container,PORT ADELAIDE,1
+sa_container,PORT DALRYMPLE,1
+sa_container,PORT KEMBLA,1
+sa_container,PORT MORESBY,1
+sa_container,RABAUL,1
+sa_container,SEMARANG,1
+sa_container,SURABAYA,1
+sa_container,SYDNEY,1
+sa_container,TANJUNG PELEPAS,1
+sa_container,TOWNSVILLE,1
+sa_container,VISHAKHAPATNAM,1
+sa_container,BELAWAN,2
+sa_container,CHI-LUNG,2
+sa_container,CHITTAGONG,2
+sa_container,DAMPIER,2
+sa_container,DARWIN,2
+sa_container,DAVAO,2
+sa_container,DILI,2
+sa_container,GENERAL SANTOS,2
+sa_container,HUANGPUXINGANG,2
+sa_container,JOHOR,2
+sa_container,KAMPONG SAOM,2
+sa_container,KO SI CHANG TERMINAL,2
+sa_container,MELAKA,2
+sa_container,NAGASAKI,2
+sa_container,PORT HEDLAND,2
+sa_container,PORT NORO,2
+sa_container,PULAU PINANG,2
+sa_container,PULAU SAMBU,2
+sa_container,SEKUPANG,2
+sa_container,SIAM SEAPORT,2
+sa_container,SINGAPORE,2
+sa_container,TANJUNG SEKONG,2
+sa_container,CAT LAI,3
+sa_container,DA NANG,3
+sa_container,GUANGZHOU,3
+sa_container,HONG KONG,3
+sa_container,INCHON,3
+sa_container,KAO-HSIUNG,3
+sa_container,MANILA,3
+sa_container,MUI VUNG TAU,3
+sa_container,NINGBO,3
+sa_container,PORT KLANG,3
+sa_container,PUSAN,3
+sa_container,QINGDAO GANG,3
+sa_container,QINZHOU,3
+sa_container,RIZHAO,3
+sa_container,SHEKOU,3
+sa_container,TAN-SHUI,3
+sa_container,TIANJIN XIN GANG,3
+sa_container,VOSTOCHNYY,3
+sa_container,XIAMEN,3
+sa_container,YANTIAN,3
+sa_container,YEOSU,3
+sa_container,KOBE,4
+sa_container,NAGOYA KO,4
+sa_container,OSAKA,4
+sa_container,PHU MY,4
+sa_container,SHANGHAI,4
+sa_container,TOKYO KO,4
+sa_container,YOKKAICHI,4
+sa_container,YOKOHAMA KO,4
+sa_container,ZHANGZHOU,4
+sa_container,ZHOUSHAN,4
+sa_other_cargo,BALIKPAPAN,1
+sa_other_cargo,BANTEN,1
+sa_other_cargo,BATANGAS CITY,1
+sa_other_cargo,BEIHAI,1
+sa_other_cargo,BELAWAN,1
+sa_other_cargo,BINTULU PORT,1
+sa_other_cargo,BROOME,1
+sa_other_cargo,CALCUTTA,1
+sa_other_cargo,CAPE CUVIER,1
+sa_other_cargo,CHENNAI (MADRAS),1
+sa_other_cargo,CHI-LUNG,1
+sa_other_cargo,CHITTAGONG,1
+sa_other_cargo,CHIWAN,1
+sa_other_cargo,CILACAP,1
+sa_other_cargo,DAMPIER,1
+sa_other_cargo,DARWIN,1
+sa_other_cargo,DAVAO,1
+sa_other_cargo,DILI,1
+sa_other_cargo,DUMAI,1
+sa_other_cargo,ESPERANCE,1
+sa_other_cargo,FREMANTLE,1
+sa_other_cargo,GERALDTON,1
+sa_other_cargo,GOPALPUR,1
+sa_other_cargo,GRESIK,1
+sa_other_cargo,HALDIA PORT,1
+sa_other_cargo,HIBIKINADA,1
+sa_other_cargo,HON GAI,1
+sa_other_cargo,HONG KONG,1
+sa_other_cargo,HUANGPU,1
+sa_other_cargo,ILIGAN,1
+sa_other_cargo,JAKARTA,1
+sa_other_cargo,JOHOR,1
+sa_other_cargo,KAKINADA BAY,1
+sa_other_cargo,KAMARAJAR PORT,1
+sa_other_cargo,KEMAMAN HARBOR,1
+sa_other_cargo,KIJANG,1
+sa_other_cargo,KUALA TANJUNG,1
+sa_other_cargo,KUANTAN NEW PORT,1
+sa_other_cargo,LONGKOU GANG,1
+sa_other_cargo,LUMUT,1
+sa_other_cargo,MAP TA PHUT,1
+sa_other_cargo,MERAK MAS TERMINAL,1
+sa_other_cargo,MIIKE KO,1
+sa_other_cargo,MONGLA,1
+sa_other_cargo,MUARA HARBOR,1
+sa_other_cargo,NGHE TINH,1
+sa_other_cargo,ONSLOW,1
+sa_other_cargo,PALEMBANG,1
+sa_other_cargo,PANJANG,1
+sa_other_cargo,PARADIP,1
+sa_other_cargo,PENGLAI,1
+sa_other_cargo,PHUKET,1
+sa_other_cargo,PORT BONYTHON,1
+sa_other_cargo,PORT DICKSON,1
+sa_other_cargo,PORT KLANG,1
+sa_other_cargo,PORT MORESBY,1
+sa_other_cargo,PORT PIRIE,1
+sa_other_cargo,PROBOLINGGO,1
+sa_other_cargo,PULAU BAAI,1
+sa_other_cargo,PULAU PINANG,1
+sa_other_cargo,PULAU SAMBU,1
+sa_other_cargo,QINZHOU,1
+sa_other_cargo,QUANZHOU,1
+sa_other_cargo,QUI NHON,1
+sa_other_cargo,RANGOON,1
+sa_other_cargo,SEKUPANG,1
+sa_other_cargo,SEMARANG,1
+sa_other_cargo,SERANGOON HARBOR,1
+sa_other_cargo,SERUI,1
+sa_other_cargo,SINGAPORE,1
+sa_other_cargo,SU-AO,1
+sa_other_cargo,SUBIC BAY,1
+sa_other_cargo,SUNGAIPAKNING,1
+sa_other_cargo,SURABAYA,1
+sa_other_cargo,TANJUNG BENETE,1
+sa_other_cargo,TANJUNG PELEPAS,1
+sa_other_cargo,TANJUNG SEKONG,1
+sa_other_cargo,TANJUNGUBAN,1
+sa_other_cargo,TELUK BAYUR,1
+sa_other_cargo,TRINCOMALEE HARBOR,1
+sa_other_cargo,UBE KO,1
+sa_other_cargo,UJUNG PANDANG,1
+sa_other_cargo,USELESS LOOP,1
+sa_other_cargo,VISHAKHAPATNAM,1
+sa_other_cargo,WEIPA,1
+sa_other_cargo,WYNDHAM,1
+sa_other_cargo,XIUYU,1
+sa_other_cargo,YANGPU,1
+sa_other_cargo,ZHANJIANG,1
+sa_other_cargo,AMAGASAKI,2
+sa_other_cargo,APRA HARBOR,2
+sa_other_cargo,BUKHTA VANINO,2
+sa_other_cargo,CHIBA KO,2
+sa_other_cargo,DALIAN,2
+sa_other_cargo,DE KASTRI,2
+sa_other_cargo,FUKUYAMA,2
+sa_other_cargo,GAMAGORI KO,2
+sa_other_cargo,HABU KO,2
+sa_other_cargo,HANNAN KO,2
+sa_other_cargo,HIROSHIMA,2
+sa_other_cargo,HITACHI,2
+sa_other_cargo,HUANGPUXINGANG,2
+sa_other_cargo,INCHON,2
+sa_other_cargo,IWAKUNI KO,2
+sa_other_cargo,KAKOGAWA,2
+sa_other_cargo,KANDA,2
+sa_other_cargo,KAWASAKI KO,2
+sa_other_cargo,KISARAZU KO,2
+sa_other_cargo,KOBE,2
+sa_other_cargo,KUNSAN,2
+sa_other_cargo,KURE,2
+sa_other_cargo,LIANYUNGANG,2
+sa_other_cargo,MASAN,2
+sa_other_cargo,MATSUSAKA,2
+sa_other_cargo,MATSUYAMA,2
+sa_other_cargo,MIKAWA,2
+sa_other_cargo,MIZUSHIMA KO,2
+sa_other_cargo,MOKPO,2
+sa_other_cargo,NAGOYA KO,2
+sa_other_cargo,NANTONG,2
+sa_other_cargo,NAOETSU KO,2
+sa_other_cargo,OMAEZAKI KO,2
+sa_other_cargo,ONOMICHI-ITOZAKI,2
+sa_other_cargo,POHANG,2
+sa_other_cargo,PORT HEDLAND,2
+sa_other_cargo,PUSAN,2
+sa_other_cargo,PYEONGTAEK HANG,2
+sa_other_cargo,QINGDAO GANG,2
+sa_other_cargo,SAKAI-SENBOKU,2
+sa_other_cargo,SHANGHAI,2
+sa_other_cargo,TAICANG,2
+sa_other_cargo,TAN-SHUI,2
+sa_other_cargo,TG. SORONG,2
+sa_other_cargo,TIANJIN XIN GANG,2
+sa_other_cargo,TOKYO KO,2
+sa_other_cargo,TONGHAE,2
+sa_other_cargo,ULSAN,2
+sa_other_cargo,VILLANUEVA,2
+sa_other_cargo,VLADIVOSTOK,2
+sa_other_cargo,XIAMEN,2
+sa_other_cargo,YEOSU,2
+sa_other_cargo,YOKKAICHI,2
+sa_other_cargo,YOKOHAMA KO,2
+sa_other_cargo,YOKOSUKA KO,2
+sa_other_cargo,ZHANGZHOU,2
+sa_other_cargo,ZHENJIANG,2
+sa_other_cargo,ALBANY,3
+sa_other_cargo,ANYER LOR,3
+sa_other_cargo,ARDROSSAN,3
+sa_other_cargo,BONTANG LNG TERMINAL,3
+sa_other_cargo,BRISBANE,3
+sa_other_cargo,BUNBURY,3
+sa_other_cargo,BURNIE,3
+sa_other_cargo,CAIRNS,3
+sa_other_cargo,CAM PHA,3
+sa_other_cargo,DEVONPORT,3
+sa_other_cargo,EDEN,3
+sa_other_cargo,GEELONG,3
+sa_other_cargo,GLADSTONE,3
+sa_other_cargo,GUANGZHOU,3
+sa_other_cargo,HAIMEN,3
+sa_other_cargo,HAY POINT,3
+sa_other_cargo,HOBART,3
+sa_other_cargo,HUA-LIEN KANG,3
+sa_other_cargo,ILOILO,3
+sa_other_cargo,ISABEL,3
+sa_other_cargo,JORDAN,3
+sa_other_cargo,KAO-HSIUNG,3
+sa_other_cargo,KUSHIRO KO,3
+sa_other_cargo,LAE,3
+sa_other_cargo,MACKAY,3
+sa_other_cargo,MAILIAO,3
+sa_other_cargo,MANILA,3
+sa_other_cargo,MARIVELES,3
+sa_other_cargo,MASINLOC,3
+sa_other_cargo,MELBOURNE,3
+sa_other_cargo,MOJI KO,3
+sa_other_cargo,NAGASAKI,3
+sa_other_cargo,NEWCASTLE,3
+sa_other_cargo,NOUMEA,3
+sa_other_cargo,PORT ADELAIDE,3
+sa_other_cargo,PORT ALMA,3
+sa_other_cargo,PORT DALRYMPLE,3
+sa_other_cargo,PORT GILES,3
+sa_other_cargo,PORT KEMBLA,3
+sa_other_cargo,PORT LATTA,3
+sa_other_cargo,PORT LINCOLN,3
+sa_other_cargo,PORTLAND,3
+sa_other_cargo,QINHUANGDAO,3
+sa_other_cargo,SAIPAN,3
+sa_other_cargo,SHEKOU,3
+sa_other_cargo,SYDNEY,3
+sa_other_cargo,TACHIBANA,3
+sa_other_cargo,TAI-CHUNG KANG,3
+sa_other_cargo,TANJUNG GEREM,3
+sa_other_cargo,THEVENARD,3
+sa_other_cargo,TOWNSVILLE,3
+sa_other_cargo,WALLAROO,3
+sa_other_cargo,WEIHAI,3
+sa_other_cargo,WESTERN PORT,3
+sa_other_cargo,WHYALLA,3
+sa_other_cargo,YANTIAN,3
+sa_other_cargo,YURA,3
+sa_other_cargo,AKITA-FUNAKAWA KO,4
+sa_other_cargo,BAYUQUAN,4
+sa_other_cargo,BUKHTA GAYDAMAK,4
+sa_other_cargo,CHANGSHU,4
+sa_other_cargo,CHANGZHOU,4
+sa_other_cargo,CHAOZHOU,4
+sa_other_cargo,DAESAN HANG,4
+sa_other_cargo,GAOGANG,4
+sa_other_cargo,HACHINOHE KO,4
+sa_other_cargo,HAKATA,4
+sa_other_cargo,HAKODATE KO,4
+sa_other_cargo,HIBI KO,4
+sa_other_cargo,HIMEJI,4
+sa_other_cargo,HIROHATA,4
+sa_other_cargo,IMABARI KO,4
+sa_other_cargo,ISHINOMAKI KO,4
+sa_other_cargo,JIANGYIN,4
+sa_other_cargo,KAGOSHIMA KO,4
+sa_other_cargo,KAMAISHI KO,4
+sa_other_cargo,KASHIMA KO,4
+sa_other_cargo,KINUURA KO,4
+sa_other_cargo,MUTUREZIMA KO,4
+sa_other_cargo,NAKHODKA,4
+sa_other_cargo,NIIHAMA,4
+sa_other_cargo,NINGBO,4
+sa_other_cargo,OITA KO,4
+sa_other_cargo,ONAHAMA KO,4
+sa_other_cargo,OSAKA,4
+sa_other_cargo,OTARU KO,4
+sa_other_cargo,PORT WALCOTT,4
+sa_other_cargo,POS'YET,4
+sa_other_cargo,RIZHAO,4
+sa_other_cargo,SAGANOSEKI KO,4
+sa_other_cargo,SAIKI KO,4
+sa_other_cargo,SAKAIDE KO,4
+sa_other_cargo,SHIBUSHI WAN,4
+sa_other_cargo,SHIKAMA,4
+sa_other_cargo,SHIMMINATO,4
+sa_other_cargo,SUSAKI KO,4
+sa_other_cargo,TANGSHAN (JINGTANG),4
+sa_other_cargo,TOBATA,4
+sa_other_cargo,TOKACHI,4
+sa_other_cargo,TOKUYAMA,4
+sa_other_cargo,TOMAKOMAI KO,4
+sa_other_cargo,TONDA,4
+sa_other_cargo,TSUKUMI KO,4
+sa_other_cargo,UNO KO,4
+sa_other_cargo,VOSTOCHNYY,4
+sa_other_cargo,WAKAMATSU KO,4
+sa_other_cargo,WAKAYAMA-SHIMOTSU KO,4
+sa_other_cargo,YAHATA,4
+sa_other_cargo,YANTAI,4
+sa_other_cargo,YATSUSHIRO KO,4
+sa_other_cargo,ZHANGJIANGANG,4
+sa_other_cargo,ZHOUSHAN,4
+sa_other_cargo,BANG SAPHAN,5
+sa_other_cargo,BANGKOK,5
+sa_other_cargo,BASUO,5
+sa_other_cargo,CAT LAI,5
+sa_other_cargo,CEBU,5
+sa_other_cargo,DAGU TANGGU,5
+sa_other_cargo,DANDONG,5
+sa_other_cargo,FANG-CHENG,5
+sa_other_cargo,HAI PHONG,5
+sa_other_cargo,HULUDAO GANG,5
+sa_other_cargo,JINZHOU WAN,5
+sa_other_cargo,KATSUNAN KO,5
+sa_other_cargo,KHANOM,5
+sa_other_cargo,KO SI CHANG TERMINAL,5
+sa_other_cargo,KOTA KINABALU,5
+sa_other_cargo,KUCHING,5
+sa_other_cargo,LAEM CHABANG,5
+sa_other_cargo,LAHAD DATU,5
+sa_other_cargo,MUI VUNG TAU,5
+sa_other_cargo,PHU MY,5
+sa_other_cargo,SATTAHIP,5
+sa_other_cargo,SI RACHA,5
+sa_other_cargo,SI RACHA TERMINAL,5
+sa_other_cargo,SIAM SEAPORT,5
+sa_other_cargo,TAWA,5
+sa_other_cargo,THANH HO CHI MINH,5
+sa_other_cargo,TOLEDO,5
+sa_other_cargo,VICTORIA,5
+sa_other_cargo,VUNG TAU,5
+sa_other_cargo,YANGZHOU,5
+sa_other_cargo,ZAMBOANGA,5
+sa_other_cargo,MISHIMA-KAWANOE KO,6
+sa_other_cargo,MUKHO,6
+sa_other_cargo,SHIMIZU KO,6
+sa_tanker,ALBANY,1
+sa_tanker,ANYER LOR,1
+sa_tanker,APRA HARBOR,1
+sa_tanker,BANTEN,1
+sa_tanker,BEIHAI,1
+sa_tanker,BELAWAN,1
+sa_tanker,BENOA,1
+sa_tanker,CAT LAI,1
+sa_tanker,CHENNAI (MADRAS),1
+sa_tanker,CHITTAGONG,1
+sa_tanker,CHIWAN,1
+sa_tanker,DAI HANG,1
+sa_tanker,DUMAI,1
+sa_tanker,ESPERANCE,1
+sa_tanker,FLYING FISH COVE,1
+sa_tanker,GRESIK,1
+sa_tanker,HON GAI,1
+sa_tanker,JAKARTA,1
+sa_tanker,JIANGYIN,1
+sa_tanker,JOHOR,1
+sa_tanker,KAKINADA BAY,1
+sa_tanker,KAMARAJAR PORT,1
+sa_tanker,KANOKAWA KO,1
+sa_tanker,KEMAMAN HARBOR,1
+sa_tanker,KIRTEH OIL TERMINAL,1
+sa_tanker,KO SI CHANG TERMINAL,1
+sa_tanker,KOTA BARU,1
+sa_tanker,KUALA TANJUNG,1
+sa_tanker,KUANTAN NEW PORT,1
+sa_tanker,LAEM CHABANG,1
+sa_tanker,LAWI LAWI OIL TERMINAL,1
+sa_tanker,MAP TA PHUT,1
+sa_tanker,MARIVELES,1
+sa_tanker,MEGA,1
+sa_tanker,MELAKA,1
+sa_tanker,MERAK MAS TERMINAL,1
+sa_tanker,MITSUKOJIMA,1
+sa_tanker,NANTONG,1
+sa_tanker,PANJANG,1
+sa_tanker,PARADIP,1
+sa_tanker,PETCHBURI TERMINAL,1
+sa_tanker,POINT MURAT,1
+sa_tanker,PORT ALMA,1
+sa_tanker,PORT DALRYMPLE,1
+sa_tanker,PORT KLANG,1
+sa_tanker,PULAU PINANG,1
+sa_tanker,SAIPAN,1
+sa_tanker,SHUI DONG,1
+sa_tanker,SI RACHA TERMINAL,1
+sa_tanker,SIAM SEAPORT,1
+sa_tanker,SINGAPORE,1
+sa_tanker,SURABAYA,1
+sa_tanker,TANJUNG PELEPAS,1
+sa_tanker,TANJUNG SEKONG,1
+sa_tanker,TANJUNGUBAN,1
+sa_tanker,TRINCOMALEE HARBOR,1
+sa_tanker,TUBAN,1
+sa_tanker,UNO KO,1
+sa_tanker,VICTORIA,1
+sa_tanker,VISHAKHAPATNAM,1
+sa_tanker,WEIPA,1
+sa_tanker,ZHANGZHOU,1
+sa_tanker,ZHAPU,1
+sa_tanker,BATANGAS CITY,2
+sa_tanker,BUGO,2
+sa_tanker,CAGAYAN DE ORO,2
+sa_tanker,CEBU,2
+sa_tanker,CHANGSHU,2
+sa_tanker,CHANGZHOU,2
+sa_tanker,CHIBA KO,2
+sa_tanker,DAESAN HANG,2
+sa_tanker,DAGU TANGGU,2
+sa_tanker,GUANGZHOU,2
+sa_tanker,HIBI KO,2
+sa_tanker,HONG KONG,2
+sa_tanker,HUANGPUXINGANG,2
+sa_tanker,HUIZHOU,2
+sa_tanker,INCHON,2
+sa_tanker,IWAKUNI KO,2
+sa_tanker,JINZHOU WAN,2
+sa_tanker,KAO-HSIUNG,2
+sa_tanker,KIKUMA KO,2
+sa_tanker,KIN WAN,2
+sa_tanker,KOBE,2
+sa_tanker,KUNSAN,2
+sa_tanker,LIANYUNGANG,2
+sa_tanker,LONGKOU GANG,2
+sa_tanker,MAILIAO,2
+sa_tanker,MANILA,2
+sa_tanker,MILNER BAY,2
+sa_tanker,MIZUSHIMA KO,2
+sa_tanker,MUI VUNG TAU,2
+sa_tanker,MUTUREZIMA KO,2
+sa_tanker,NAGASAKI,2
+sa_tanker,NAKHODKA,2
+sa_tanker,NAMIKATA,2
+sa_tanker,NINGBO,2
+sa_tanker,OITA KO,2
+sa_tanker,ONAHAMA KO,2
+sa_tanker,OSAKA,2
+sa_tanker,PUSAN,2
+sa_tanker,PYEONGTAEK HANG,2
+sa_tanker,QINGDAO GANG,2
+sa_tanker,QINZHOU,2
+sa_tanker,RIZHAO,2
+sa_tanker,SAGANOSEKI KO,2
+sa_tanker,SAKAIDE KO,2
+sa_tanker,SENDAI-SHIOGAMA,2
+sa_tanker,SHANGHAI,2
+sa_tanker,SLAVYANKA,2
+sa_tanker,SUBIC BAY,2
+sa_tanker,TAI-CHUNG KANG,2
+sa_tanker,TAKUMA,2
+sa_tanker,TIANJIN XIN GANG,2
+sa_tanker,TOKUYAMA,2
+sa_tanker,ULSAN,2
+sa_tanker,VOSTOCHNYY,2
+sa_tanker,YANGPU,2
+sa_tanker,YEOSU,2
+sa_tanker,YOKKAICHI,2
+sa_tanker,YOKOSUKA KO,2
+sa_tanker,ZHANGJIANGANG,2
+sa_tanker,ZHEN HAI,2
+sa_tanker,ZHOUSHAN,2
+sa_tanker,BITUNG,3
+sa_tanker,BRISBANE,3
+sa_tanker,BURNIE,3
+sa_tanker,CAIRNS,3
+sa_tanker,CILACAP,3
+sa_tanker,DEVONPORT,3
+sa_tanker,FREMANTLE,3
+sa_tanker,GEELONG,3
+sa_tanker,GLADSTONE,3
+sa_tanker,HOBART,3
+sa_tanker,KOTA KINABALU,3
+sa_tanker,KUMUL,3
+sa_tanker,MACKAY,3
+sa_tanker,MELBOURNE,3
+sa_tanker,MOURILYAN HARBOUR,3
+sa_tanker,NEWCASTLE,3
+sa_tanker,NISHIHARA,3
+sa_tanker,NOUMEA,3
+sa_tanker,PELABUHAN SUNGAI UDANG,3
+sa_tanker,PORT ADELAIDE,3
+sa_tanker,PORT BONYTHON,3
+sa_tanker,PORT KEMBLA,3
+sa_tanker,PORT LINCOLN,3
+sa_tanker,PORT MORESBY,3
+sa_tanker,PORT PIRIE,3
+sa_tanker,PORT VILA,3
+sa_tanker,PULAU SAMBU,3
+sa_tanker,RAYONG TPI TERMINAL,3
+sa_tanker,SAPANGAR BAY,3
+sa_tanker,SATTAHIP,3
+sa_tanker,SYDNEY,3
+sa_tanker,TOWNSVILLE,3
+sa_tanker,WESTERN PORT,3
+sa_tanker,XIUYU,3
+sa_tanker,BONTANG LNG TERMINAL,4
+sa_tanker,BROOME,4
+sa_tanker,BUNBURY,4
+sa_tanker,DALIAN,4
+sa_tanker,DAMPIER,4
+sa_tanker,DARWIN,4
+sa_tanker,EASTERN PART OF NIIGATA-KO,4
+sa_tanker,GERALDTON,4
+sa_tanker,GOVE,4
+sa_tanker,HANNAN KO,4
+sa_tanker,HITACHI,4
+sa_tanker,ISHIKARI BAY NEW PORT,4
+sa_tanker,KASHIMA KO,4
+sa_tanker,KAWASAKI KO,4
+sa_tanker,KISARAZU KO,4
+sa_tanker,MOKPO,4
+sa_tanker,MUARA HARBOR,4
+sa_tanker,NAOETSU KO,4
+sa_tanker,PORT HEDLAND,4
+sa_tanker,SAKAI-SENBOKU,4
+sa_tanker,SASEBO,4
+sa_tanker,SERANGOON HARBOR,4
+sa_tanker,SHEKOU,4
+sa_tanker,SHIMIZU KO,4
+sa_tanker,TANJUNG GEREM,4
+sa_tanker,TOBATA,4
+sa_tanker,WAKAMATSU KO,4
+sa_tanker,WAKAYAMA-SHIMOTSU KO,4
+sa_tanker,WYNDHAM,4
+sa_tanker,YANAI,4
+sa_tanker,YOKOHAMA KO,4
+sa_tanker,ALOTOA,5
+sa_tanker,BIALLA,5
+sa_tanker,HONIARA,5
+sa_tanker,LAE,5
+sa_tanker,LUGANVILLE,5
+sa_tanker,MADANG,5
+sa_tanker,ORO BAY,5
+sa_tanker,PORT NORO,5
+sa_tanker,RABAUL,5
+sa_tanker,BALIKPAPAN,6
+sa_tanker,BINTULU PORT,6
+sa_tanker,DAVAO,6
+sa_tanker,PHU MY,6
+sa_tanker,DONGSHAN,7
+sa_tanker,XIAMEN,7
+sj_all,ABASHIRI KO,1
+sj_all,AIOI,1
+sj_all,AMAGASAKI,1
+sj_all,ATSUMI,1
+sj_all,BAYUQUAN,1
+sj_all,BUKHTA VANINO,1
+sj_all,CHANGSHU,1
+sj_all,CHANGZHOU,1
+sj_all,CHAOZHOU,1
+sj_all,CHI-LUNG,1
+sj_all,CHIBA KO,1
+sj_all,DAESAN HANG,1
+sj_all,DAGU TANGGU,1
+sj_all,DANDONG,1
+sj_all,DARWIN,1
+sj_all,DE KASTRI,1
+sj_all,EASTERN PART OF NIIGATA-KO,1
+sj_all,FUKUYAMA,1
+sj_all,FUNABASHI,1
+sj_all,GAMAGORI KO,1
+sj_all,GAOGANG,1
+sj_all,HABU KO,1
+sj_all,HAKATA,1
+sj_all,HAMADA KO,1
+sj_all,HANNAN KO,1
+sj_all,HIBI KO,1
+sj_all,HIBIKINADA,1
+sj_all,HIKARI,1
+sj_all,HIMEJI,1
+sj_all,HIROHATA,1
+sj_all,HIROSHIMA,1
+sj_all,HITACHI,1
+sj_all,INCHON,1
+sj_all,ISHIKARI BAY NEW PORT,1
+sj_all,ISHINOMAKI KO,1
+sj_all,IWAKUNI KO,1
+sj_all,JIANGYIN,1
+sj_all,JINZHOU WAN,1
+sj_all,KAGOSHIMA KO,1
+sj_all,KAKOGAWA,1
+sj_all,KANAZAWA,1
+sj_all,KANDA,1
+sj_all,KARATSU,1
+sj_all,KASHIMA KO,1
+sj_all,KATSUNAN KO,1
+sj_all,KAWASAKI KO,1
+sj_all,KIIRE,1
+sj_all,KINUURA KO,1
+sj_all,KISARAZU KO,1
+sj_all,KOBE,1
+sj_all,KOKURA KO,1
+sj_all,KUDAMATSU,1
+sj_all,KUNSAN,1
+sj_all,KURE,1
+sj_all,LIANYUNGANG,1
+sj_all,MARUGAME KO,1
+sj_all,MASAN,1
+sj_all,MATSUSAKA,1
+sj_all,MATSUYAMA,1
+sj_all,MELAKA,1
+sj_all,MIIKE KO,1
+sj_all,MIKAWA,1
+sj_all,MINAMATA KO,1
+sj_all,MISHIMA-KAWANOE KO,1
+sj_all,MISUMI KO,1
+sj_all,MITSUKOJIMA,1
+sj_all,MIZUSHIMA KO,1
+sj_all,MOJI KO,1
+sj_all,MOKPO,1
+sj_all,MUTUREZIMA KO,1
+sj_all,NAGASAKI,1
+sj_all,NAGOYA KO,1
+sj_all,NAHA KO,1
+sj_all,NIIGATA KO,1
+sj_all,NIIHAMA,1
+sj_all,OFUNATO,1
+sj_all,OITA KO,1
+sj_all,OMAEZAKI KO,1
+sj_all,ONAHAMA KO,1
+sj_all,ONOMICHI-ITOZAKI,1
+sj_all,OSAKA,1
+sj_all,OTARU KO,1
+sj_all,POHANG,1
+sj_all,PULAU BAAI,1
+sj_all,PUSAN,1
+sj_all,PYEONGTAEK HANG,1
+sj_all,QINGDAO GANG,1
+sj_all,RUMOI KO,1
+sj_all,SAGANOSEKI KO,1
+sj_all,SAKAI-SENBOKU,1
+sj_all,SAKAIDE KO,1
+sj_all,SENDAI-SHIOGAMA,1
+sj_all,SHIKAMA,1
+sj_all,SHIMIZU KO,1
+sj_all,SHIMONOSEKI,1
+sj_all,SUSAKI KO,1
+sj_all,TAGONOURA KO,1
+sj_all,TAICANG,1
+sj_all,TAKUMA,1
+sj_all,TIANJIN XIN GANG,1
+sj_all,TOBATA,1
+sj_all,TOKUYAMA,1
+sj_all,TONGHAE,1
+sj_all,ULSAN,1
+sj_all,UNO KO,1
+sj_all,VLADIVOSTOK,1
+sj_all,WAKAYAMA-SHIMOTSU KO,1
+sj_all,YAHATA,1
+sj_all,YANTAI,1
+sj_all,YATSUSHIRO KO,1
+sj_all,YEOSU,1
+sj_all,YOKKAICHI,1
+sj_all,YOKOHAMA KO,1
+sj_all,YOKOSUKA KO,1
+sj_all,ZHANGJIANGANG,1
+sj_all,ZHAPU,1
+sj_all,ZHEN HAI,1
+sj_all,ZHOUSHAN,1
+sj_all,ANYER LOR,2
+sj_all,BALIKPAPAN,2
+sj_all,BANGKOK,2
+sj_all,BANTEN,2
+sj_all,BASUO,2
+sj_all,BATANGAS CITY,2
+sj_all,BELAWAN,2
+sj_all,BENOA,2
+sj_all,BINTULU PORT,2
+sj_all,BUGO,2
+sj_all,CAGAYAN DE ORO,2
+sj_all,CALCUTTA,2
+sj_all,CAT LAI,2
+sj_all,CEBU,2
+sj_all,CHENNAI (MADRAS),2
+sj_all,CHITTAGONG,2
+sj_all,CILACAP,2
+sj_all,DA NANG,2
+sj_all,DILI,2
+sj_all,DUMAI,2
+sj_all,ESPERANCE,2
+sj_all,GOPALPUR,2
+sj_all,GRESIK,2
+sj_all,GUANGZHOU,2
+sj_all,HAI PHONG,2
+sj_all,HALDIA PORT,2
+sj_all,HONG KONG,2
+sj_all,HUA-LIEN KANG,2
+sj_all,HUANGPU,2
+sj_all,HUANGPUXINGANG,2
+sj_all,HUIZHOU,2
+sj_all,JAKARTA,2
+sj_all,JIMENEZ,2
+sj_all,JOHOR,2
+sj_all,KAKINADA BAY,2
+sj_all,KAMARAJAR PORT,2
+sj_all,KAO-HSIUNG,2
+sj_all,KEMAMAN HARBOR,2
+sj_all,KIJANG,2
+sj_all,KIRTEH OIL TERMINAL,2
+sj_all,KO SI CHANG TERMINAL,2
+sj_all,KOCHI KO,2
+sj_all,KOTA KINABALU,2
+sj_all,KUALA TANJUNG,2
+sj_all,KUANTAN NEW PORT,2
+sj_all,KUCHING,2
+sj_all,LAEM CHABANG,2
+sj_all,LAHAD DATU,2
+sj_all,LALANG MARINE TERMINAL,2
+sj_all,LINGKAS,2
+sj_all,LUMUT,2
+sj_all,LUTONG,2
+sj_all,MAILIAO,2
+sj_all,MANGKASA OIL TERMINAL,2
+sj_all,MANILA,2
+sj_all,MAP TA PHUT,2
+sj_all,MARIVELES,2
+sj_all,MERAK MAS TERMINAL,2
+sj_all,MONGLA,2
+sj_all,MUARA HARBOR,2
+sj_all,MUI VUNG TAU,2
+sj_all,NINGBO,2
+sj_all,NORTH PULAU LAUT COAL TERMINAL,2
+sj_all,PANJANG,2
+sj_all,PARADIP,2
+sj_all,PELABUHAN SUNGAI UDANG,2
+sj_all,PHU MY,2
+sj_all,PHUKET,2
+sj_all,PORT KLANG,2
+sj_all,PULAU PINANG,2
+sj_all,PULAU SAMBU,2
+sj_all,QUI NHON,2
+sj_all,RANGOON,2
+sj_all,RAYONG TPI TERMINAL,2
+sj_all,SAPANGAR BAY,2
+sj_all,SATTAHIP,2
+sj_all,SEKUPANG,2
+sj_all,SEMARANG,2
+sj_all,SERANGOON HARBOR,2
+sj_all,SHANGHAI,2
+sj_all,SHEKOU,2
+sj_all,SHUI DONG,2
+sj_all,SI RACHA,2
+sj_all,SI RACHA TERMINAL,2
+sj_all,SIAM SEAPORT,2
+sj_all,SINGAPORE,2
+sj_all,SLAVYANKA,2
+sj_all,STAGEN,2
+sj_all,SUBIC BAY,2
+sj_all,SUNGAIGERONG,2
+sj_all,SUNGAIPAKNING,2
+sj_all,SURABAYA,2
+sj_all,SURIGAO CITY,2
+sj_all,TAI-CHUNG KANG,2
+sj_all,TAN-SHUI,2
+sj_all,TANJUNG BENETE,2
+sj_all,TANJUNG GEREM,2
+sj_all,TANJUNG PELEPAS,2
+sj_all,TANJUNG SEKONG,2
+sj_all,TANJUNGUBAN,2
+sj_all,TAWA,2
+sj_all,TELUK BAYUR,2
+sj_all,TG. MANI,2
+sj_all,THANH HO CHI MINH,2
+sj_all,TOKYO KO,2
+sj_all,TRINCOMALEE HARBOR,2
+sj_all,TUBAN,2
+sj_all,USELESS LOOP,2
+sj_all,VICTORIA,2
+sj_all,VILLANUEVA,2
+sj_all,VINH CAM RANH,2
+sj_all,VISHAKHAPATNAM,2
+sj_all,VUNG TAU,2
+sj_all,XIAMEN,2
+sj_all,XIUYU,2
+sj_all,YANTIAN,2
+sj_all,ZHANGZHOU,2
+sj_all,ZHENJIANG,2
+sj_all,APRA HARBOR,3
+sj_all,BRISBANE,3
+sj_all,BUNBURY,3
+sj_all,BURNIE,3
+sj_all,CAM PHA,3
+sj_all,CAPE CUVIER,3
+sj_all,DAI HANG,3
+sj_all,DALIAN,3
+sj_all,DEVONPORT,3
+sj_all,FANG-CHENG,3
+sj_all,FREMANTLE,3
+sj_all,GEELONG,3
+sj_all,GERALDTON,3
+sj_all,GLADSTONE,3
+sj_all,HAIMEN,3
+sj_all,HOBART,3
+sj_all,ISABEL,3
+sj_all,LAE,3
+sj_all,MACKAY,3
+sj_all,MELBOURNE,3
+sj_all,NANTONG,3
+sj_all,NEWCASTLE,3
+sj_all,NOUMEA,3
+sj_all,PORT ADELAIDE,3
+sj_all,PORT ALMA,3
+sj_all,PORT BONYTHON,3
+sj_all,PORT DALRYMPLE,3
+sj_all,PORT GILES,3
+sj_all,PORT KEMBLA,3
+sj_all,PORT LINCOLN,3
+sj_all,PORT MORESBY,3
+sj_all,PORT PIRIE,3
+sj_all,PORTLAND,3
+sj_all,PROBOLINGGO,3
+sj_all,QINHUANGDAO,3
+sj_all,SAIPAN,3
+sj_all,SYDNEY,3
+sj_all,TOWNSVILLE,3
+sj_all,WEIHAI,3
+sj_all,WHYALLA,3
+sj_all,YANGZHOU,3
+sj_all,YURA,3
+sj_all,AKITA-FUNAKAWA KO,4
+sj_all,BAIE UGUE,4
+sj_all,BONTANG LNG TERMINAL,4
+sj_all,BROOME,4
+sj_all,CAIRNS,4
+sj_all,DAMPIER,4
+sj_all,DAVAO,4
+sj_all,FUKUI KO,4
+sj_all,HAKODATE KO,4
+sj_all,HOSOSHIMA KO,4
+sj_all,MAIZURU KO,4
+sj_all,MEGA,4
+sj_all,NAOETSU KO,4
+sj_all,NOSHIRO KO,4
+sj_all,ONSLOW,4
+sj_all,PALEMBANG,4
+sj_all,PENGLAI,4
+sj_all,PORT HEDLAND,4
+sj_all,PORT WALCOTT,4
+sj_all,POS'YET,4
+sj_all,QINZHOU,4
+sj_all,RIZHAO,4
+sj_all,SAKAI KO,4
+sj_all,SHIMMINATO,4
+sj_all,TONDA,4
+sj_all,TSUKUMI KO,4
+sj_all,TSURUGA KO,4
+sj_all,WAKAMATSU KO,4
+sj_all,WYNDHAM,4
+sj_all,YANAI,4
+sj_all,YANGPU,4
+sj_all,BANG SAPHAN,5
+sj_all,CHIWAN,5
+sj_all,HON GAI,5
+sj_all,IMABARI KO,5
+sj_all,KIKUMA KO,5
+sj_all,LONGKOU GANG,5
+sj_all,NAKAGUSUKU,5
+sj_all,NAKHODKA,5
+sj_all,NAMIKATA,5
+sj_all,SAIKI KO,5
+sj_all,SU-AO,5
+sj_all,TANGSHAN (JINGTANG),5
+sj_all,UBE KO,5
+sj_all,VOSTOCHNYY,5
+sj_all,ZHANJIANG,5
+sj_all,AOMORI KO,6
+sj_all,HACHINOHE KO,6
+sj_all,KAMAISHI KO,6
+sj_all,KUSHIRO KO,6
+sj_all,MURORAN KO,6
+sj_all,SHIBUSHI WAN,6
+sj_all,SOMA,6
+sj_all,TOMAKOMAI KO,6
+sj_all,BEIHAI,7
+sj_all,BITUNG,7
+sj_all,ZAMBOANGA,7
+sj_all,KHOLMSK,8
+sj_all,UGLEGORSK,8
+sj_all,GINGOOG,9
+sj_all,PELABUHAN SANDAKAN,9
+sj_all,ISHIGAKI,10
+sj_all,WAKKANAI,10
+sa_all,AMAGASAKI,1
+sa_all,BAYUQUAN,1
+sa_all,BUKHTA GAYDAMAK,1
+sa_all,BUKHTA VANINO,1
+sa_all,CAM PHA,1
+sa_all,CHANGSHU,1
+sa_all,CHANGZHOU,1
+sa_all,CHI-LUNG,1
+sa_all,CHIBA KO,1
+sa_all,DAESAN HANG,1
+sa_all,DAGU TANGGU,1
+sa_all,DALIAN,1
+sa_all,DAMPIER,1
+sa_all,DANDONG,1
+sa_all,DE KASTRI,1
+sa_all,DONGSHAN,1
+sa_all,FANG-CHENG,1
+sa_all,FUKUYAMA,1
+sa_all,GAMAGORI KO,1
+sa_all,HABU KO,1
+sa_all,HAKODATE KO,1
+sa_all,HANNAN KO,1
+sa_all,HIBI KO,1
+sa_all,HIROSHIMA,1
+sa_all,HITACHI,1
+sa_all,ILIGAN,1
+sa_all,IMABARI KO,1
+sa_all,INCHON,1
+sa_all,ISHIKARI BAY NEW PORT,1
+sa_all,IWAKUNI KO,1
+sa_all,JIANGYIN,1
+sa_all,JINZHOU WAN,1
+sa_all,KAKOGAWA,1
+sa_all,KANDA,1
+sa_all,KAO-HSIUNG,1
+sa_all,KASHIMA KO,1
+sa_all,KAWASAKI KO,1
+sa_all,KIKUMA KO,1
+sa_all,KIN WAN,1
+sa_all,KISARAZU KO,1
+sa_all,KOBE,1
+sa_all,KUNSAN,1
+sa_all,KURE,1
+sa_all,LIANYUNGANG,1
+sa_all,LONGKOU GANG,1
+sa_all,MASAN,1
+sa_all,MASINLOC,1
+sa_all,MATSUSAKA,1
+sa_all,MATSUYAMA,1
+sa_all,MIKAWA,1
+sa_all,MISHIMA-KAWANOE KO,1
+sa_all,MIZUSHIMA KO,1
+sa_all,MOJI KO,1
+sa_all,MOKPO,1
+sa_all,MUKHO,1
+sa_all,MUTUREZIMA KO,1
+sa_all,NAGASAKI,1
+sa_all,NAGOYA KO,1
+sa_all,NAKHODKA,1
+sa_all,NAMIKATA,1
+sa_all,NANTONG,1
+sa_all,NAOETSU KO,1
+sa_all,NIIHAMA,1
+sa_all,NINGBO,1
+sa_all,OITA KO,1
+sa_all,OMAEZAKI KO,1
+sa_all,ONAHAMA KO,1
+sa_all,ONOMICHI-ITOZAKI,1
+sa_all,OSAKA,1
+sa_all,OTARU KO,1
+sa_all,POHANG,1
+sa_all,PORT HEDLAND,1
+sa_all,PORT WALCOTT,1
+sa_all,PUSAN,1
+sa_all,PYEONGTAEK HANG,1
+sa_all,QINGDAO GANG,1
+sa_all,RIZHAO,1
+sa_all,SAGANOSEKI KO,1
+sa_all,SAIKI KO,1
+sa_all,SAKAI-SENBOKU,1
+sa_all,SAKAIDE KO,1
+sa_all,SENDAI-SHIOGAMA,1
+sa_all,SHANGHAI,1
+sa_all,SHIBUSHI WAN,1
+sa_all,SHIMIZU KO,1
+sa_all,SHIMMINATO,1
+sa_all,SU-AO,1
+sa_all,TAI-CHUNG KANG,1
+sa_all,TAICANG,1
+sa_all,TAKUMA,1
+sa_all,TAN-SHUI,1
+sa_all,TANGSHAN (JINGTANG),1
+sa_all,TIANJIN XIN GANG,1
+sa_all,TOBATA,1
+sa_all,TOKUYAMA,1
+sa_all,TOKYO KO,1
+sa_all,TONDA,1
+sa_all,TONGHAE,1
+sa_all,TSUKUMI KO,1
+sa_all,ULSAN,1
+sa_all,UNO KO,1
+sa_all,VILLANUEVA,1
+sa_all,VLADIVOSTOK,1
+sa_all,VOSTOCHNYY,1
+sa_all,WAKAMATSU KO,1
+sa_all,WAKAYAMA-SHIMOTSU KO,1
+sa_all,XIAMEN,1
+sa_all,YAHATA,1
+sa_all,YANAI,1
+sa_all,YANGZHOU,1
+sa_all,YANTAI,1
+sa_all,YEOSU,1
+sa_all,YOKKAICHI,1
+sa_all,YOKOHAMA KO,1
+sa_all,YOKOSUKA KO,1
+sa_all,ZHANGJIANGANG,1
+sa_all,ZHANGZHOU,1
+sa_all,ZHANJIANG,1
+sa_all,ZHEN HAI,1
+sa_all,ZHENJIANG,1
+sa_all,ZHOUSHAN,1
+sa_all,AKITA-FUNAKAWA KO,2
+sa_all,APRA HARBOR,2
+sa_all,BANG SAPHAN,2
+sa_all,BANGKOK,2
+sa_all,BEIHAI,2
+sa_all,BENOA,2
+sa_all,BROOME,2
+sa_all,BUNBURY,2
+sa_all,CAPE CUVIER,2
+sa_all,CAT LAI,2
+sa_all,CHAOZHOU,2
+sa_all,CHENNAI (MADRAS),2
+sa_all,CHITTAGONG,2
+sa_all,CHIWAN,2
+sa_all,DAI HANG,2
+sa_all,DILI,2
+sa_all,EDEN,2
+sa_all,GERALDTON,2
+sa_all,GOPALPUR,2
+sa_all,GOVE,2
+sa_all,HAI PHONG,2
+sa_all,HAKATA,2
+sa_all,HALDIA PORT,2
+sa_all,HAY POINT,2
+sa_all,HIBIKINADA,2
+sa_all,HON GAI,2
+sa_all,HUANGPU,2
+sa_all,HULUDAO GANG,2
+sa_all,KAKINADA BAY,2
+sa_all,KAMAISHI KO,2
+sa_all,KAMARAJAR PORT,2
+sa_all,KAMPONG SAOM,2
+sa_all,KANOKAWA KO,2
+sa_all,KATSUNAN KO,2
+sa_all,KEMAMAN HARBOR,2
+sa_all,KHANOM,2
+sa_all,KIJANG,2
+sa_all,KIRTEH OIL TERMINAL,2
+sa_all,KO SI CHANG TERMINAL,2
+sa_all,KOTA BARU,2
+sa_all,KUANTAN NEW PORT,2
+sa_all,KUCHING,2
+sa_all,LAHAD DATU,2
+sa_all,LAWI LAWI OIL TERMINAL,2
+sa_all,LUMUT,2
+sa_all,MAP TA PHUT,2
+sa_all,MEGA,2
+sa_all,MELAKA,2
+sa_all,MUI VUNG TAU,2
+sa_all,NGHE TINH,2
+sa_all,ONSLOW,2
+sa_all,PALEMBANG,2
+sa_all,PARADIP,2
+sa_all,PENGLAI,2
+sa_all,PETCHBURI TERMINAL,2
+sa_all,PHU MY,2
+sa_all,POINT MURAT,2
+sa_all,PORT DICKSON,2
+sa_all,PROBOLINGGO,2
+sa_all,PULAU BAAI,2
+sa_all,QUANZHOU,2
+sa_all,QUI NHON,2
+sa_all,RANGOON,2
+sa_all,SAIPAN,2
+sa_all,SASEBO,2
+sa_all,SATTAHIP,2
+sa_all,SEKUPANG,2
+sa_all,SERUI,2
+sa_all,SHUI DONG,2
+sa_all,SI RACHA,2
+sa_all,SI RACHA TERMINAL,2
+sa_all,SIAM SEAPORT,2
+sa_all,SINGAPORE,2
+sa_all,SLAVYANKA,2
+sa_all,SUNGAIPAKNING,2
+sa_all,TANJUNGUBAN,2
+sa_all,TELUK BAYUR,2
+sa_all,THANH HO CHI MINH,2
+sa_all,TOLEDO,2
+sa_all,TRINCOMALEE HARBOR,2
+sa_all,TUBAN,2
+sa_all,USELESS LOOP,2
+sa_all,VICTORIA,2
+sa_all,VISHAKHAPATNAM,2
+sa_all,VUNG TAU,2
+sa_all,WALLAROO,2
+sa_all,WEIPA,2
+sa_all,YANGPU,2
+sa_all,ZHAPU,2
+sa_all,ALBANY,3
+sa_all,ANYER LOR,3
+sa_all,ARDROSSAN,3
+sa_all,BANTEN,3
+sa_all,BASUO,3
+sa_all,BELAWAN,3
+sa_all,BITUNG,3
+sa_all,BONTANG LNG TERMINAL,3
+sa_all,BRISBANE,3
+sa_all,BUGO,3
+sa_all,BURNIE,3
+sa_all,CAIRNS,3
+sa_all,CALCUTTA,3
+sa_all,CILACAP,3
+sa_all,DARWIN,3
+sa_all,DEVONPORT,3
+sa_all,DUMAI,3
+sa_all,ESPERANCE,3
+sa_all,FLYING FISH COVE,3
+sa_all,FREMANTLE,3
+sa_all,GAOGANG,3
+sa_all,GEELONG,3
+sa_all,GLADSTONE,3
+sa_all,GRESIK,3
+sa_all,HAIMEN,3
+sa_all,HOBART,3
+sa_all,HUA-LIEN KANG,3
+sa_all,JAKARTA,3
+sa_all,JOHOR,3
+sa_all,KOTA KINABALU,3
+sa_all,KUALA TANJUNG,3
+sa_all,KUMUL,3
+sa_all,LAEM CHABANG,3
+sa_all,MACKAY,3
+sa_all,MAILIAO,3
+sa_all,MELBOURNE,3
+sa_all,MERAK MAS TERMINAL,3
+sa_all,MIIKE KO,3
+sa_all,MILNER BAY,3
+sa_all,MITSUKOJIMA,3
+sa_all,MONGLA,3
+sa_all,MOURILYAN HARBOUR,3
+sa_all,MUARA HARBOR,3
+sa_all,NEWCASTLE,3
+sa_all,NISHIHARA,3
+sa_all,NOUMEA,3
+sa_all,PANJANG,3
+sa_all,PELABUHAN SUNGAI UDANG,3
+sa_all,PORT ADELAIDE,3
+sa_all,PORT ALMA,3
+sa_all,PORT BONYTHON,3
+sa_all,PORT DALRYMPLE,3
+sa_all,PORT GILES,3
+sa_all,PORT KEMBLA,3
+sa_all,PORT KLANG,3
+sa_all,PORT LATTA,3
+sa_all,PORT LINCOLN,3
+sa_all,PORT MORESBY,3
+sa_all,PORT PIRIE,3
+sa_all,PORT VILA,3
+sa_all,PORTLAND,3
+sa_all,PULAU PINANG,3
+sa_all,PULAU SAMBU,3
+sa_all,QINHUANGDAO,3
+sa_all,RAYONG TPI TERMINAL,3
+sa_all,SAPANGAR BAY,3
+sa_all,SEMARANG,3
+sa_all,SERANGOON HARBOR,3
+sa_all,SURABAYA,3
+sa_all,SUSAKI KO,3
+sa_all,SYDNEY,3
+sa_all,TANJUNG BENETE,3
+sa_all,TANJUNG GEREM,3
+sa_all,TANJUNG PELEPAS,3
+sa_all,TANJUNG SEKONG,3
+sa_all,TAWA,3
+sa_all,TG. SORONG,3
+sa_all,THEVENARD,3
+sa_all,TOWNSVILLE,3
+sa_all,UJUNG PANDANG,3
+sa_all,WEIHAI,3
+sa_all,WESTERN PORT,3
+sa_all,WHYALLA,3
+sa_all,YURA,3
+sa_all,BALIKPAPAN,4
+sa_all,BATANGAS CITY,4
+sa_all,BINTULU PORT,4
+sa_all,CAGAYAN DE ORO,4
+sa_all,CEBU,4
+sa_all,DA NANG,4
+sa_all,DAVAO,4
+sa_all,EASTERN PART OF NIIGATA-KO,4
+sa_all,GENERAL SANTOS,4
+sa_all,GUANGZHOU,4
+sa_all,HONG KONG,4
+sa_all,HUANGPUXINGANG,4
+sa_all,HUIZHOU,4
+sa_all,ISABEL,4
+sa_all,MANILA,4
+sa_all,MARIVELES,4
+sa_all,PHUKET,4
+sa_all,POS'YET,4
+sa_all,QINZHOU,4
+sa_all,SHEKOU,4
+sa_all,SUBIC BAY,4
+sa_all,TACHIBANA,4
+sa_all,UBE KO,4
+sa_all,WYNDHAM,4
+sa_all,XIUYU,4
+sa_all,YANTIAN,4
+sa_all,ZAMBOANGA,4
+sa_all,HACHINOHE KO,5
+sa_all,HIMEJI,5
+sa_all,HIROHATA,5
+sa_all,ISHINOMAKI KO,5
+sa_all,KAGOSHIMA KO,5
+sa_all,KINUURA KO,5
+sa_all,KUSHIRO KO,5
+sa_all,SHIKAMA,5
+sa_all,TOKACHI,5
+sa_all,TOMAKOMAI KO,5
+sa_all,YATSUSHIRO KO,5
+sa_all,ALOTOA,6
+sa_all,BIALLA,6
+sa_all,HONIARA,6
+sa_all,LAE,6
+sa_all,LUGANVILLE,6
+sa_all,MADANG,6
+sa_all,ORO BAY,6
+sa_all,PORT NORO,6
+sa_all,RABAUL,6
+sa_all,ILOILO,7
+sa_all,JORDAN,7

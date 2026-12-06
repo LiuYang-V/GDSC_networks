@@ -1,0 +1,17 @@
+corridor,role,port
+SG-JP,Singapore anchor,SINGAPORE
+SG-AU,Singapore anchor,SINGAPORE
+SG-JP,designated GDSC port,KOBE
+SG-JP,designated GDSC port,OSAKA
+SG-JP,designated GDSC port,NAGOYA KO
+SG-JP,designated GDSC port,YOKOHAMA KO
+SG-JP,designated GDSC port,TOKYO KO
+SG-JP,designated GDSC port,KAWASAKI KO
+SG-AU,candidate port,PORT HEDLAND
+SG-AU,candidate port,NEWCASTLE
+SG-AU,candidate port,DAMPIER
+SG-AU,candidate port,BRISBANE
+SG-AU,candidate port,GLADSTONE
+SG-AU,candidate port,FREMANTLE
+SG-AU,candidate port,SYDNEY
+SG-AU,candidate port,MELBOURNE

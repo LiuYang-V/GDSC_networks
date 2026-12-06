@@ -1,0 +1,11 @@
+Indicator,Formulation,Calculation
+Degree and node strength,"$\bar{k}_i=\sum_j(a_{ij}+a_{ji}),\quad k_i=\sum_j(w_{ij}+w_{ji})$",Degree counts incoming and outgoing directed links; strength sums incoming and outgoing observed voyage counts.
+Mean path length,"$l_i=|\mathcal R_i^+|^{-1}\sum_{j\in\mathcal R_i^+}d_{ij},\quad L=|N_L|^{-1}\sum_{i\in N_L}l_i$",Unweighted directed outward distances; only reachable other nodes enter each port mean. The network mean gives equal weight to ports with a defined mean.
+Clustering,"$C_i=\frac{[(A+A^{\mathsf T})^3]_{ii}}{2[\bar{k}_i(\bar{k}_i-1)-2b_i]},\quad C=N^{-1}\sum_i C_i$","Binary directed Fagiolo clustering, zero for a zero denominator."
+Small-world index,$\sigma=(C/C_{\mathrm{rand}})/(L/L_{\mathrm{rand}})$,"100 directed degree-preserving randomized graphs; 5 successful directed edge swaps per observed edge, no connectivity filter."
+Modularity,"$Q=M^{-1}\sum_{ij}[a_{ij}-k_i^{out}k_j^{in}/M]\delta(c_i,c_j)$",Unweighted directed greedy modularity communities with resolution 1.
+Betweenness,"$BC_i=\frac{1}{(N-1)(N-2)}\sum_{s\ne t;\,s,t\ne i}\frac{n_{st}^{i}}{n_{st}}$","Normalized unweighted directed betweenness; endpoints excluded, unreachable pairs contribute zero."
+Closeness,$CC_i=\frac{|\mathcal R_i^-|^2}{(N-1)\sum_{j\in\mathcal R_i^-}d_{ji}}$,Inward unweighted directed closeness with reachable-fraction correction; zero if no other port can reach the node.
+Vessel regularity,$p_v=(f_{\mathrm{real}}-\mu_{\mathrm{rand}})/s_{\mathrm{rand}}$,"f is port-call count divided by distinct directed links. The 200 null samples preserve the number of calls, distinct ports and segment lengths. No links cross observation gaps. Undefined zero-variance scores are not treated as zero."
+Port regularity,"$R_i^{sum}=\sum_{v\in D_i}p_v,\quad R_i^{mean}=R_i^{sum}/|D_i|$",Each distinct vessel with a defined score contributes once per visited port.
+Robustness,"$R=m^{-1}\sum_{t=0}^{m}P(t/m),\quad P(q)=W(q)/W(0)$","Singapore retained, m=N−1. All surviving edge weights count, including disconnected components. Targeted ranks fixed at the original network; random results average 300 sequences."

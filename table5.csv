@@ -1,0 +1,151 @@
+network,metric,rank,port,value,reachable_out_nodes,port_code
+sj_container,k_total,1,SINGAPORE,66,84,SGSIN
+sj_container,k_total,2,HONG KONG,59,84,HKHKG
+sj_container,k_total,3,SHEKOU,51,84,CNSHK
+sj_container,k_total,4,KAO-HSIUNG,48,84,TWKHH
+sj_container,k_total,5,TANJUNG PELEPAS,45,84,MYTPP
+sj_container,strength_total,1,SINGAPORE,1473,84,SGSIN
+sj_container,strength_total,2,HONG KONG,1271,84,HKHKG
+sj_container,strength_total,3,TOKYO KO,1120,84,JPTYO
+sj_container,strength_total,4,NAGOYA KO,1117,84,JPNGO
+sj_container,strength_total,5,YOKOHAMA KO,980,84,JPYOK
+sj_container,BC_directed_normalized,1,SINGAPORE,0.192746683535979,84,SGSIN
+sj_container,BC_directed_normalized,2,TANJUNG PELEPAS,0.150318574592978,84,MYTPP
+sj_container,BC_directed_normalized,3,KAO-HSIUNG,0.0921669990488185,84,TWKHH
+sj_container,BC_directed_normalized,4,YOKOHAMA KO,0.0864185815712368,84,JPYOK
+sj_container,BC_directed_normalized,5,SHANGHAI,0.0816075173958078,84,CNSGH
+sj_container,CC_in_wf,1,HONG KONG,0.525939177101968,84,HKHKG
+sj_container,CC_in_wf,2,TOKYO KO,0.497251585623679,84,JPTYO
+sj_container,CC_in_wf,3,SHANGHAI,0.494256094144018,84,CNSGH
+sj_container,CC_in_wf,4,SINGAPORE,0.491296476813814,84,SGSIN
+sj_container,CC_in_wf,5,TANJUNG PELEPAS,0.477014602487831,84,MYTPP
+sj_container,l_out_reachable,1,SINGAPORE,1.71428571428571,84,SGSIN
+sj_container,l_out_reachable,2,SHEKOU,1.78571428571429,84,CNSHK
+sj_container,l_out_reachable,3,KAO-HSIUNG,1.94047619047619,84,TWKHH
+sj_container,l_out_reachable,4,HONG KONG,1.95238095238095,84,HKHKG
+sj_container,l_out_reachable,5,PORT KLANG,2,84,MYPKG
+sj_other_cargo,k_total,1,SINGAPORE,243,292,SGSIN
+sj_other_cargo,k_total,2,YOKOHAMA KO,155,292,JPYOK
+sj_other_cargo,k_total,3,KOBE,149,292,JPUKB
+sj_other_cargo,k_total,4,NAGOYA KO,136,292,JPNGO
+sj_other_cargo,k_total,5,JAKARTA,71,292,IDJKT
+sj_other_cargo,strength_total,1,SINGAPORE,1371,292,SGSIN
+sj_other_cargo,strength_total,2,YOKOHAMA KO,1085,292,JPYOK
+sj_other_cargo,strength_total,3,NAGOYA KO,1025,292,JPNGO
+sj_other_cargo,strength_total,4,KOBE,658,292,JPUKB
+sj_other_cargo,strength_total,5,LAEM CHABANG,356,292,THLCH
+sj_other_cargo,BC_directed_normalized,1,SINGAPORE,0.355757735930755,292,SGSIN
+sj_other_cargo,BC_directed_normalized,2,YOKOHAMA KO,0.107693309284724,292,JPYOK
+sj_other_cargo,BC_directed_normalized,3,KOBE,0.102067257336141,292,JPUKB
+sj_other_cargo,BC_directed_normalized,4,NAGOYA KO,0.0909356939645479,292,JPNGO
+sj_other_cargo,BC_directed_normalized,5,PORT KLANG,0.0458899082297954,292,MYPKG
+sj_other_cargo,CC_in_wf,1,SINGAPORE,0.568913187541418,292,SGSIN
+sj_other_cargo,CC_in_wf,2,YOKOHAMA KO,0.514682254196643,292,JPYOK
+sj_other_cargo,CC_in_wf,3,KOBE,0.503808685446009,292,JPUKB
+sj_other_cargo,CC_in_wf,4,NAGOYA KO,0.502923257176333,292,JPNGO
+sj_other_cargo,CC_in_wf,5,JAKARTA,0.449236002093145,292,IDJKT
+sj_other_cargo,l_out_reachable,1,SINGAPORE,1.68150684931507,292,SGSIN
+sj_other_cargo,l_out_reachable,2,KOBE,1.97260273972603,292,JPUKB
+sj_other_cargo,l_out_reachable,3,YOKOHAMA KO,1.98287671232877,292,JPYOK
+sj_other_cargo,l_out_reachable,4,NAGOYA KO,2.02054794520548,292,JPNGO
+sj_other_cargo,l_out_reachable,5,SAKAI-SENBOKU,2.1472602739726,292,JPSBK
+sj_tanker,k_total,1,SINGAPORE,197,199,SGSIN
+sj_tanker,k_total,2,ULSAN,121,199,KRUSN
+sj_tanker,k_total,3,YEOSU,77,199,KRYOS
+sj_tanker,k_total,4,KOBE,76,199,JPUKB
+sj_tanker,k_total,5,KAWASAKI KO,66,199,JPKWS
+sj_tanker,strength_total,1,SINGAPORE,807,199,SGSIN
+sj_tanker,strength_total,2,ULSAN,492,199,KRUSN
+sj_tanker,strength_total,3,KOBE,309,199,JPUKB
+sj_tanker,strength_total,4,YOKOHAMA KO,246,199,JPYOK
+sj_tanker,strength_total,5,KAWASAKI KO,236,199,JPKWS
+sj_tanker,BC_directed_normalized,1,SINGAPORE,0.497025903042534,199,SGSIN
+sj_tanker,BC_directed_normalized,2,ULSAN,0.154785519044678,199,KRUSN
+sj_tanker,BC_directed_normalized,3,YEOSU,0.0595577023125421,199,KRYOS
+sj_tanker,BC_directed_normalized,4,KAWASAKI KO,0.0575441904022876,199,JPKWS
+sj_tanker,BC_directed_normalized,5,KOBE,0.0563218624015856,199,JPUKB
+sj_tanker,CC_in_wf,1,SINGAPORE,0.625224267393182,199,SGSIN
+sj_tanker,CC_in_wf,2,ULSAN,0.498173346746439,199,KRUSN
+sj_tanker,CC_in_wf,3,KOBE,0.483939822553684,199,JPUKB
+sj_tanker,CC_in_wf,4,YEOSU,0.475298040008082,199,KRYOS
+sj_tanker,CC_in_wf,5,YOKOHAMA KO,0.469311918597401,199,JPYOK
+sj_tanker,l_out_reachable,1,SINGAPORE,1.52763819095477,199,SGSIN
+sj_tanker,l_out_reachable,2,ULSAN,1.76884422110553,199,KRUSN
+sj_tanker,l_out_reachable,3,YEOSU,1.93969849246231,199,KRYOS
+sj_tanker,l_out_reachable,4,KAWASAKI KO,1.96482412060302,199,JPKWS
+sj_tanker,l_out_reachable,5,KOBE,1.98994974874372,199,JPUKB
+sa_container,k_total,1,SINGAPORE,64,74,SGSIN
+sa_container,k_total,2,TANJUNG PELEPAS,39,74,MYTPP
+sa_container,k_total,3,SHANGHAI,38,74,CNSGH
+sa_container,k_total,4,HONG KONG,31,74,HKHKG
+sa_container,k_total,5,MELBOURNE,31,74,AUMEL
+sa_container,strength_total,1,SINGAPORE,1195,74,SGSIN
+sa_container,strength_total,2,FREMANTLE,570,74,AUFRE
+sa_container,strength_total,3,MELBOURNE,569,74,AUMEL
+sa_container,strength_total,4,SYDNEY,557,74,AUSYD
+sa_container,strength_total,5,BRISBANE,555,74,AUBNE
+sa_container,BC_directed_normalized,1,SINGAPORE,0.370917622008067,74,SGSIN
+sa_container,BC_directed_normalized,2,TANJUNG PELEPAS,0.145608563747064,74,MYTPP
+sa_container,BC_directed_normalized,3,SHANGHAI,0.13985869011357,74,CNSGH
+sa_container,BC_directed_normalized,4,PORT KLANG,0.0776159225358983,74,MYPKG
+sa_container,BC_directed_normalized,5,MELBOURNE,0.0718623322381904,74,AUMEL
+sa_container,CC_in_wf,1,SINGAPORE,0.548571428571428,74,SGSIN
+sa_container,CC_in_wf,2,SHANGHAI,0.519699248120301,74,CNSGH
+sa_container,CC_in_wf,3,TANJUNG PELEPAS,0.490212765957447,74,MYTPP
+sa_container,CC_in_wf,4,HONG KONG,0.470204081632653,74,HKHKG
+sa_container,CC_in_wf,5,NINGBO,0.470204081632653,74,CNNBO
+sa_container,l_out_reachable,1,SINGAPORE,1.63513513513514,74,SGSIN
+sa_container,l_out_reachable,2,MELBOURNE,1.94594594594595,74,AUMEL
+sa_container,l_out_reachable,3,TANJUNG PELEPAS,1.94594594594595,74,MYTPP
+sa_container,l_out_reachable,4,BRISBANE,1.95945945945946,74,AUBNE
+sa_container,l_out_reachable,5,SYDNEY,1.98648648648649,74,AUSYD
+sa_other_cargo,k_total,1,SINGAPORE,259,283,SGSIN
+sa_other_cargo,k_total,2,NEWCASTLE,109,283,AUNTL
+sa_other_cargo,k_total,3,PORT HEDLAND,108,283,AUPHE
+sa_other_cargo,k_total,4,FREMANTLE,95,283,AUFRE
+sa_other_cargo,k_total,5,BRISBANE,85,283,AUBNE
+sa_other_cargo,strength_total,1,SINGAPORE,1131,283,SGSIN
+sa_other_cargo,strength_total,2,FREMANTLE,412,283,AUFRE
+sa_other_cargo,strength_total,3,BRISBANE,391,283,AUBNE
+sa_other_cargo,strength_total,4,PORT KEMBLA,367,283,AUPKL
+sa_other_cargo,strength_total,5,MELBOURNE,352,283,AUMEL
+sa_other_cargo,BC_directed_normalized,1,SINGAPORE,0.420339064379645,283,SGSIN
+sa_other_cargo,BC_directed_normalized,2,NEWCASTLE,0.091360183724408,283,AUNTL
+sa_other_cargo,BC_directed_normalized,3,PORT HEDLAND,0.0897861753776372,283,AUPHE
+sa_other_cargo,BC_directed_normalized,4,FREMANTLE,0.0673404237290121,283,AUFRE
+sa_other_cargo,BC_directed_normalized,5,BRISBANE,0.0656360889398312,283,AUBNE
+sa_other_cargo,CC_in_wf,1,SINGAPORE,0.608893653255482,283,SGSIN
+sa_other_cargo,CC_in_wf,2,NEWCASTLE,0.487978601545173,283,AUNTL
+sa_other_cargo,CC_in_wf,3,BRISBANE,0.474517122881858,283,AUBNE
+sa_other_cargo,CC_in_wf,4,PORT HEDLAND,0.472075353810425,283,AUPHE
+sa_other_cargo,CC_in_wf,5,FREMANTLE,0.46333321762875,283,AUFRE
+sa_other_cargo,l_out_reachable,1,SINGAPORE,1.65017667844523,283,SGSIN
+sa_other_cargo,l_out_reachable,2,PORT HEDLAND,1.98586572438163,283,AUPHE
+sa_other_cargo,l_out_reachable,3,FREMANTLE,2.00353356890459,283,AUFRE
+sa_other_cargo,l_out_reachable,4,NEWCASTLE,2.02473498233216,283,AUNTL
+sa_other_cargo,l_out_reachable,5,DAMPIER,2.14134275618375,283,AUDAM
+sa_tanker,k_total,1,SINGAPORE,219,198,SGSIN
+sa_tanker,k_total,2,ULSAN,86,198,KRUSN
+sa_tanker,k_total,3,YEOSU,84,198,KRYOS
+sa_tanker,k_total,4,BRISBANE,71,198,AUBNE
+sa_tanker,k_total,5,DAMPIER,67,198,AUDAM
+sa_tanker,strength_total,1,SINGAPORE,1256,198,SGSIN
+sa_tanker,strength_total,2,BRISBANE,349,198,AUBNE
+sa_tanker,strength_total,3,SYDNEY,253,198,AUSYD
+sa_tanker,strength_total,4,MELBOURNE,232,198,AUMEL
+sa_tanker,strength_total,5,DAMPIER,206,198,AUDAM
+sa_tanker,BC_directed_normalized,1,SINGAPORE,0.560559346151623,198,SGSIN
+sa_tanker,BC_directed_normalized,2,ULSAN,0.0990366839988332,198,KRUSN
+sa_tanker,BC_directed_normalized,3,YEOSU,0.0878189288905609,198,KRYOS
+sa_tanker,BC_directed_normalized,4,DAMPIER,0.0701356006506959,198,AUDAM
+sa_tanker,BC_directed_normalized,5,BRISBANE,0.0565672046728306,198,AUBNE
+sa_tanker,CC_in_wf,1,SINGAPORE,0.673159647540415,198,SGSIN
+sa_tanker,CC_in_wf,2,YEOSU,0.499157545434668,198,KRYOS
+sa_tanker,CC_in_wf,3,ULSAN,0.490198307439687,198,KRUSN
+sa_tanker,CC_in_wf,4,GLADSTONE,0.482771060357267,198,AUGLT
+sa_tanker,CC_in_wf,5,BRISBANE,0.479141202760596,198,AUBNE
+sa_tanker,l_out_reachable,1,SINGAPORE,1.54545454545455,198,SGSIN
+sa_tanker,l_out_reachable,2,ULSAN,1.95454545454545,198,KRUSN
+sa_tanker,l_out_reachable,3,YEOSU,2.00505050505051,198,KRYOS
+sa_tanker,l_out_reachable,4,BRISBANE,2.01515151515152,198,AUBNE
+sa_tanker,l_out_reachable,5,SYDNEY,2.02525252525253,198,AUSYD

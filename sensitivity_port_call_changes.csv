@@ -1,0 +1,820 @@
+vessel_group,port,scenario,setting,default_calls,port_calls,change_percent
+container,BRISBANE,baseline,Default,331,331,0.0
+container,CAT LAI,baseline,Default,184,184,0.0
+container,CHI-LUNG,baseline,Default,123,123,0.0
+container,FREMANTLE,baseline,Default,301,301,0.0
+container,HONG KONG,baseline,Default,722,722,0.0
+container,JAKARTA,baseline,Default,251,251,0.0
+container,KAO-HSIUNG,baseline,Default,417,417,0.0
+container,KOBE,baseline,Default,454,454,0.0
+container,LAEM CHABANG,baseline,Default,150,150,0.0
+container,MANILA,baseline,Default,73,73,0.0
+container,MELBOURNE,baseline,Default,311,311,0.0
+container,NAGOYA KO,baseline,Default,564,564,0.0
+container,NINGBO,baseline,Default,142,142,0.0
+container,OSAKA,baseline,Default,165,165,0.0
+container,PHU MY,baseline,Default,158,158,0.0
+container,PORT ADELAIDE,baseline,Default,216,216,0.0
+container,PORT KLANG,baseline,Default,616,616,0.0
+container,QINGDAO GANG,baseline,Default,101,101,0.0
+container,SHANGHAI,baseline,Default,183,183,0.0
+container,SHEKOU,baseline,Default,466,466,0.0
+container,SHIMIZU KO,baseline,Default,114,114,0.0
+container,SINGAPORE,baseline,Default,1487,1487,0.0
+container,SURABAYA,baseline,Default,68,68,0.0
+container,SYDNEY,baseline,Default,337,337,0.0
+container,TAI-CHUNG KANG,baseline,Default,145,145,0.0
+container,TAN-SHUI,baseline,Default,161,161,0.0
+container,TANJUNG PELEPAS,baseline,Default,420,420,0.0
+container,TOKYO KO,baseline,Default,612,612,0.0
+container,XIAMEN,baseline,Default,115,115,0.0
+container,YANTIAN,baseline,Default,83,83,0.0
+container,YOKKAICHI,baseline,Default,160,160,0.0
+container,YOKOHAMA KO,baseline,Default,501,501,0.0
+container,BRISBANE,radius_5km,R5,331,320,-3.3232628398791544
+container,CAT LAI,radius_5km,R5,184,67,-63.58695652173913
+container,CHI-LUNG,radius_5km,R5,123,117,-4.878048780487805
+container,FREMANTLE,radius_5km,R5,301,265,-11.960132890365449
+container,HONG KONG,radius_5km,R5,722,562,-22.160664819944596
+container,JAKARTA,radius_5km,R5,251,217,-13.545816733067728
+container,KAO-HSIUNG,radius_5km,R5,417,290,-30.455635491606714
+container,KOBE,radius_5km,R5,454,261,-42.51101321585903
+container,LAEM CHABANG,radius_5km,R5,150,122,-18.666666666666668
+container,MANILA,radius_5km,R5,73,43,-41.0958904109589
+container,MELBOURNE,radius_5km,R5,311,303,-2.572347266881029
+container,NAGOYA KO,radius_5km,R5,564,366,-35.1063829787234
+container,NINGBO,radius_5km,R5,142,72,-49.29577464788733
+container,OSAKA,radius_5km,R5,165,118,-28.484848484848484
+container,PHU MY,radius_5km,R5,158,21,-86.70886075949366
+container,PORT ADELAIDE,radius_5km,R5,216,213,-1.3888888888888888
+container,PORT KLANG,radius_5km,R5,616,71,-88.47402597402598
+container,QINGDAO GANG,radius_5km,R5,101,66,-34.65346534653465
+container,SHANGHAI,radius_5km,R5,183,73,-60.10928961748634
+container,SHEKOU,radius_5km,R5,466,283,-39.27038626609442
+container,SHIMIZU KO,radius_5km,R5,114,99,-13.157894736842104
+container,SINGAPORE,radius_5km,R5,1487,1057,-28.917283120376595
+container,SURABAYA,radius_5km,R5,68,49,-27.941176470588236
+container,SYDNEY,radius_5km,R5,337,325,-3.5608308605341246
+container,TAI-CHUNG KANG,radius_5km,R5,145,106,-26.89655172413793
+container,TAN-SHUI,radius_5km,R5,161,142,-11.801242236024844
+container,TANJUNG PELEPAS,radius_5km,R5,420,398,-5.238095238095238
+container,TOKYO KO,radius_5km,R5,612,450,-26.47058823529412
+container,XIAMEN,radius_5km,R5,115,76,-33.91304347826087
+container,YANTIAN,radius_5km,R5,83,72,-13.253012048192772
+container,YOKKAICHI,radius_5km,R5,160,134,-16.25
+container,YOKOHAMA KO,radius_5km,R5,501,288,-42.51497005988024
+container,BRISBANE,radius_15km,R15,331,331,0.0
+container,CAT LAI,radius_15km,R15,184,188,2.1739130434782608
+container,CHI-LUNG,radius_15km,R15,123,123,0.0
+container,FREMANTLE,radius_15km,R15,301,302,0.33222591362126247
+container,HONG KONG,radius_15km,R15,722,725,0.41551246537396125
+container,JAKARTA,radius_15km,R15,251,251,0.0
+container,KAO-HSIUNG,radius_15km,R15,417,417,0.0
+container,KOBE,radius_15km,R15,454,455,0.22026431718061676
+container,LAEM CHABANG,radius_15km,R15,150,153,2.0
+container,MANILA,radius_15km,R15,73,74,1.36986301369863
+container,MELBOURNE,radius_15km,R15,311,312,0.3215434083601286
+container,NAGOYA KO,radius_15km,R15,564,565,0.1773049645390071
+container,NINGBO,radius_15km,R15,142,142,0.0
+container,OSAKA,radius_15km,R15,165,167,1.2121212121212122
+container,PHU MY,radius_15km,R15,158,162,2.5316455696202533
+container,PORT ADELAIDE,radius_15km,R15,216,217,0.4629629629629629
+container,PORT KLANG,radius_15km,R15,616,618,0.3246753246753247
+container,QINGDAO GANG,radius_15km,R15,101,101,0.0
+container,SHANGHAI,radius_15km,R15,183,184,0.546448087431694
+container,SHEKOU,radius_15km,R15,466,467,0.2145922746781116
+container,SHIMIZU KO,radius_15km,R15,114,114,0.0
+container,SINGAPORE,radius_15km,R15,1487,1501,0.941492938802959
+container,SURABAYA,radius_15km,R15,68,68,0.0
+container,SYDNEY,radius_15km,R15,337,337,0.0
+container,TAI-CHUNG KANG,radius_15km,R15,145,145,0.0
+container,TAN-SHUI,radius_15km,R15,161,161,0.0
+container,TANJUNG PELEPAS,radius_15km,R15,420,425,1.1904761904761905
+container,TOKYO KO,radius_15km,R15,612,614,0.32679738562091504
+container,XIAMEN,radius_15km,R15,115,115,0.0
+container,YANTIAN,radius_15km,R15,83,83,0.0
+container,YOKKAICHI,radius_15km,R15,160,165,3.125
+container,YOKOHAMA KO,radius_15km,R15,501,501,0.0
+container,BRISBANE,speed_0p5kn,V0.5,331,331,0.0
+container,CAT LAI,speed_0p5kn,V0.5,184,176,-4.3478260869565215
+container,CHI-LUNG,speed_0p5kn,V0.5,123,121,-1.6260162601626018
+container,FREMANTLE,speed_0p5kn,V0.5,301,301,0.0
+container,HONG KONG,speed_0p5kn,V0.5,722,717,-0.6925207756232686
+container,JAKARTA,speed_0p5kn,V0.5,251,251,0.0
+container,KAO-HSIUNG,speed_0p5kn,V0.5,417,415,-0.4796163069544364
+container,KOBE,speed_0p5kn,V0.5,454,451,-0.6607929515418502
+container,LAEM CHABANG,speed_0p5kn,V0.5,150,145,-3.3333333333333335
+container,MANILA,speed_0p5kn,V0.5,73,69,-5.47945205479452
+container,MELBOURNE,speed_0p5kn,V0.5,311,311,0.0
+container,NAGOYA KO,speed_0p5kn,V0.5,564,558,-1.0638297872340425
+container,NINGBO,speed_0p5kn,V0.5,142,139,-2.112676056338028
+container,OSAKA,speed_0p5kn,V0.5,165,164,-0.6060606060606061
+container,PHU MY,speed_0p5kn,V0.5,158,154,-2.5316455696202533
+container,PORT ADELAIDE,speed_0p5kn,V0.5,216,216,0.0
+container,PORT KLANG,speed_0p5kn,V0.5,616,615,-0.16233766233766234
+container,QINGDAO GANG,speed_0p5kn,V0.5,101,95,-5.9405940594059405
+container,SHANGHAI,speed_0p5kn,V0.5,183,178,-2.73224043715847
+container,SHEKOU,speed_0p5kn,V0.5,466,465,-0.2145922746781116
+container,SHIMIZU KO,speed_0p5kn,V0.5,114,114,0.0
+container,SINGAPORE,speed_0p5kn,V0.5,1487,1472,-1.0087424344317417
+container,SURABAYA,speed_0p5kn,V0.5,68,68,0.0
+container,SYDNEY,speed_0p5kn,V0.5,337,337,0.0
+container,TAI-CHUNG KANG,speed_0p5kn,V0.5,145,143,-1.3793103448275863
+container,TAN-SHUI,speed_0p5kn,V0.5,161,160,-0.6211180124223602
+container,TANJUNG PELEPAS,speed_0p5kn,V0.5,420,417,-0.7142857142857143
+container,TOKYO KO,speed_0p5kn,V0.5,612,611,-0.16339869281045752
+container,XIAMEN,speed_0p5kn,V0.5,115,113,-1.7391304347826086
+container,YANTIAN,speed_0p5kn,V0.5,83,83,0.0
+container,YOKKAICHI,speed_0p5kn,V0.5,160,159,-0.625
+container,YOKOHAMA KO,speed_0p5kn,V0.5,501,494,-1.3972055888223553
+container,BRISBANE,speed_2kn,V2,331,331,0.0
+container,CAT LAI,speed_2kn,V2,184,185,0.5434782608695652
+container,CHI-LUNG,speed_2kn,V2,123,123,0.0
+container,FREMANTLE,speed_2kn,V2,301,301,0.0
+container,HONG KONG,speed_2kn,V2,722,722,0.0
+container,JAKARTA,speed_2kn,V2,251,251,0.0
+container,KAO-HSIUNG,speed_2kn,V2,417,418,0.2398081534772182
+container,KOBE,speed_2kn,V2,454,457,0.6607929515418502
+container,LAEM CHABANG,speed_2kn,V2,150,151,0.6666666666666667
+container,MANILA,speed_2kn,V2,73,73,0.0
+container,MELBOURNE,speed_2kn,V2,311,311,0.0
+container,NAGOYA KO,speed_2kn,V2,564,568,0.7092198581560284
+container,NINGBO,speed_2kn,V2,142,142,0.0
+container,OSAKA,speed_2kn,V2,165,165,0.0
+container,PHU MY,speed_2kn,V2,158,158,0.0
+container,PORT ADELAIDE,speed_2kn,V2,216,216,0.0
+container,PORT KLANG,speed_2kn,V2,616,618,0.3246753246753247
+container,QINGDAO GANG,speed_2kn,V2,101,103,1.9801980198019802
+container,SHANGHAI,speed_2kn,V2,183,183,0.0
+container,SHEKOU,speed_2kn,V2,466,466,0.0
+container,SHIMIZU KO,speed_2kn,V2,114,115,0.8771929824561403
+container,SINGAPORE,speed_2kn,V2,1487,1487,0.0
+container,SURABAYA,speed_2kn,V2,68,68,0.0
+container,SYDNEY,speed_2kn,V2,337,337,0.0
+container,TAI-CHUNG KANG,speed_2kn,V2,145,146,0.6896551724137931
+container,TAN-SHUI,speed_2kn,V2,161,161,0.0
+container,TANJUNG PELEPAS,speed_2kn,V2,420,422,0.4761904761904762
+container,TOKYO KO,speed_2kn,V2,612,614,0.32679738562091504
+container,XIAMEN,speed_2kn,V2,115,115,0.0
+container,YANTIAN,speed_2kn,V2,83,84,1.2048192771084338
+container,YOKKAICHI,speed_2kn,V2,160,164,2.5
+container,YOKOHAMA KO,speed_2kn,V2,501,502,0.19960079840319359
+container,BRISBANE,dwell_3h,T3,331,331,0.0
+container,CAT LAI,dwell_3h,T3,184,185,0.5434782608695652
+container,CHI-LUNG,dwell_3h,T3,123,124,0.8130081300813009
+container,FREMANTLE,dwell_3h,T3,301,302,0.33222591362126247
+container,HONG KONG,dwell_3h,T3,722,725,0.41551246537396125
+container,JAKARTA,dwell_3h,T3,251,252,0.398406374501992
+container,KAO-HSIUNG,dwell_3h,T3,417,421,0.9592326139088728
+container,KOBE,dwell_3h,T3,454,473,4.185022026431718
+container,LAEM CHABANG,dwell_3h,T3,150,152,1.3333333333333335
+container,MANILA,dwell_3h,T3,73,74,1.36986301369863
+container,MELBOURNE,dwell_3h,T3,311,311,0.0
+container,NAGOYA KO,dwell_3h,T3,564,575,1.950354609929078
+container,NINGBO,dwell_3h,T3,142,142,0.0
+container,OSAKA,dwell_3h,T3,165,168,1.8181818181818181
+container,PHU MY,dwell_3h,T3,158,158,0.0
+container,PORT ADELAIDE,dwell_3h,T3,216,216,0.0
+container,PORT KLANG,dwell_3h,T3,616,621,0.8116883116883116
+container,QINGDAO GANG,dwell_3h,T3,101,102,0.9900990099009901
+container,SHANGHAI,dwell_3h,T3,183,183,0.0
+container,SHEKOU,dwell_3h,T3,466,466,0.0
+container,SHIMIZU KO,dwell_3h,T3,114,116,1.7543859649122806
+container,SINGAPORE,dwell_3h,T3,1487,1502,1.0087424344317417
+container,SURABAYA,dwell_3h,T3,68,68,0.0
+container,SYDNEY,dwell_3h,T3,337,337,0.0
+container,TAI-CHUNG KANG,dwell_3h,T3,145,147,1.3793103448275863
+container,TAN-SHUI,dwell_3h,T3,161,161,0.0
+container,TANJUNG PELEPAS,dwell_3h,T3,420,430,2.380952380952381
+container,TOKYO KO,dwell_3h,T3,612,616,0.6535947712418301
+container,XIAMEN,dwell_3h,T3,115,117,1.7391304347826086
+container,YANTIAN,dwell_3h,T3,83,83,0.0
+container,YOKKAICHI,dwell_3h,T3,160,177,10.625
+container,YOKOHAMA KO,dwell_3h,T3,501,507,1.1976047904191618
+container,BRISBANE,dwell_8h,T8,331,329,-0.6042296072507553
+container,CAT LAI,dwell_8h,T8,184,176,-4.3478260869565215
+container,CHI-LUNG,dwell_8h,T8,123,119,-3.2520325203252036
+container,FREMANTLE,dwell_8h,T8,301,300,-0.33222591362126247
+container,HONG KONG,dwell_8h,T8,722,679,-5.955678670360111
+container,JAKARTA,dwell_8h,T8,251,245,-2.3904382470119523
+container,KAO-HSIUNG,dwell_8h,T8,417,371,-11.031175059952037
+container,KOBE,dwell_8h,T8,454,398,-12.334801762114537
+container,LAEM CHABANG,dwell_8h,T8,150,143,-4.666666666666667
+container,MANILA,dwell_8h,T8,73,68,-6.8493150684931505
+container,MELBOURNE,dwell_8h,T8,311,311,0.0
+container,NAGOYA KO,dwell_8h,T8,564,487,-13.652482269503546
+container,NINGBO,dwell_8h,T8,142,124,-12.676056338028168
+container,OSAKA,dwell_8h,T8,165,141,-14.545454545454545
+container,PHU MY,dwell_8h,T8,158,142,-10.126582278481013
+container,PORT ADELAIDE,dwell_8h,T8,216,216,0.0
+container,PORT KLANG,dwell_8h,T8,616,607,-1.461038961038961
+container,QINGDAO GANG,dwell_8h,T8,101,92,-8.91089108910891
+container,SHANGHAI,dwell_8h,T8,183,159,-13.114754098360656
+container,SHEKOU,dwell_8h,T8,466,456,-2.1459227467811157
+container,SHIMIZU KO,dwell_8h,T8,114,100,-12.280701754385964
+container,SINGAPORE,dwell_8h,T8,1487,1460,-1.815736381977135
+container,SURABAYA,dwell_8h,T8,68,65,-4.411764705882353
+container,SYDNEY,dwell_8h,T8,337,337,0.0
+container,TAI-CHUNG KANG,dwell_8h,T8,145,129,-11.03448275862069
+container,TAN-SHUI,dwell_8h,T8,161,155,-3.7267080745341614
+container,TANJUNG PELEPAS,dwell_8h,T8,420,405,-3.571428571428571
+container,TOKYO KO,dwell_8h,T8,612,598,-2.287581699346405
+container,XIAMEN,dwell_8h,T8,115,106,-7.82608695652174
+container,YANTIAN,dwell_8h,T8,83,80,-3.614457831325301
+container,YOKKAICHI,dwell_8h,T8,160,99,-38.125
+container,YOKOHAMA KO,dwell_8h,T8,501,429,-14.37125748502994
+other_cargo,BANTEN,baseline,Default,60,60,0.0
+other_cargo,BATANGAS CITY,baseline,Default,97,97,0.0
+other_cargo,BRISBANE,baseline,Default,225,225,0.0
+other_cargo,CHIBA KO,baseline,Default,82,82,0.0
+other_cargo,DAMPIER,baseline,Default,89,89,0.0
+other_cargo,FREMANTLE,baseline,Default,230,230,0.0
+other_cargo,FUKUYAMA,baseline,Default,65,65,0.0
+other_cargo,GLADSTONE,baseline,Default,78,78,0.0
+other_cargo,HAKATA,baseline,Default,75,75,0.0
+other_cargo,HIROSHIMA,baseline,Default,111,111,0.0
+other_cargo,HITACHI,baseline,Default,142,142,0.0
+other_cargo,HONG KONG,baseline,Default,73,73,0.0
+other_cargo,HUANGPUXINGANG,baseline,Default,137,137,0.0
+other_cargo,INCHON,baseline,Default,56,56,0.0
+other_cargo,JAKARTA,baseline,Default,191,191,0.0
+other_cargo,KAKOGAWA,baseline,Default,58,58,0.0
+other_cargo,KANDA,baseline,Default,71,71,0.0
+other_cargo,KAO-HSIUNG,baseline,Default,83,83,0.0
+other_cargo,KASHIMA KO,baseline,Default,55,55,0.0
+other_cargo,KAWASAKI KO,baseline,Default,72,72,0.0
+other_cargo,KISARAZU KO,baseline,Default,103,103,0.0
+other_cargo,KO SI CHANG TERMINAL,baseline,Default,66,66,0.0
+other_cargo,KOBE,baseline,Default,355,355,0.0
+other_cargo,LAEM CHABANG,baseline,Default,244,244,0.0
+other_cargo,LIANYUNGANG,baseline,Default,56,56,0.0
+other_cargo,MANILA,baseline,Default,59,59,0.0
+other_cargo,MASAN,baseline,Default,88,88,0.0
+other_cargo,MELBOURNE,baseline,Default,187,187,0.0
+other_cargo,MIKAWA,baseline,Default,131,131,0.0
+other_cargo,MIZUSHIMA KO,baseline,Default,70,70,0.0
+other_cargo,MUTUREZIMA KO,baseline,Default,52,52,0.0
+other_cargo,NAGOYA KO,baseline,Default,540,540,0.0
+other_cargo,NEWCASTLE,baseline,Default,145,145,0.0
+other_cargo,OSAKA,baseline,Default,50,50,0.0
+other_cargo,PHU MY,baseline,Default,67,67,0.0
+other_cargo,PORT ADELAIDE,baseline,Default,99,99,0.0
+other_cargo,PORT HEDLAND,baseline,Default,160,160,0.0
+other_cargo,PORT KEMBLA,baseline,Default,191,191,0.0
+other_cargo,PORT KLANG,baseline,Default,211,211,0.0
+other_cargo,PYEONGTAEK HANG,baseline,Default,103,103,0.0
+other_cargo,SAKAI-SENBOKU,baseline,Default,120,120,0.0
+other_cargo,SHANGHAI,baseline,Default,191,191,0.0
+other_cargo,SIAM SEAPORT,baseline,Default,64,64,0.0
+other_cargo,SINGAPORE,baseline,Default,1597,1597,0.0
+other_cargo,TAI-CHUNG KANG,baseline,Default,73,73,0.0
+other_cargo,TAN-SHUI,baseline,Default,121,121,0.0
+other_cargo,THANH HO CHI MINH,baseline,Default,50,50,0.0
+other_cargo,TIANJIN XIN GANG,baseline,Default,136,136,0.0
+other_cargo,TOWNSVILLE,baseline,Default,65,65,0.0
+other_cargo,ULSAN,baseline,Default,77,77,0.0
+other_cargo,YEOSU,baseline,Default,71,71,0.0
+other_cargo,YOKOHAMA KO,baseline,Default,608,608,0.0
+other_cargo,BANTEN,radius_5km,R5,60,43,-28.333333333333332
+other_cargo,BATANGAS CITY,radius_5km,R5,97,87,-10.309278350515463
+other_cargo,BRISBANE,radius_5km,R5,225,180,-20.0
+other_cargo,CHIBA KO,radius_5km,R5,82,56,-31.70731707317073
+other_cargo,DAMPIER,radius_5km,R5,89,22,-75.28089887640449
+other_cargo,FREMANTLE,radius_5km,R5,230,148,-35.65217391304348
+other_cargo,FUKUYAMA,radius_5km,R5,65,52,-20.0
+other_cargo,GLADSTONE,radius_5km,R5,78,8,-89.74358974358975
+other_cargo,HAKATA,radius_5km,R5,75,14,-81.33333333333333
+other_cargo,HIROSHIMA,radius_5km,R5,111,85,-23.423423423423422
+other_cargo,HITACHI,radius_5km,R5,142,30,-78.87323943661971
+other_cargo,HONG KONG,radius_5km,R5,73,46,-36.986301369863014
+other_cargo,HUANGPUXINGANG,radius_5km,R5,137,43,-68.61313868613139
+other_cargo,INCHON,radius_5km,R5,56,43,-23.214285714285715
+other_cargo,JAKARTA,radius_5km,R5,191,176,-7.853403141361256
+other_cargo,KAKOGAWA,radius_5km,R5,58,46,-20.689655172413794
+other_cargo,KANDA,radius_5km,R5,71,64,-9.859154929577464
+other_cargo,KAO-HSIUNG,radius_5km,R5,83,33,-60.24096385542169
+other_cargo,KASHIMA KO,radius_5km,R5,55,36,-34.54545454545455
+other_cargo,KAWASAKI KO,radius_5km,R5,72,58,-19.444444444444446
+other_cargo,KISARAZU KO,radius_5km,R5,103,90,-12.62135922330097
+other_cargo,KO SI CHANG TERMINAL,radius_5km,R5,66,16,-75.75757575757575
+other_cargo,KOBE,radius_5km,R5,355,127,-64.22535211267606
+other_cargo,LAEM CHABANG,radius_5km,R5,244,230,-5.737704918032787
+other_cargo,LIANYUNGANG,radius_5km,R5,56,9,-83.92857142857143
+other_cargo,MANILA,radius_5km,R5,59,11,-81.35593220338984
+other_cargo,MASAN,radius_5km,R5,88,71,-19.318181818181817
+other_cargo,MELBOURNE,radius_5km,R5,187,169,-9.62566844919786
+other_cargo,MIKAWA,radius_5km,R5,131,111,-15.267175572519085
+other_cargo,MIZUSHIMA KO,radius_5km,R5,70,45,-35.714285714285715
+other_cargo,MUTUREZIMA KO,radius_5km,R5,52,21,-59.61538461538461
+other_cargo,NAGOYA KO,radius_5km,R5,540,473,-12.407407407407407
+other_cargo,NEWCASTLE,radius_5km,R5,145,56,-61.37931034482759
+other_cargo,OSAKA,radius_5km,R5,50,36,-28.000000000000004
+other_cargo,PHU MY,radius_5km,R5,67,33,-50.74626865671642
+other_cargo,PORT ADELAIDE,radius_5km,R5,99,74,-25.252525252525253
+other_cargo,PORT HEDLAND,radius_5km,R5,160,43,-73.125
+other_cargo,PORT KEMBLA,radius_5km,R5,191,163,-14.659685863874344
+other_cargo,PORT KLANG,radius_5km,R5,211,68,-67.77251184834124
+other_cargo,PYEONGTAEK HANG,radius_5km,R5,103,75,-27.184466019417474
+other_cargo,SAKAI-SENBOKU,radius_5km,R5,120,42,-65.0
+other_cargo,SHANGHAI,radius_5km,R5,191,161,-15.706806282722512
+other_cargo,SIAM SEAPORT,radius_5km,R5,64,58,-9.375
+other_cargo,SINGAPORE,radius_5km,R5,1597,1055,-33.93863494051346
+other_cargo,TAI-CHUNG KANG,radius_5km,R5,73,44,-39.726027397260275
+other_cargo,TAN-SHUI,radius_5km,R5,121,114,-5.785123966942149
+other_cargo,THANH HO CHI MINH,radius_5km,R5,50,42,-16.0
+other_cargo,TIANJIN XIN GANG,radius_5km,R5,136,21,-84.55882352941177
+other_cargo,TOWNSVILLE,radius_5km,R5,65,45,-30.76923076923077
+other_cargo,ULSAN,radius_5km,R5,77,14,-81.81818181818183
+other_cargo,YEOSU,radius_5km,R5,71,36,-49.29577464788733
+other_cargo,YOKOHAMA KO,radius_5km,R5,608,533,-12.335526315789473
+other_cargo,BANTEN,radius_15km,R15,60,60,0.0
+other_cargo,BATANGAS CITY,radius_15km,R15,97,100,3.0927835051546393
+other_cargo,BRISBANE,radius_15km,R15,225,226,0.4444444444444444
+other_cargo,CHIBA KO,radius_15km,R15,82,84,2.4390243902439024
+other_cargo,DAMPIER,radius_15km,R15,89,90,1.1235955056179776
+other_cargo,FREMANTLE,radius_15km,R15,230,243,5.6521739130434785
+other_cargo,FUKUYAMA,radius_15km,R15,65,65,0.0
+other_cargo,GLADSTONE,radius_15km,R15,78,79,1.282051282051282
+other_cargo,HAKATA,radius_15km,R15,75,77,2.666666666666667
+other_cargo,HIROSHIMA,radius_15km,R15,111,111,0.0
+other_cargo,HITACHI,radius_15km,R15,142,145,2.112676056338028
+other_cargo,HONG KONG,radius_15km,R15,73,74,1.36986301369863
+other_cargo,HUANGPUXINGANG,radius_15km,R15,137,138,0.7299270072992701
+other_cargo,INCHON,radius_15km,R15,56,57,1.7857142857142856
+other_cargo,JAKARTA,radius_15km,R15,191,193,1.0471204188481675
+other_cargo,KAKOGAWA,radius_15km,R15,58,59,1.7241379310344827
+other_cargo,KANDA,radius_15km,R15,71,72,1.4084507042253522
+other_cargo,KAO-HSIUNG,radius_15km,R15,83,86,3.614457831325301
+other_cargo,KASHIMA KO,radius_15km,R15,55,55,0.0
+other_cargo,KAWASAKI KO,radius_15km,R15,72,73,1.3888888888888888
+other_cargo,KISARAZU KO,radius_15km,R15,103,107,3.8834951456310676
+other_cargo,KO SI CHANG TERMINAL,radius_15km,R15,66,67,1.5151515151515151
+other_cargo,KOBE,radius_15km,R15,355,365,2.8169014084507045
+other_cargo,LAEM CHABANG,radius_15km,R15,244,247,1.2295081967213115
+other_cargo,LIANYUNGANG,radius_15km,R15,56,56,0.0
+other_cargo,MANILA,radius_15km,R15,59,84,42.3728813559322
+other_cargo,MASAN,radius_15km,R15,88,89,1.1363636363636365
+other_cargo,MELBOURNE,radius_15km,R15,187,189,1.06951871657754
+other_cargo,MIKAWA,radius_15km,R15,131,132,0.7633587786259541
+other_cargo,MIZUSHIMA KO,radius_15km,R15,70,70,0.0
+other_cargo,MUTUREZIMA KO,radius_15km,R15,52,52,0.0
+other_cargo,NAGOYA KO,radius_15km,R15,540,578,7.037037037037037
+other_cargo,NEWCASTLE,radius_15km,R15,145,148,2.0689655172413794
+other_cargo,OSAKA,radius_15km,R15,50,50,0.0
+other_cargo,PHU MY,radius_15km,R15,67,70,4.477611940298507
+other_cargo,PORT ADELAIDE,radius_15km,R15,99,99,0.0
+other_cargo,PORT HEDLAND,radius_15km,R15,160,166,3.75
+other_cargo,PORT KEMBLA,radius_15km,R15,191,191,0.0
+other_cargo,PORT KLANG,radius_15km,R15,211,212,0.47393364928909953
+other_cargo,PYEONGTAEK HANG,radius_15km,R15,103,106,2.912621359223301
+other_cargo,SAKAI-SENBOKU,radius_15km,R15,120,120,0.0
+other_cargo,SHANGHAI,radius_15km,R15,191,207,8.37696335078534
+other_cargo,SIAM SEAPORT,radius_15km,R15,64,65,1.5625
+other_cargo,SINGAPORE,radius_15km,R15,1597,1646,3.068252974326863
+other_cargo,TAI-CHUNG KANG,radius_15km,R15,73,76,4.10958904109589
+other_cargo,TAN-SHUI,radius_15km,R15,121,126,4.132231404958678
+other_cargo,THANH HO CHI MINH,radius_15km,R15,50,50,0.0
+other_cargo,TIANJIN XIN GANG,radius_15km,R15,136,145,6.61764705882353
+other_cargo,TOWNSVILLE,radius_15km,R15,65,65,0.0
+other_cargo,ULSAN,radius_15km,R15,77,77,0.0
+other_cargo,YEOSU,radius_15km,R15,71,75,5.633802816901409
+other_cargo,YOKOHAMA KO,radius_15km,R15,608,612,0.6578947368421052
+other_cargo,BANTEN,speed_0p5kn,V0.5,60,58,-3.3333333333333335
+other_cargo,BATANGAS CITY,speed_0p5kn,V0.5,97,97,0.0
+other_cargo,BRISBANE,speed_0p5kn,V0.5,225,224,-0.4444444444444444
+other_cargo,CHIBA KO,speed_0p5kn,V0.5,82,81,-1.2195121951219512
+other_cargo,DAMPIER,speed_0p5kn,V0.5,89,87,-2.247191011235955
+other_cargo,FREMANTLE,speed_0p5kn,V0.5,230,223,-3.0434782608695654
+other_cargo,FUKUYAMA,speed_0p5kn,V0.5,65,64,-1.5384615384615385
+other_cargo,GLADSTONE,speed_0p5kn,V0.5,78,78,0.0
+other_cargo,HAKATA,speed_0p5kn,V0.5,75,75,0.0
+other_cargo,HIROSHIMA,speed_0p5kn,V0.5,111,107,-3.6036036036036037
+other_cargo,HITACHI,speed_0p5kn,V0.5,142,141,-0.7042253521126761
+other_cargo,HONG KONG,speed_0p5kn,V0.5,73,72,-1.36986301369863
+other_cargo,HUANGPUXINGANG,speed_0p5kn,V0.5,137,136,-0.7299270072992701
+other_cargo,INCHON,speed_0p5kn,V0.5,56,56,0.0
+other_cargo,JAKARTA,speed_0p5kn,V0.5,191,191,0.0
+other_cargo,KAKOGAWA,speed_0p5kn,V0.5,58,58,0.0
+other_cargo,KANDA,speed_0p5kn,V0.5,71,66,-7.042253521126761
+other_cargo,KAO-HSIUNG,speed_0p5kn,V0.5,83,82,-1.2048192771084338
+other_cargo,KASHIMA KO,speed_0p5kn,V0.5,55,55,0.0
+other_cargo,KAWASAKI KO,speed_0p5kn,V0.5,72,71,-1.3888888888888888
+other_cargo,KISARAZU KO,speed_0p5kn,V0.5,103,103,0.0
+other_cargo,KO SI CHANG TERMINAL,speed_0p5kn,V0.5,66,66,0.0
+other_cargo,KOBE,speed_0p5kn,V0.5,355,354,-0.28169014084507044
+other_cargo,LAEM CHABANG,speed_0p5kn,V0.5,244,241,-1.2295081967213115
+other_cargo,LIANYUNGANG,speed_0p5kn,V0.5,56,55,-1.7857142857142856
+other_cargo,MANILA,speed_0p5kn,V0.5,59,57,-3.389830508474576
+other_cargo,MASAN,speed_0p5kn,V0.5,88,87,-1.1363636363636365
+other_cargo,MELBOURNE,speed_0p5kn,V0.5,187,187,0.0
+other_cargo,MIKAWA,speed_0p5kn,V0.5,131,125,-4.580152671755725
+other_cargo,MIZUSHIMA KO,speed_0p5kn,V0.5,70,70,0.0
+other_cargo,MUTUREZIMA KO,speed_0p5kn,V0.5,52,48,-7.6923076923076925
+other_cargo,NAGOYA KO,speed_0p5kn,V0.5,540,535,-0.9259259259259258
+other_cargo,NEWCASTLE,speed_0p5kn,V0.5,145,145,0.0
+other_cargo,OSAKA,speed_0p5kn,V0.5,50,50,0.0
+other_cargo,PHU MY,speed_0p5kn,V0.5,67,67,0.0
+other_cargo,PORT ADELAIDE,speed_0p5kn,V0.5,99,99,0.0
+other_cargo,PORT HEDLAND,speed_0p5kn,V0.5,160,160,0.0
+other_cargo,PORT KEMBLA,speed_0p5kn,V0.5,191,191,0.0
+other_cargo,PORT KLANG,speed_0p5kn,V0.5,211,209,-0.9478672985781991
+other_cargo,PYEONGTAEK HANG,speed_0p5kn,V0.5,103,101,-1.9417475728155338
+other_cargo,SAKAI-SENBOKU,speed_0p5kn,V0.5,120,120,0.0
+other_cargo,SHANGHAI,speed_0p5kn,V0.5,191,190,-0.5235602094240838
+other_cargo,SIAM SEAPORT,speed_0p5kn,V0.5,64,64,0.0
+other_cargo,SINGAPORE,speed_0p5kn,V0.5,1597,1579,-1.127113337507827
+other_cargo,TAI-CHUNG KANG,speed_0p5kn,V0.5,73,70,-4.10958904109589
+other_cargo,TAN-SHUI,speed_0p5kn,V0.5,121,118,-2.479338842975207
+other_cargo,THANH HO CHI MINH,speed_0p5kn,V0.5,50,49,-2.0
+other_cargo,TIANJIN XIN GANG,speed_0p5kn,V0.5,136,136,0.0
+other_cargo,TOWNSVILLE,speed_0p5kn,V0.5,65,64,-1.5384615384615385
+other_cargo,ULSAN,speed_0p5kn,V0.5,77,72,-6.493506493506493
+other_cargo,YEOSU,speed_0p5kn,V0.5,71,70,-1.4084507042253522
+other_cargo,YOKOHAMA KO,speed_0p5kn,V0.5,608,601,-1.151315789473684
+other_cargo,BANTEN,speed_2kn,V2,60,60,0.0
+other_cargo,BATANGAS CITY,speed_2kn,V2,97,97,0.0
+other_cargo,BRISBANE,speed_2kn,V2,225,225,0.0
+other_cargo,CHIBA KO,speed_2kn,V2,82,83,1.2195121951219512
+other_cargo,DAMPIER,speed_2kn,V2,89,89,0.0
+other_cargo,FREMANTLE,speed_2kn,V2,230,230,0.0
+other_cargo,FUKUYAMA,speed_2kn,V2,65,65,0.0
+other_cargo,GLADSTONE,speed_2kn,V2,78,78,0.0
+other_cargo,HAKATA,speed_2kn,V2,75,77,2.666666666666667
+other_cargo,HIROSHIMA,speed_2kn,V2,111,111,0.0
+other_cargo,HITACHI,speed_2kn,V2,142,144,1.4084507042253522
+other_cargo,HONG KONG,speed_2kn,V2,73,76,4.10958904109589
+other_cargo,HUANGPUXINGANG,speed_2kn,V2,137,137,0.0
+other_cargo,INCHON,speed_2kn,V2,56,56,0.0
+other_cargo,JAKARTA,speed_2kn,V2,191,191,0.0
+other_cargo,KAKOGAWA,speed_2kn,V2,58,58,0.0
+other_cargo,KANDA,speed_2kn,V2,71,73,2.8169014084507045
+other_cargo,KAO-HSIUNG,speed_2kn,V2,83,85,2.4096385542168677
+other_cargo,KASHIMA KO,speed_2kn,V2,55,55,0.0
+other_cargo,KAWASAKI KO,speed_2kn,V2,72,72,0.0
+other_cargo,KISARAZU KO,speed_2kn,V2,103,103,0.0
+other_cargo,KO SI CHANG TERMINAL,speed_2kn,V2,66,66,0.0
+other_cargo,KOBE,speed_2kn,V2,355,356,0.28169014084507044
+other_cargo,LAEM CHABANG,speed_2kn,V2,244,244,0.0
+other_cargo,LIANYUNGANG,speed_2kn,V2,56,56,0.0
+other_cargo,MANILA,speed_2kn,V2,59,59,0.0
+other_cargo,MASAN,speed_2kn,V2,88,89,1.1363636363636365
+other_cargo,MELBOURNE,speed_2kn,V2,187,187,0.0
+other_cargo,MIKAWA,speed_2kn,V2,131,133,1.5267175572519083
+other_cargo,MIZUSHIMA KO,speed_2kn,V2,70,70,0.0
+other_cargo,MUTUREZIMA KO,speed_2kn,V2,52,52,0.0
+other_cargo,NAGOYA KO,speed_2kn,V2,540,544,0.7407407407407408
+other_cargo,NEWCASTLE,speed_2kn,V2,145,145,0.0
+other_cargo,OSAKA,speed_2kn,V2,50,51,2.0
+other_cargo,PHU MY,speed_2kn,V2,67,67,0.0
+other_cargo,PORT ADELAIDE,speed_2kn,V2,99,99,0.0
+other_cargo,PORT HEDLAND,speed_2kn,V2,160,160,0.0
+other_cargo,PORT KEMBLA,speed_2kn,V2,191,191,0.0
+other_cargo,PORT KLANG,speed_2kn,V2,211,211,0.0
+other_cargo,PYEONGTAEK HANG,speed_2kn,V2,103,104,0.9708737864077669
+other_cargo,SAKAI-SENBOKU,speed_2kn,V2,120,120,0.0
+other_cargo,SHANGHAI,speed_2kn,V2,191,191,0.0
+other_cargo,SIAM SEAPORT,speed_2kn,V2,64,64,0.0
+other_cargo,SINGAPORE,speed_2kn,V2,1597,1598,0.06261740763932373
+other_cargo,TAI-CHUNG KANG,speed_2kn,V2,73,74,1.36986301369863
+other_cargo,TAN-SHUI,speed_2kn,V2,121,128,5.785123966942149
+other_cargo,THANH HO CHI MINH,speed_2kn,V2,50,50,0.0
+other_cargo,TIANJIN XIN GANG,speed_2kn,V2,136,136,0.0
+other_cargo,TOWNSVILLE,speed_2kn,V2,65,65,0.0
+other_cargo,ULSAN,speed_2kn,V2,77,79,2.5974025974025974
+other_cargo,YEOSU,speed_2kn,V2,71,73,2.8169014084507045
+other_cargo,YOKOHAMA KO,speed_2kn,V2,608,609,0.1644736842105263
+other_cargo,BANTEN,dwell_3h,T3,60,62,3.3333333333333335
+other_cargo,BATANGAS CITY,dwell_3h,T3,97,104,7.216494845360824
+other_cargo,BRISBANE,dwell_3h,T3,225,225,0.0
+other_cargo,CHIBA KO,dwell_3h,T3,82,89,8.536585365853659
+other_cargo,DAMPIER,dwell_3h,T3,89,89,0.0
+other_cargo,FREMANTLE,dwell_3h,T3,230,231,0.43478260869565216
+other_cargo,FUKUYAMA,dwell_3h,T3,65,65,0.0
+other_cargo,GLADSTONE,dwell_3h,T3,78,78,0.0
+other_cargo,HAKATA,dwell_3h,T3,75,79,5.333333333333334
+other_cargo,HIROSHIMA,dwell_3h,T3,111,116,4.504504504504505
+other_cargo,HITACHI,dwell_3h,T3,142,150,5.633802816901409
+other_cargo,HONG KONG,dwell_3h,T3,73,99,35.61643835616438
+other_cargo,HUANGPUXINGANG,dwell_3h,T3,137,138,0.7299270072992701
+other_cargo,INCHON,dwell_3h,T3,56,56,0.0
+other_cargo,JAKARTA,dwell_3h,T3,191,191,0.0
+other_cargo,KAKOGAWA,dwell_3h,T3,58,59,1.7241379310344827
+other_cargo,KANDA,dwell_3h,T3,71,81,14.084507042253522
+other_cargo,KAO-HSIUNG,dwell_3h,T3,83,84,1.2048192771084338
+other_cargo,KASHIMA KO,dwell_3h,T3,55,55,0.0
+other_cargo,KAWASAKI KO,dwell_3h,T3,72,74,2.7777777777777777
+other_cargo,KISARAZU KO,dwell_3h,T3,103,103,0.0
+other_cargo,KO SI CHANG TERMINAL,dwell_3h,T3,66,67,1.5151515151515151
+other_cargo,KOBE,dwell_3h,T3,355,359,1.1267605633802817
+other_cargo,LAEM CHABANG,dwell_3h,T3,244,245,0.4098360655737705
+other_cargo,LIANYUNGANG,dwell_3h,T3,56,56,0.0
+other_cargo,MANILA,dwell_3h,T3,59,61,3.389830508474576
+other_cargo,MASAN,dwell_3h,T3,88,94,6.8181818181818175
+other_cargo,MELBOURNE,dwell_3h,T3,187,187,0.0
+other_cargo,MIKAWA,dwell_3h,T3,131,142,8.396946564885496
+other_cargo,MIZUSHIMA KO,dwell_3h,T3,70,71,1.4285714285714286
+other_cargo,MUTUREZIMA KO,dwell_3h,T3,52,54,3.8461538461538463
+other_cargo,NAGOYA KO,dwell_3h,T3,540,555,2.7777777777777777
+other_cargo,NEWCASTLE,dwell_3h,T3,145,145,0.0
+other_cargo,OSAKA,dwell_3h,T3,50,52,4.0
+other_cargo,PHU MY,dwell_3h,T3,67,67,0.0
+other_cargo,PORT ADELAIDE,dwell_3h,T3,99,101,2.0202020202020203
+other_cargo,PORT HEDLAND,dwell_3h,T3,160,160,0.0
+other_cargo,PORT KEMBLA,dwell_3h,T3,191,191,0.0
+other_cargo,PORT KLANG,dwell_3h,T3,211,212,0.47393364928909953
+other_cargo,PYEONGTAEK HANG,dwell_3h,T3,103,114,10.679611650485436
+other_cargo,SAKAI-SENBOKU,dwell_3h,T3,120,121,0.8333333333333334
+other_cargo,SHANGHAI,dwell_3h,T3,191,193,1.0471204188481675
+other_cargo,SIAM SEAPORT,dwell_3h,T3,64,64,0.0
+other_cargo,SINGAPORE,dwell_3h,T3,1597,1604,0.4383218534752661
+other_cargo,TAI-CHUNG KANG,dwell_3h,T3,73,79,8.21917808219178
+other_cargo,TAN-SHUI,dwell_3h,T3,121,143,18.181818181818183
+other_cargo,THANH HO CHI MINH,dwell_3h,T3,50,50,0.0
+other_cargo,TIANJIN XIN GANG,dwell_3h,T3,136,136,0.0
+other_cargo,TOWNSVILLE,dwell_3h,T3,65,66,1.5384615384615385
+other_cargo,ULSAN,dwell_3h,T3,77,85,10.38961038961039
+other_cargo,YEOSU,dwell_3h,T3,71,74,4.225352112676056
+other_cargo,YOKOHAMA KO,dwell_3h,T3,608,617,1.4802631578947367
+other_cargo,BANTEN,dwell_8h,T8,60,53,-11.666666666666666
+other_cargo,BATANGAS CITY,dwell_8h,T8,97,68,-29.896907216494846
+other_cargo,BRISBANE,dwell_8h,T8,225,213,-5.333333333333334
+other_cargo,CHIBA KO,dwell_8h,T8,82,65,-20.73170731707317
+other_cargo,DAMPIER,dwell_8h,T8,89,86,-3.3707865168539324
+other_cargo,FREMANTLE,dwell_8h,T8,230,221,-3.91304347826087
+other_cargo,FUKUYAMA,dwell_8h,T8,65,55,-15.384615384615385
+other_cargo,GLADSTONE,dwell_8h,T8,78,68,-12.82051282051282
+other_cargo,HAKATA,dwell_8h,T8,75,66,-12.0
+other_cargo,HIROSHIMA,dwell_8h,T8,111,79,-28.82882882882883
+other_cargo,HITACHI,dwell_8h,T8,142,96,-32.3943661971831
+other_cargo,HONG KONG,dwell_8h,T8,73,31,-57.534246575342465
+other_cargo,HUANGPUXINGANG,dwell_8h,T8,137,121,-11.678832116788321
+other_cargo,INCHON,dwell_8h,T8,56,46,-17.857142857142858
+other_cargo,JAKARTA,dwell_8h,T8,191,177,-7.329842931937172
+other_cargo,KAKOGAWA,dwell_8h,T8,58,43,-25.862068965517242
+other_cargo,KANDA,dwell_8h,T8,71,37,-47.88732394366197
+other_cargo,KAO-HSIUNG,dwell_8h,T8,83,75,-9.63855421686747
+other_cargo,KASHIMA KO,dwell_8h,T8,55,43,-21.818181818181817
+other_cargo,KAWASAKI KO,dwell_8h,T8,72,62,-13.88888888888889
+other_cargo,KISARAZU KO,dwell_8h,T8,103,93,-9.70873786407767
+other_cargo,KO SI CHANG TERMINAL,dwell_8h,T8,66,59,-10.606060606060606
+other_cargo,KOBE,dwell_8h,T8,355,296,-16.619718309859156
+other_cargo,LAEM CHABANG,dwell_8h,T8,244,214,-12.295081967213115
+other_cargo,LIANYUNGANG,dwell_8h,T8,56,47,-16.071428571428573
+other_cargo,MANILA,dwell_8h,T8,59,48,-18.64406779661017
+other_cargo,MASAN,dwell_8h,T8,88,69,-21.59090909090909
+other_cargo,MELBOURNE,dwell_8h,T8,187,182,-2.6737967914438503
+other_cargo,MIKAWA,dwell_8h,T8,131,70,-46.56488549618321
+other_cargo,MIZUSHIMA KO,dwell_8h,T8,70,60,-14.285714285714285
+other_cargo,MUTUREZIMA KO,dwell_8h,T8,52,44,-15.384615384615385
+other_cargo,NAGOYA KO,dwell_8h,T8,540,417,-22.77777777777778
+other_cargo,NEWCASTLE,dwell_8h,T8,145,128,-11.724137931034482
+other_cargo,OSAKA,dwell_8h,T8,50,41,-18.0
+other_cargo,PHU MY,dwell_8h,T8,67,60,-10.44776119402985
+other_cargo,PORT ADELAIDE,dwell_8h,T8,99,84,-15.151515151515152
+other_cargo,PORT HEDLAND,dwell_8h,T8,160,145,-9.375
+other_cargo,PORT KEMBLA,dwell_8h,T8,191,178,-6.806282722513089
+other_cargo,PORT KLANG,dwell_8h,T8,211,179,-15.165876777251185
+other_cargo,PYEONGTAEK HANG,dwell_8h,T8,103,85,-17.475728155339805
+other_cargo,SAKAI-SENBOKU,dwell_8h,T8,120,90,-25.0
+other_cargo,SHANGHAI,dwell_8h,T8,191,174,-8.900523560209423
+other_cargo,SIAM SEAPORT,dwell_8h,T8,64,58,-9.375
+other_cargo,SINGAPORE,dwell_8h,T8,1597,1386,-13.212273011897308
+other_cargo,TAI-CHUNG KANG,dwell_8h,T8,73,50,-31.506849315068493
+other_cargo,TAN-SHUI,dwell_8h,T8,121,63,-47.93388429752066
+other_cargo,THANH HO CHI MINH,dwell_8h,T8,50,42,-16.0
+other_cargo,TIANJIN XIN GANG,dwell_8h,T8,136,113,-16.911764705882355
+other_cargo,TOWNSVILLE,dwell_8h,T8,65,60,-7.6923076923076925
+other_cargo,ULSAN,dwell_8h,T8,77,57,-25.97402597402597
+other_cargo,YEOSU,dwell_8h,T8,71,58,-18.30985915492958
+other_cargo,YOKOHAMA KO,dwell_8h,T8,608,463,-23.848684210526315
+tanker,BATANGAS CITY,baseline,Default,64,64,0.0
+tanker,BRISBANE,baseline,Default,193,193,0.0
+tanker,CHIBA KO,baseline,Default,76,76,0.0
+tanker,DAESAN HANG,baseline,Default,66,66,0.0
+tanker,DAMPIER,baseline,Default,119,119,0.0
+tanker,DARWIN,baseline,Default,51,51,0.0
+tanker,FREMANTLE,baseline,Default,66,66,0.0
+tanker,GEELONG,baseline,Default,68,68,0.0
+tanker,GLADSTONE,baseline,Default,103,103,0.0
+tanker,JOHOR,baseline,Default,129,129,0.0
+tanker,KAO-HSIUNG,baseline,Default,113,113,0.0
+tanker,KASHIMA KO,baseline,Default,55,55,0.0
+tanker,KAWASAKI KO,baseline,Default,142,142,0.0
+tanker,KOBE,baseline,Default,162,162,0.0
+tanker,KUANTAN NEW PORT,baseline,Default,59,59,0.0
+tanker,MACKAY,baseline,Default,51,51,0.0
+tanker,MAILIAO,baseline,Default,77,77,0.0
+tanker,MAP TA PHUT,baseline,Default,100,100,0.0
+tanker,MELBOURNE,baseline,Default,136,136,0.0
+tanker,OITA KO,baseline,Default,52,52,0.0
+tanker,PELABUHAN SUNGAI UDANG,baseline,Default,52,52,0.0
+tanker,PORT ADELAIDE,baseline,Default,71,71,0.0
+tanker,PORT KLANG,baseline,Default,92,92,0.0
+tanker,SAKAI-SENBOKU,baseline,Default,57,57,0.0
+tanker,SINGAPORE,baseline,Default,1198,1198,0.0
+tanker,SYDNEY,baseline,Default,144,144,0.0
+tanker,TAI-CHUNG KANG,baseline,Default,60,60,0.0
+tanker,TANJUNG PELEPAS,baseline,Default,77,77,0.0
+tanker,TOWNSVILLE,baseline,Default,54,54,0.0
+tanker,ULSAN,baseline,Default,345,345,0.0
+tanker,WAKAYAMA-SHIMOTSU KO,baseline,Default,70,70,0.0
+tanker,YEOSU,baseline,Default,208,208,0.0
+tanker,YOKOHAMA KO,baseline,Default,143,143,0.0
+tanker,BATANGAS CITY,radius_5km,R5,64,18,-71.875
+tanker,BRISBANE,radius_5km,R5,193,158,-18.134715025906736
+tanker,CHIBA KO,radius_5km,R5,76,3,-96.05263157894737
+tanker,DAESAN HANG,radius_5km,R5,66,25,-62.121212121212125
+tanker,DAMPIER,radius_5km,R5,119,23,-80.67226890756302
+tanker,DARWIN,radius_5km,R5,51,17,-66.66666666666666
+tanker,FREMANTLE,radius_5km,R5,66,29,-56.060606060606055
+tanker,GEELONG,radius_5km,R5,68,55,-19.11764705882353
+tanker,GLADSTONE,radius_5km,R5,103,34,-66.99029126213593
+tanker,JOHOR,radius_5km,R5,129,60,-53.48837209302325
+tanker,KAO-HSIUNG,radius_5km,R5,113,59,-47.78761061946903
+tanker,KASHIMA KO,radius_5km,R5,55,9,-83.63636363636363
+tanker,KAWASAKI KO,radius_5km,R5,142,63,-55.633802816901415
+tanker,KOBE,radius_5km,R5,162,17,-89.50617283950618
+tanker,KUANTAN NEW PORT,radius_5km,R5,59,32,-45.76271186440678
+tanker,MACKAY,radius_5km,R5,51,44,-13.725490196078432
+tanker,MAILIAO,radius_5km,R5,77,46,-40.25974025974026
+tanker,MAP TA PHUT,radius_5km,R5,100,48,-52.0
+tanker,MELBOURNE,radius_5km,R5,136,128,-5.88235294117647
+tanker,OITA KO,radius_5km,R5,52,18,-65.38461538461539
+tanker,PELABUHAN SUNGAI UDANG,radius_5km,R5,52,39,-25.0
+tanker,PORT ADELAIDE,radius_5km,R5,71,61,-14.084507042253522
+tanker,PORT KLANG,radius_5km,R5,92,23,-75.0
+tanker,SAKAI-SENBOKU,radius_5km,R5,57,19,-66.66666666666666
+tanker,SINGAPORE,radius_5km,R5,1198,603,-49.666110183639404
+tanker,SYDNEY,radius_5km,R5,144,110,-23.61111111111111
+tanker,TAI-CHUNG KANG,radius_5km,R5,60,29,-51.66666666666667
+tanker,TANJUNG PELEPAS,radius_5km,R5,77,52,-32.467532467532465
+tanker,TOWNSVILLE,radius_5km,R5,54,49,-9.25925925925926
+tanker,ULSAN,radius_5km,R5,345,157,-54.492753623188406
+tanker,WAKAYAMA-SHIMOTSU KO,radius_5km,R5,70,0,-100.0
+tanker,YEOSU,radius_5km,R5,208,40,-80.76923076923077
+tanker,YOKOHAMA KO,radius_5km,R5,143,20,-86.01398601398601
+tanker,BATANGAS CITY,radius_15km,R15,64,66,3.125
+tanker,BRISBANE,radius_15km,R15,193,198,2.5906735751295336
+tanker,CHIBA KO,radius_15km,R15,76,97,27.631578947368425
+tanker,DAESAN HANG,radius_15km,R15,66,70,6.0606060606060606
+tanker,DAMPIER,radius_15km,R15,119,121,1.680672268907563
+tanker,DARWIN,radius_15km,R15,51,54,5.88235294117647
+tanker,FREMANTLE,radius_15km,R15,66,67,1.5151515151515151
+tanker,GEELONG,radius_15km,R15,68,69,1.4705882352941175
+tanker,GLADSTONE,radius_15km,R15,103,107,3.8834951456310676
+tanker,JOHOR,radius_15km,R15,129,154,19.379844961240313
+tanker,KAO-HSIUNG,radius_15km,R15,113,113,0.0
+tanker,KASHIMA KO,radius_15km,R15,55,58,5.454545454545454
+tanker,KAWASAKI KO,radius_15km,R15,142,146,2.8169014084507045
+tanker,KOBE,radius_15km,R15,162,165,1.8518518518518516
+tanker,KUANTAN NEW PORT,radius_15km,R15,59,60,1.694915254237288
+tanker,MACKAY,radius_15km,R15,51,51,0.0
+tanker,MAILIAO,radius_15km,R15,77,79,2.5974025974025974
+tanker,MAP TA PHUT,radius_15km,R15,100,105,5.0
+tanker,MELBOURNE,radius_15km,R15,136,142,4.411764705882353
+tanker,OITA KO,radius_15km,R15,52,52,0.0
+tanker,PELABUHAN SUNGAI UDANG,radius_15km,R15,52,62,19.230769230769234
+tanker,PORT ADELAIDE,radius_15km,R15,71,71,0.0
+tanker,PORT KLANG,radius_15km,R15,92,94,2.1739130434782608
+tanker,SAKAI-SENBOKU,radius_15km,R15,57,61,7.017543859649122
+tanker,SINGAPORE,radius_15km,R15,1198,1300,8.514190317195327
+tanker,SYDNEY,radius_15km,R15,144,150,4.166666666666666
+tanker,TAI-CHUNG KANG,radius_15km,R15,60,62,3.3333333333333335
+tanker,TANJUNG PELEPAS,radius_15km,R15,77,99,28.57142857142857
+tanker,TOWNSVILLE,radius_15km,R15,54,56,3.7037037037037033
+tanker,ULSAN,radius_15km,R15,345,349,1.1594202898550725
+tanker,WAKAYAMA-SHIMOTSU KO,radius_15km,R15,70,80,14.285714285714285
+tanker,YEOSU,radius_15km,R15,208,236,13.461538461538462
+tanker,YOKOHAMA KO,radius_15km,R15,143,145,1.3986013986013985
+tanker,BATANGAS CITY,speed_0p5kn,V0.5,64,62,-3.125
+tanker,BRISBANE,speed_0p5kn,V0.5,193,193,0.0
+tanker,CHIBA KO,speed_0p5kn,V0.5,76,74,-2.631578947368421
+tanker,DAESAN HANG,speed_0p5kn,V0.5,66,65,-1.5151515151515151
+tanker,DAMPIER,speed_0p5kn,V0.5,119,119,0.0
+tanker,DARWIN,speed_0p5kn,V0.5,51,51,0.0
+tanker,FREMANTLE,speed_0p5kn,V0.5,66,66,0.0
+tanker,GEELONG,speed_0p5kn,V0.5,68,68,0.0
+tanker,GLADSTONE,speed_0p5kn,V0.5,103,103,0.0
+tanker,JOHOR,speed_0p5kn,V0.5,129,127,-1.550387596899225
+tanker,KAO-HSIUNG,speed_0p5kn,V0.5,113,113,0.0
+tanker,KASHIMA KO,speed_0p5kn,V0.5,55,47,-14.545454545454545
+tanker,KAWASAKI KO,speed_0p5kn,V0.5,142,142,0.0
+tanker,KOBE,speed_0p5kn,V0.5,162,156,-3.7037037037037033
+tanker,KUANTAN NEW PORT,speed_0p5kn,V0.5,59,59,0.0
+tanker,MACKAY,speed_0p5kn,V0.5,51,51,0.0
+tanker,MAILIAO,speed_0p5kn,V0.5,77,77,0.0
+tanker,MAP TA PHUT,speed_0p5kn,V0.5,100,99,-1.0
+tanker,MELBOURNE,speed_0p5kn,V0.5,136,135,-0.7352941176470588
+tanker,OITA KO,speed_0p5kn,V0.5,52,52,0.0
+tanker,PELABUHAN SUNGAI UDANG,speed_0p5kn,V0.5,52,52,0.0
+tanker,PORT ADELAIDE,speed_0p5kn,V0.5,71,71,0.0
+tanker,PORT KLANG,speed_0p5kn,V0.5,92,87,-5.434782608695652
+tanker,SAKAI-SENBOKU,speed_0p5kn,V0.5,57,54,-5.263157894736842
+tanker,SINGAPORE,speed_0p5kn,V0.5,1198,1189,-0.7512520868113522
+tanker,SYDNEY,speed_0p5kn,V0.5,144,143,-0.6944444444444444
+tanker,TAI-CHUNG KANG,speed_0p5kn,V0.5,60,58,-3.3333333333333335
+tanker,TANJUNG PELEPAS,speed_0p5kn,V0.5,77,77,0.0
+tanker,TOWNSVILLE,speed_0p5kn,V0.5,54,54,0.0
+tanker,ULSAN,speed_0p5kn,V0.5,345,340,-1.4492753623188406
+tanker,WAKAYAMA-SHIMOTSU KO,speed_0p5kn,V0.5,70,63,-10.0
+tanker,YEOSU,speed_0p5kn,V0.5,208,206,-0.9615384615384616
+tanker,YOKOHAMA KO,speed_0p5kn,V0.5,143,140,-2.097902097902098
+tanker,BATANGAS CITY,speed_2kn,V2,64,64,0.0
+tanker,BRISBANE,speed_2kn,V2,193,193,0.0
+tanker,CHIBA KO,speed_2kn,V2,76,76,0.0
+tanker,DAESAN HANG,speed_2kn,V2,66,66,0.0
+tanker,DAMPIER,speed_2kn,V2,119,119,0.0
+tanker,DARWIN,speed_2kn,V2,51,51,0.0
+tanker,FREMANTLE,speed_2kn,V2,66,66,0.0
+tanker,GEELONG,speed_2kn,V2,68,68,0.0
+tanker,GLADSTONE,speed_2kn,V2,103,103,0.0
+tanker,JOHOR,speed_2kn,V2,129,130,0.7751937984496124
+tanker,KAO-HSIUNG,speed_2kn,V2,113,113,0.0
+tanker,KASHIMA KO,speed_2kn,V2,55,56,1.8181818181818181
+tanker,KAWASAKI KO,speed_2kn,V2,142,142,0.0
+tanker,KOBE,speed_2kn,V2,162,163,0.6172839506172839
+tanker,KUANTAN NEW PORT,speed_2kn,V2,59,59,0.0
+tanker,MACKAY,speed_2kn,V2,51,51,0.0
+tanker,MAILIAO,speed_2kn,V2,77,77,0.0
+tanker,MAP TA PHUT,speed_2kn,V2,100,101,1.0
+tanker,MELBOURNE,speed_2kn,V2,136,136,0.0
+tanker,OITA KO,speed_2kn,V2,52,52,0.0
+tanker,PELABUHAN SUNGAI UDANG,speed_2kn,V2,52,52,0.0
+tanker,PORT ADELAIDE,speed_2kn,V2,71,71,0.0
+tanker,PORT KLANG,speed_2kn,V2,92,92,0.0
+tanker,SAKAI-SENBOKU,speed_2kn,V2,57,57,0.0
+tanker,SINGAPORE,speed_2kn,V2,1198,1199,0.08347245409015025
+tanker,SYDNEY,speed_2kn,V2,144,144,0.0
+tanker,TAI-CHUNG KANG,speed_2kn,V2,60,60,0.0
+tanker,TANJUNG PELEPAS,speed_2kn,V2,77,78,1.2987012987012987
+tanker,TOWNSVILLE,speed_2kn,V2,54,54,0.0
+tanker,ULSAN,speed_2kn,V2,345,345,0.0
+tanker,WAKAYAMA-SHIMOTSU KO,speed_2kn,V2,70,71,1.4285714285714286
+tanker,YEOSU,speed_2kn,V2,208,209,0.4807692307692308
+tanker,YOKOHAMA KO,speed_2kn,V2,143,143,0.0
+tanker,BATANGAS CITY,dwell_3h,T3,64,67,4.6875
+tanker,BRISBANE,dwell_3h,T3,193,198,2.5906735751295336
+tanker,CHIBA KO,dwell_3h,T3,76,85,11.842105263157894
+tanker,DAESAN HANG,dwell_3h,T3,66,67,1.5151515151515151
+tanker,DAMPIER,dwell_3h,T3,119,119,0.0
+tanker,DARWIN,dwell_3h,T3,51,51,0.0
+tanker,FREMANTLE,dwell_3h,T3,66,66,0.0
+tanker,GEELONG,dwell_3h,T3,68,69,1.4705882352941175
+tanker,GLADSTONE,dwell_3h,T3,103,103,0.0
+tanker,JOHOR,dwell_3h,T3,129,138,6.976744186046512
+tanker,KAO-HSIUNG,dwell_3h,T3,113,114,0.8849557522123894
+tanker,KASHIMA KO,dwell_3h,T3,55,59,7.2727272727272725
+tanker,KAWASAKI KO,dwell_3h,T3,142,145,2.112676056338028
+tanker,KOBE,dwell_3h,T3,162,194,19.753086419753085
+tanker,KUANTAN NEW PORT,dwell_3h,T3,59,59,0.0
+tanker,MACKAY,dwell_3h,T3,51,51,0.0
+tanker,MAILIAO,dwell_3h,T3,77,79,2.5974025974025974
+tanker,MAP TA PHUT,dwell_3h,T3,100,103,3.0
+tanker,MELBOURNE,dwell_3h,T3,136,136,0.0
+tanker,OITA KO,dwell_3h,T3,52,54,3.8461538461538463
+tanker,PELABUHAN SUNGAI UDANG,dwell_3h,T3,52,53,1.9230769230769231
+tanker,PORT ADELAIDE,dwell_3h,T3,71,71,0.0
+tanker,PORT KLANG,dwell_3h,T3,92,96,4.3478260869565215
+tanker,SAKAI-SENBOKU,dwell_3h,T3,57,60,5.263157894736842
+tanker,SINGAPORE,dwell_3h,T3,1198,1220,1.8363939899833055
+tanker,SYDNEY,dwell_3h,T3,144,148,2.7777777777777777
+tanker,TAI-CHUNG KANG,dwell_3h,T3,60,68,13.333333333333334
+tanker,TANJUNG PELEPAS,dwell_3h,T3,77,79,2.5974025974025974
+tanker,TOWNSVILLE,dwell_3h,T3,54,56,3.7037037037037033
+tanker,ULSAN,dwell_3h,T3,345,352,2.0289855072463765
+tanker,WAKAYAMA-SHIMOTSU KO,dwell_3h,T3,70,76,8.571428571428571
+tanker,YEOSU,dwell_3h,T3,208,214,2.8846153846153846
+tanker,YOKOHAMA KO,dwell_3h,T3,143,147,2.797202797202797
+tanker,BATANGAS CITY,dwell_8h,T8,64,62,-3.125
+tanker,BRISBANE,dwell_8h,T8,193,188,-2.5906735751295336
+tanker,CHIBA KO,dwell_8h,T8,76,64,-15.789473684210526
+tanker,DAESAN HANG,dwell_8h,T8,66,62,-6.0606060606060606
+tanker,DAMPIER,dwell_8h,T8,119,118,-0.8403361344537815
+tanker,DARWIN,dwell_8h,T8,51,48,-5.88235294117647
+tanker,FREMANTLE,dwell_8h,T8,66,65,-1.5151515151515151
+tanker,GEELONG,dwell_8h,T8,68,66,-2.941176470588235
+tanker,GLADSTONE,dwell_8h,T8,103,100,-2.912621359223301
+tanker,JOHOR,dwell_8h,T8,129,112,-13.178294573643413
+tanker,KAO-HSIUNG,dwell_8h,T8,113,102,-9.734513274336283
+tanker,KASHIMA KO,dwell_8h,T8,55,48,-12.727272727272727
+tanker,KAWASAKI KO,dwell_8h,T8,142,130,-8.450704225352112
+tanker,KOBE,dwell_8h,T8,162,132,-18.51851851851852
+tanker,KUANTAN NEW PORT,dwell_8h,T8,59,56,-5.084745762711865
+tanker,MACKAY,dwell_8h,T8,51,50,-1.9607843137254901
+tanker,MAILIAO,dwell_8h,T8,77,75,-2.5974025974025974
+tanker,MAP TA PHUT,dwell_8h,T8,100,94,-6.0
+tanker,MELBOURNE,dwell_8h,T8,136,134,-1.4705882352941175
+tanker,OITA KO,dwell_8h,T8,52,48,-7.6923076923076925
+tanker,PELABUHAN SUNGAI UDANG,dwell_8h,T8,52,47,-9.615384615384617
+tanker,PORT ADELAIDE,dwell_8h,T8,71,70,-1.4084507042253522
+tanker,PORT KLANG,dwell_8h,T8,92,83,-9.782608695652174
+tanker,SAKAI-SENBOKU,dwell_8h,T8,57,43,-24.561403508771928
+tanker,SINGAPORE,dwell_8h,T8,1198,1129,-5.759599332220367
+tanker,SYDNEY,dwell_8h,T8,144,142,-1.3888888888888888
+tanker,TAI-CHUNG KANG,dwell_8h,T8,60,50,-16.666666666666664
+tanker,TANJUNG PELEPAS,dwell_8h,T8,77,70,-9.090909090909092
+tanker,TOWNSVILLE,dwell_8h,T8,54,52,-3.7037037037037033
+tanker,ULSAN,dwell_8h,T8,345,320,-7.246376811594203
+tanker,WAKAYAMA-SHIMOTSU KO,dwell_8h,T8,70,55,-21.428571428571427
+tanker,YEOSU,dwell_8h,T8,208,194,-6.730769230769231
+tanker,YOKOHAMA KO,dwell_8h,T8,143,123,-13.986013986013987

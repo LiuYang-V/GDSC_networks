@@ -1,0 +1,1747 @@
+mmsi,name,vessel type,analysis_group,corridor
+205083000,BOKA TIAMAT,Offshore Support Vessel,other_cargo,SG-JP
+209079000,AAL SHANGHAI,General Cargo Ship,other_cargo,SG-JP; SG-AU
+209087000,CAPE PIONEER,Container Ship,container,SG-JP
+209112000,STALO,Bulk Carrier,other_cargo,SG-AU
+209251000,PUSAN C,Container Ship,container,SG-AU
+209294000,TWO MILLION WAYS,tanker (original source stream),tanker,SG-JP
+209390000,ARSINOE,Bulk Carrier,other_cargo,SG-AU
+209541000,WARNOW  PERCH,Container Ship,container,SG-JP
+209590000,FESCO ASKOLD,Container Ship,container,SG-AU
+209591000,CONTSHIP TEN,Container Ship,container,SG-AU
+209660000,CHEMTRANS ADRIATIC,tanker (original source stream),tanker,SG-JP
+209765000,EURYDICE D,Bulk Carrier,other_cargo,SG-AU
+209877000,TROODOS OAK,Bulk Carrier,other_cargo,SG-AU
+209907000,SOUNI,General Cargo Ship,other_cargo,SG-AU
+209979000,LE HAVRE,Container Ship,container,SG-AU
+210063000,SUMMIT AFRICA,tanker (original source stream),tanker,SG-JP
+210226000,AKAKI,Bulk Carrier,other_cargo,SG-AU
+210263000,WESTERN AIDA,Bulk Carrier,other_cargo,SG-AU
+210815000,BBC AMERICA,General Cargo Ship,other_cargo,SG-JP
+210943000,MUSKY,Bulk Carrier,other_cargo,SG-AU
+210998000,BBC VALPARAISO,General Cargo Ship,other_cargo,SG-JP
+212091000,ORIENT CAVALIER,Bulk Carrier,other_cargo,SG-AU
+212210000,ALKYONI SB,Bulk Carrier,other_cargo,SG-AU
+212330000,MCP GRAZ,General Cargo Ship,other_cargo,SG-AU
+212587000,CAPE QUEST,Container Ship,container,SG-JP
+212790000,CSL ATLANTIC,Container Ship,container,SG-AU
+212962000,CAPE ORIENT,Container Ship,container,SG-JP
+212970000,STH LONDON,Bulk Carrier,other_cargo,SG-AU
+215027000,SHUANG XI,Bulk Carrier,other_cargo,SG-AU
+215138000,MEREL D,Bulk Carrier,other_cargo,SG-JP
+215381000,EXPRESS BLACK SEA,Container Ship,container,SG-JP
+215385000,FLEX ENTERPRISE,tanker (original source stream),tanker,SG-JP
+215522000,ALINDA,Bulk Carrier,other_cargo,SG-JP
+215573000,PEARL LNG,tanker (original source stream),tanker,SG-AU
+215578000,DORADO LNG,tanker (original source stream),tanker,SG-AU
+215654000,TONGALA,Vehicles Carrier,other_cargo,SG-AU
+215668000,ARISTOS I,tanker (original source stream),tanker,SG-AU
+215669000,ARISTIDIS I,tanker (original source stream),tanker,SG-AU
+215739000,CASTILLO-SANTISTEBAN,tanker (original source stream),tanker,SG-AU
+215771000,MAINE TRADER,Container Ship,container,SG-AU
+215876000,SEBRING EXPRESS,Vehicles Carrier,other_cargo,SG-JP
+215905000,ADAMASTOS S/T,tanker (original source stream),tanker,SG-JP
+215925000,MINERVA RITA,tanker (original source stream),tanker,SG-JP
+215931000,VUKOVAR,tanker (original source stream),tanker,SG-AU
+215939000,DALMACIJA,tanker (original source stream),tanker,SG-AU
+215989000,FEZZAN,tanker (original source stream),tanker,SG-JP
+218042000,OSAKA EXPRESS,Container Ship,container,SG-JP
+218629000,BBC SWITZERLAND,General Cargo Ship,other_cargo,SG-AU
+219021350,TORM VENTURE,tanker (original source stream),tanker,SG-JP
+219027748,H2640,Container Ship,container,SG-JP
+219027923,TORM INDIA,tanker (original source stream),tanker,SG-JP
+219028042,NORD BARENTS,Bulk Carrier,other_cargo,SG-AU
+219028049,TORM PHILIPPINES,tanker (original source stream),tanker,SG-JP
+219028422,TORM ADVENTURER,tanker (original source stream),tanker,SG-JP
+219029762,MAERSK SURABAYA,Container Ship,container,SG-AU
+219072000,SANTA CATARINA,Container Ship,container,SG-JP; SG-AU
+219127000,MAERSK BARRY,tanker (original source stream),tanker,SG-AU
+219182000,MAERSK TANGIER,tanker (original source stream),tanker,SG-JP; SG-AU
+219216000,SEAGO ANTWERP,Container Ship,container,SG-JP
+219289000,LAPEROUSE,tanker (original source stream),tanker,SG-JP
+219349000,MAERSK   SEAFARER,tanker (original source stream),tanker,SG-AU
+219388000,MAERSK CORSICA,tanker (original source stream),tanker,SG-AU
+219484000,HAFNIA LIBRA,tanker (original source stream),tanker,SG-JP
+220565000,TORM KANSAS,tanker (original source stream),tanker,SG-JP
+224072000,SEVILLA KNUTSEN,tanker (original source stream),tanker,SG-AU
+228385600,ELISA LARUS,tanker (original source stream),tanker,SG-JP
+229046000,KING PHILIPPOS,tanker (original source stream),tanker,SG-AU
+229126000,TRANSPACIFIC,Bulk Carrier,other_cargo,SG-AU
+229127000,IMKE,General Cargo Ship,other_cargo,SG-JP
+229212000,MONEMVASIA,Bulk Carrier,other_cargo,SG-AU
+229266000,OLIVIA,Bulk Carrier,other_cargo,SG-AU
+229286000,MINI,Bulk Carrier,other_cargo,SG-AU
+229342000,IOLCOS CONFIDENCE,Bulk Carrier,other_cargo,SG-AU
+229441000,MIAMI TRADER,Container Ship,container,SG-JP
+229474000,SEASMILE,Container Ship,container,SG-AU
+229489000,CMA CGM PUCCINI,Container Ship,container,SG-AU
+229532000,SIMON LD,Bulk Carrier,other_cargo,SG-AU
+229553000,COOL VOYAGER,tanker (original source stream),tanker,SG-AU
+229583000,YARI LNG,tanker (original source stream),tanker,SG-JP
+229657000,SAN PEDRO,Container Ship,container,SG-JP; SG-AU
+229710000,THALATTA,Vehicles Carrier,other_cargo,SG-AU
+229711000,THERMOPYLAE,Vehicles Carrier,other_cargo,SG-JP
+229712000,ATENI,Bulk Carrier,other_cargo,SG-AU
+229813000,LA SILLONAIS,Bulk Carrier,other_cargo,SG-AU
+229947000,CMA CGM LOIRE,Container Ship,container,SG-AU
+229952000,DELSA,Bulk Carrier,other_cargo,SG-AU
+232006651,STOLT APAL,tanker (original source stream),tanker,SG-JP
+232008101,STOLT EBONY,tanker (original source stream),tanker,SG-JP
+232015389,ANGLO SAXON,Bulk Carrier,other_cargo,SG-AU
+232016246,ALSEA BAY,Bulk Carrier,other_cargo,SG-AU
+232017938,ANGLO MARIMAR,Bulk Carrier,other_cargo,SG-AU
+232024937,CAPE HARRIER,Bulk Carrier,other_cargo,SG-AU
+232027081,ENERGY ATHENA,tanker (original source stream),tanker,SG-AU
+232027082,ENERGY APOLLO,tanker (original source stream),tanker,SG-AU
+235053116,SEVEN OCEANS,Pipe Layer,other_cargo,SG-AU
+235058697,ZENITH LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+235059376,CARRERA,Vehicles Carrier,other_cargo,SG-JP
+235063333,ENERGY PANTHER,tanker (original source stream),tanker,SG-AU
+235068025,COSCO ANTWERP,Container Ship,container,SG-AU
+235068032,COSCO SINGAPORE,Container Ship,container,SG-AU
+235085682,INGE KOSAN,tanker (original source stream),tanker,SG-AU
+235086166,NOBLE ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+235108532,KMARIN REGARD,tanker (original source stream),tanker,SG-AU
+235114195,CAPE STORK,Bulk Carrier,other_cargo,SG-AU
+235116324,STENA IMAGINATION,tanker (original source stream),tanker,SG-JP
+235118385,STENA IMMORTAL,tanker (original source stream),tanker,SG-AU
+235496000,TRADER,tanker (original source stream),tanker,SG-JP; SG-AU
+235645000,HOLSATIA,Container Ship,container,SG-AU
+238005000,VUKOVAR,tanker (original source stream),tanker,SG-AU
+240385000,MARAN FORTUNE,Bulk Carrier,other_cargo,SG-AU
+240531000,PROTEAS,tanker (original source stream),tanker,SG-AU
+240586000,MARAN EXPLORER,Bulk Carrier,other_cargo,SG-AU
+240704000,ANTONIS ANGELICOUSIS,Bulk Carrier,other_cargo,SG-AU
+240796000,MARIVICTORIA,Bulk Carrier,other_cargo,SG-AU
+240858000,DIONE,Bulk Carrier,other_cargo,SG-AU
+240892000,MARAN SAGITTA,tanker (original source stream),tanker,SG-AU
+240944000,ASAHI PRINCESS,tanker (original source stream),tanker,SG-JP; SG-AU
+240950000,MARAN ARGONAUT,Bulk Carrier,other_cargo,SG-AU
+240979000,MARAN HARMONY,Bulk Carrier,other_cargo,SG-AU
+241031000,MARAN MERCHANT,Bulk Carrier,other_cargo,SG-AU
+241044000,MARAN GUARDIAN,Bulk Carrier,other_cargo,SG-AU
+241054000,EPIC,Bulk Carrier,other_cargo,SG-AU
+241086000,DELTA POSEIDON,tanker (original source stream),tanker,SG-AU
+241125000,CAPTAIN PETROS H,Bulk Carrier,other_cargo,SG-AU
+241210000,HERODOTUS,Bulk Carrier,other_cargo,SG-AU
+241236000,LADY MALOU,tanker (original source stream),tanker,SG-AU
+241254000,WOODSIDE ROGERS,tanker (original source stream),tanker,SG-AU
+241291000,MARAN GAS EFESSOS,tanker (original source stream),tanker,SG-AU
+241334000,SAMOS WARRIOR,Bulk Carrier,other_cargo,SG-AU
+241405000,MARAN GAS AGAMEMNON,tanker (original source stream),tanker,SG-AU
+241415000,MARAN GAS ROXANA,tanker (original source stream),tanker,SG-AU
+241424000,MARAN GAS PERICLES,tanker (original source stream),tanker,SG-AU
+241428000,MARAN HERO,Bulk Carrier,other_cargo,SG-AU
+241637000,WOODSIDE CHANEY,tanker (original source stream),tanker,SG-AU
+241729000,MARAN LOYALTY,Bulk Carrier,other_cargo,SG-AU
+244022000,HOUTMANGRACHT,General Cargo Ship,other_cargo,SG-JP; SG-AU
+244155000,DELTAGRACHT,General Cargo Ship,other_cargo,SG-AU
+244203000,HAPPY BUCCANEER,General Cargo Ship,other_cargo,SG-JP
+244620052,EENDRACHT,General Cargo Ship,other_cargo,SG-AU
+244790606,ATLANTIC DAWN,General Cargo Ship,other_cargo,SG-AU
+244810418,EEMSLIFT NADINE,General Cargo Ship,other_cargo,SG-JP
+244810443,EEMSLIFT DAFNE,General Cargo Ship,other_cargo,SG-AU
+245021000,FAIRLANE,Heavy Load Carrier,other_cargo,SG-AU
+245389000,CORAL ACROPORA,tanker (original source stream),tanker,SG-JP
+245394000,HAPPY ROVER,General Cargo Ship,other_cargo,SG-AU
+246309000,JUMBO JUBILEE,Heavy Load Carrier,other_cargo,SG-AU
+246467000,FAIRPARTNER,Heavy Load Carrier,other_cargo,SG-JP; SG-AU
+246659000,HAPPY DELTA,General Cargo Ship,other_cargo,SG-AU
+246662000,HAPPY DYNAMIC,General Cargo Ship,other_cargo,SG-AU
+246715000,HAPPY STAR,Heavy Load Carrier,other_cargo,SG-JP; SG-AU
+246768000,MERWEDEGRACHT,General Cargo Ship,other_cargo,SG-JP
+246770000,MOLENGRACHT,General Cargo Ship,other_cargo,SG-AU
+247206900,ITAL LUNARE,Container Ship,container,SG-AU
+247284500,ELECTA,tanker (original source stream),tanker,SG-AU
+247303200,RBD ITALIA,Bulk Carrier,other_cargo,SG-AU
+248017000,NOTOS VENTURE,Bulk Carrier,other_cargo,SG-AU
+248092000,DANSHIP BULKER,Bulk Carrier,other_cargo,SG-AU
+248135000,SEASTAR ENDEAVOUR,Bulk Carrier,other_cargo,SG-AU
+248136000,CALIFORNIA TRADER,Container Ship,container,SG-AU
+248177000,JUDD,Bulk Carrier,other_cargo,SG-AU
+248225000,TITANIA,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+248262000,ZEPHYR VENTURE,Bulk Carrier,other_cargo,SG-AU
+248302000,EXPRESS ARGENTINA,Container Ship,container,SG-AU
+248402000,CMA CGM BELLINI,Container Ship,container,SG-AU
+248442000,ND ARMONIA,Bulk Carrier,other_cargo,SG-AU
+248473000,C C JACQUES JOSEPH,Container Ship,container,SG-JP
+248531000,ARISTEA,tanker (original source stream),tanker,SG-AU
+248819000,HANSA DUBURG,Container Ship,container,SG-JP
+248836000,DELAWARE TRADER,Container Ship,container,SG-JP
+248912000,TOSCANA,Vehicles Carrier,other_cargo,SG-AU
+248923000,TORRENS,Vehicles Carrier,other_cargo,SG-JP
+249003000,ELISABETH OLDENDORFF,General Cargo Ship,other_cargo,SG-AU
+249011000,TITUS,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+249029000,PETANI,Bulk Carrier,other_cargo,SG-AU
+249160000,SKYROS,Bulk Carrier,other_cargo,SG-AU
+249254000,MARAN VICTORY,Bulk Carrier,other_cargo,SG-AU
+249324000,CMA CGM TANYA,Container Ship,container,SG-JP
+249330000,CESTENI,tanker (original source stream),tanker,SG-JP
+249460000,HAFNIA NORDICA,tanker (original source stream),tanker,SG-JP; SG-AU
+249489000,MARAN HORIZON,Bulk Carrier,other_cargo,SG-AU
+249497000,UACC IBN SINA,tanker (original source stream),tanker,SG-JP
+249620000,STRIGGLA,Bulk Carrier,other_cargo,SG-AU
+249687000,RAPALLO,Bulk Carrier,other_cargo,SG-AU
+249737000,HELLAS SERENITY,tanker (original source stream),tanker,SG-JP
+249757000,TORTUGAS,Vehicles Carrier,other_cargo,SG-AU
+249904000,TONSBERG,Vehicles Carrier,other_cargo,SG-AU
+249909000,TYSLA,Vehicles Carrier,other_cargo,SG-AU
+249917000,CMA CGM MOLIERE,Container Ship,container,SG-AU
+253525000,WILLEM DE VLAMINGH,Motor Hopper,other_cargo,SG-JP
+253588000,CIELO DI CAGLIARI,tanker (original source stream),tanker,SG-AU
+253639000,BRAHMAN EXPRESS,Livestock Carrier,other_cargo,SG-AU
+255738000,AUTO ADVANCE,Vehicles Carrier,other_cargo,SG-JP
+255792000,MSC MANZANILLO,Container Ship,container,SG-AU
+255799000,MSC CAPE III,Container Ship,container,SG-AU
+255805563,WIELAND,Container Ship,container,SG-AU
+255805619,LUDOLF OLDENDORFF,Bulk Carrier,other_cargo,SG-AU
+255805657,VENETIA,Container Ship,container,SG-AU
+255805770,HANNA,General Cargo Ship,other_cargo,SG-AU
+255805779,ALLEGORIA,Container Ship,container,SG-JP
+255805791,LIOBA,Container Ship,container,SG-JP
+255805794,BLANDINE,Container Ship,container,SG-JP
+255805913,CONTI CHIVALRY,Container Ship,container,SG-JP
+255805944,CONTI CONQUEST,Container Ship,container,SG-JP
+255805960,CONTI COURAGE,Container Ship,container,SG-AU
+255806039,NORTHERN JAGUAR,Container Ship,container,SG-AU
+255806049,NORDTIGRIS,Bulk Carrier,other_cargo,SG-JP
+255806096,AS RICCARDA,Container Ship,container,SG-JP
+255806097,AS ROMINA,Container Ship,container,SG-JP
+255806101,SEVILLIA,Container Ship,container,SG-JP
+255806132,WILLIAM,Container Ship,container,SG-AU
+255806160,SIDER  MICHELLE,General Cargo Ship,other_cargo,SG-JP
+255806166,COURAGE,General Cargo Ship,other_cargo,SG-JP
+255806169,NORTHERN JAVELIN,Container Ship,container,SG-AU
+255806240,ELGIZNUR CEBI,Bulk Carrier,other_cargo,SG-AU
+255806332,UHL PARTNER,General Cargo Ship,other_cargo,SG-AU
+255806489,MSC LILY,Container Ship,container,SG-JP
+255806490,MSC LETIZIA,Container Ship,container,SG-AU
+256054000,PS VALLETTA,Bulk Carrier,other_cargo,SG-AU
+256163000,CMA CGM URAL,Container Ship,container,SG-AU
+256213000,CMA CGM THAMES,Container Ship,container,SG-JP
+256408000,V UNO,Bulk Carrier,other_cargo,SG-AU
+256550000,AGIOS GERASIMOS,tanker (original source stream),tanker,SG-AU
+256558000,OREA,Container Ship,container,SG-JP; SG-AU
+256766000,SWITZERLAND,Container Ship,container,SG-AU
+256936000,RARAKA,Bulk Carrier,other_cargo,SG-AU
+257081270,BELNOR,Bulk Carrier,other_cargo,SG-AU
+257081350,BOW OLYMPUS,tanker (original source stream),tanker,SG-JP
+257145000,BOW TRAJECTORY,tanker (original source stream),tanker,SG-JP
+257244000,BOW NEON,tanker (original source stream),tanker,SG-JP
+257277000,BONAS,General Cargo Ship,other_cargo,SG-AU
+257357000,CHAMPION TIMUR,tanker (original source stream),tanker,SG-AU
+257366000,HOEGH ST. PETERSBURG,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+257368000,HOEGH COPENHAGEN,Vehicles Carrier,other_cargo,SG-JP
+257408000,HOEGH TOKYO,Bulk Carrier,other_cargo,SG-JP
+257464000,SKS DELTA,tanker (original source stream),tanker,SG-AU
+257496000,HOEGH SEOUL,Bulk Carrier,other_cargo,SG-JP
+257514000,BOW SPRING,tanker (original source stream),tanker,SG-JP
+257535000,PELICANA,General Cargo Ship,other_cargo,SG-JP
+257565000,TAMESIS,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+257572000,SKS DRIVA,tanker (original source stream),tanker,SG-AU
+257595000,BOW EXPLORER,tanker (original source stream),tanker,SG-JP
+257613000,TALISMAN,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+257664000,SKS DOURO,tanker (original source stream),tanker,SG-AU
+257672000,TARAGO,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+257711000,HOEGH ASIA,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+257712000,HOEGH TRANSPORTER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+257713000,HOEGH TRIDENT,Vehicles Carrier,other_cargo,SG-JP
+257714000,HOEGH TROOPER,Vehicles Carrier,other_cargo,SG-JP
+257758000,TAMERLANE,Ro-Ro Ship,other_cargo,SG-AU
+257817000,MARILEE,tanker (original source stream),tanker,SG-JP
+257824000,HOEGH CHIBA,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+257885000,JO PROVEL,tanker (original source stream),tanker,SG-AU
+258628000,HOEGH TRACER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+258702000,WILFORCE,tanker (original source stream),tanker,SG-AU
+258706000,LEIKANGER,tanker (original source stream),tanker,SG-AU
+258720000,HOEGH BANGKOK,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+258758000,HOEGH SHANGHAI,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+258774000,HOEGH TROVE,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+258882000,HOEGH TRADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+258910000,BOW SIRIUS,tanker (original source stream),tanker,SG-JP
+258975000,HOEGH JEDDAH,Vehicles Carrier,other_cargo,SG-JP
+258981000,HOEGH LONDON,Bulk Carrier,other_cargo,SG-JP
+259004000,SKS DOYLES,tanker (original source stream),tanker,SG-AU
+259075000,HOEGH TRAVELLER,Bulk Carrier,other_cargo,SG-JP; SG-AU
+259274000,HOEGH TROTTER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+259720000,STAVANGER BLOSSOM,tanker (original source stream),tanker,SG-AU
+259725000,STAR HANSA,Container Ship,container,SG-JP; SG-AU
+259810000,MARINOR,tanker (original source stream),tanker,SG-JP
+259887000,BOW SANTOS,tanker (original source stream),tanker,SG-AU
+259895000,TIRRANNA,Bulk Carrier,other_cargo,SG-AU
+259985000,SKS DEMINI,tanker (original source stream),tanker,SG-JP
+262005000,KOTOR,Bulk Carrier,other_cargo,SG-AU
+262007000,BAR      :,Bulk Carrier,other_cargo,SG-AU
+265012000,TRAVIATA,Vehicles Carrier,other_cargo,SG-JP
+265023000,WISBY ATLANTIC,tanker (original source stream),tanker,SG-AU
+265827240,TANNHAUSER,Vehicles Carrier,other_cargo,SG-JP
+266282000,ANIARA,Vehicles Carrier,other_cargo,SG-JP
+266283000,OBERON,Vehicles Carrier,other_cargo,SG-JP
+269021000,THORCO BASILISK,Container Ship,container,SG-JP
+271000845,KIRAN ASYA,Bulk Carrier,other_cargo,SG-AU
+271044971,CA :LOC-:E 3O: ::,Container Ship,container,SG-JP
+273210050,FESCO ULISS,General Cargo Ship,other_cargo,SG-JP; SG-AU
+273383370,#NAME?,Refrigerated Cargo Ship,other_cargo,SG-JP
+304010228,PAULA,General Cargo Ship,other_cargo,SG-AU
+304094000,BBC RUSSIA,General Cargo Ship,other_cargo,SG-AU
+304342000,MICK,General Cargo Ship,other_cargo,SG-JP; SG-AU
+304512000,BBC ASIA,General Cargo Ship,other_cargo,SG-AU
+304883000,BBC ST.PETERSBURG,General Cargo Ship,other_cargo,SG-JP
+304908000,UNISPIRIT,General Cargo Ship,other_cargo,SG-AU
+304954000,BBC DIAMOND,General Cargo Ship,other_cargo,SG-JP
+304994000,BBC DESTINY,General Cargo Ship,other_cargo,SG-AU
+305048000,BBC GREENLAND,General Cargo Ship,other_cargo,SG-AU
+305145000,BBC ADRIATIC,General Cargo Ship,other_cargo,SG-AU
+305161000,ERIK,General Cargo Ship,other_cargo,SG-JP
+305172000,BBC TENNESSEE,General Cargo Ship,other_cargo,SG-JP
+305240000,BBC KWIATKOWSKI,General Cargo Ship,other_cargo,SG-JP
+305246000,JANNES,General Cargo Ship,other_cargo,SG-AU
+305372000,BBC GDANSK,General Cargo Ship,other_cargo,SG-AU
+305392000,BBC KIMBERLEY,General Cargo Ship,other_cargo,SG-AU
+305458000,BBC FLORIDA,General Cargo Ship,other_cargo,SG-JP
+305536000,BBC ECHO,General Cargo Ship,other_cargo,SG-AU
+305546000,BBC NAPLES,General Cargo Ship,other_cargo,SG-AU
+305621000,AMOENITAS,General Cargo Ship,other_cargo,SG-JP
+305663000,BBC TOPAZ,General Cargo Ship,other_cargo,SG-AU
+305719000,BBC AQUAMARINE,General Cargo Ship,other_cargo,SG-AU
+305738000,SLOMAN DISPATCHER,General Cargo Ship,other_cargo,SG-AU
+305749000,BBC NAGASAKI,General Cargo Ship,other_cargo,SG-AU
+305755000,BBC PARANA,General Cargo Ship,other_cargo,SG-AU
+305757000,BBC KIBO,General Cargo Ship,other_cargo,SG-AU
+305823000,BBC OLYMPUS,General Cargo Ship,other_cargo,SG-JP; SG-AU
+305857000,BBC EMERALD,General Cargo Ship,other_cargo,SG-AU
+305864000,BBC RUSHMORE,General Cargo Ship,other_cargo,SG-JP; SG-AU
+305933000,BBC PERU,General Cargo Ship,other_cargo,SG-AU
+308015000,MOL CHARISMA,Container Ship,container,SG-JP
+308369000,GOLIATH LEADER,Vehicles Carrier,other_cargo,SG-JP
+308937000,PACIFIC  EURUS,tanker (original source stream),tanker,SG-JP
+309046000,MOL CREATION,Container Ship,container,SG-JP
+309065000,LNG DREAM,tanker (original source stream),tanker,SG-JP; SG-AU
+309253000,GRACEFUL LEADER,Vehicles Carrier,other_cargo,SG-JP
+309333000,AL KHARSAAH,tanker (original source stream),tanker,SG-JP
+309369000,SWAN ACE,Vehicles Carrier,other_cargo,SG-JP
+309509000,SWALLOW ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+309601000,MANDARIN ARROW,General Cargo Ship,other_cargo,SG-JP; SG-AU
+309764000,KITE ARROW,General Cargo Ship,other_cargo,SG-JP; SG-AU
+309823000,PLOVER ARROW,General Cargo Ship,other_cargo,SG-AU
+309833000,GULF ELAN,tanker (original source stream),tanker,SG-JP
+309839000,SYMPHONIC BREEZE,tanker (original source stream),tanker,SG-JP
+309901000,MOL CELEBRATION,Container Ship,container,SG-JP
+309905000,GARNET LEADER,Vehicles Carrier,other_cargo,SG-JP
+310535000,METHANE SHIRLEY ELIS,tanker (original source stream),tanker,SG-AU
+310540000,METHANE ALISON VICTO,tanker (original source stream),tanker,SG-AU
+310584000,METHANE JULIA LOUISE,tanker (original source stream),tanker,SG-AU
+310606000,M. PATRICIA CAMILA,tanker (original source stream),tanker,SG-AU
+310609000,M.MICKIE HARPER,tanker (original source stream),tanker,SG-AU
+310732000,GASLOG GREECE,tanker (original source stream),tanker,SG-AU
+310757000,GASLOG GIBRALTAR,tanker (original source stream),tanker,SG-AU
+310779000,GASLOG GLADSTONE,tanker (original source stream),tanker,SG-AU
+311000102,GENIUS HIGHWAY,Bulk Carrier,other_cargo,SG-JP; SG-AU
+311000104,GRAVITY HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+311000183,ASIA ENERGY,tanker (original source stream),tanker,SG-JP
+311000184,ASIA EXCELLENCE,tanker (original source stream),tanker,SG-AU
+311000187,HARVEST LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+311000188,HERMES LEADER,Vehicles Carrier,other_cargo,SG-JP
+311000208,AEC DILIGENCE,General Cargo Ship,other_cargo,SG-AU
+311000228,ASIA VENTURE,tanker (original source stream),tanker,SG-JP; SG-AU
+311000239,AFRICAN STARLING,Bulk Carrier,other_cargo,SG-AU
+311000296,RAVNI KOTARI,Bulk Carrier,other_cargo,SG-AU
+311000297,OBROVAC,Bulk Carrier,other_cargo,SG-AU
+311000322,HYPERION RAY,Vehicles Carrier,other_cargo,SG-JP
+311000359,LYRIC CAMELLIA,tanker (original source stream),tanker,SG-JP
+311000362,AFRICAN WEAVER,Bulk Carrier,other_cargo,SG-AU
+311000382,UNITY SPIRIT,Bulk Carrier,other_cargo,SG-AU
+311000420,LNG JUROJIN,tanker (original source stream),tanker,SG-AU
+311000459,GLOVIS STAR,Vehicles Carrier,other_cargo,SG-JP
+311000460,SELETAR SPIRIT,tanker (original source stream),tanker,SG-AU
+311000466,LEYTE SPIRIT,tanker (original source stream),tanker,SG-AU
+311000472,MACOMA,tanker (original source stream),tanker,SG-JP
+311000474,AXIOS,tanker (original source stream),tanker,SG-AU
+311000475,MUREX,tanker (original source stream),tanker,SG-AU
+311000566,AFRICAN EGRET,Bulk Carrier,other_cargo,SG-AU
+311000614,ODELMAR,Bulk Carrier,other_cargo,SG-AU
+311000760,LNG SAKURA,tanker (original source stream),tanker,SG-AU
+311000782,CROWN GARNET,Refrigerated Cargo Ship,other_cargo,SG-JP
+311000796,CROWN RUBY,Refrigerated Cargo Ship,other_cargo,SG-JP
+311000878,AFRICAN WARBLER,General Cargo Ship,other_cargo,SG-AU
+311000886,FEDERICA,Bulk Carrier,other_cargo,SG-AU
+311000999,KERKIS,Bulk Carrier,other_cargo,SG-AU
+311001003,BALTIC SPRING,Refrigerated Cargo Ship,other_cargo,SG-JP
+311001021,BALTIC ERICA,Refrigerated Cargo Ship,other_cargo,SG-JP
+311002800,SERENITY ACE,Vehicles Carrier,other_cargo,SG-AU
+311002900,DIGNITY ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+311003300,GENTLE LEADER,Vehicles Carrier,other_cargo,SG-JP
+311003400,GUARDIAN LEADER,Vehicles Carrier,other_cargo,SG-JP
+311004400,LNG EBISU,tanker (original source stream),tanker,SG-AU
+311004900,SWIFT ACE,Vehicles Carrier,other_cargo,SG-JP
+311007700,AFRICAN IBIS,Bulk Carrier,other_cargo,SG-AU
+311012800,GULF JUMEIRAH,tanker (original source stream),tanker,SG-AU
+311013600,SUNRISE ACE,Vehicles Carrier,other_cargo,SG-JP
+311015200,GULF MUTTRAH,tanker (original source stream),tanker,SG-AU
+311019100,HOEGH BERLIN,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+311040800,HARMONY LEADER,Vehicles Carrier,other_cargo,SG-JP
+311042000,MAYSORA,Livestock Carrier,other_cargo,SG-AU
+311045300,NEPTUNE ACE,Vehicles Carrier,other_cargo,SG-JP
+311053800,SKS DONGGANG,tanker (original source stream),tanker,SG-AU
+311054300,GLOVIS CARAVEL,Vehicles Carrier,other_cargo,SG-AU
+311070400,AFRICAN OSPREY,Bulk Carrier,other_cargo,SG-AU
+311072000,GALWAY SPIRIT,tanker (original source stream),tanker,SG-JP; SG-AU
+311072400,RCC COMPASS,Vehicles Carrier,other_cargo,SG-JP
+311177000,DONEGAL SPIRIT,tanker (original source stream),tanker,SG-AU
+311191000,GRACE COSMOS,tanker (original source stream),tanker,SG-JP; SG-AU
+311498000,AUSTRALIAN SPIRIT,tanker (original source stream),tanker,SG-AU
+311594000,RCC AFRICA,Ro-Ro Ship,other_cargo,SG-JP
+311695000,AMBER ARROW,Ro-Ro Ship,other_cargo,SG-JP
+311919000,JASPER ARROW,Vehicles Carrier,other_cargo,SG-JP
+312509000,OCEAN GRACE,General Cargo Ship,other_cargo,SG-JP
+312816000,OCEAN FAITH,General Cargo Ship,other_cargo,SG-JP
+314440000,TALIA H,General Cargo Ship,other_cargo,SG-JP; SG-AU
+319025600,BRILLIANT ACE,Vehicles Carrier,other_cargo,SG-JP
+319027200,STOLT TSUBAKI,tanker (original source stream),tanker,SG-AU
+319028000,STOLT AJISAI,tanker (original source stream),tanker,SG-JP; SG-AU
+319034900,STOLT MOMIJI,tanker (original source stream),tanker,SG-JP; SG-AU
+319058000,COMMERCIAL BREAK,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+319091700,STOLT PONDO,tanker (original source stream),tanker,SG-JP
+319102100,STOLT HAGI,tanker (original source stream),tanker,SG-JP; SG-AU
+319103800,STOLT SINCERITY,tanker (original source stream),tanker,SG-JP
+319106900,STOLT INTEGRITY,tanker (original source stream),tanker,SG-JP
+319118800,STOLT RENGE,tanker (original source stream),tanker,SG-JP; SG-AU
+319118900,STOLT SATSUKI,tanker (original source stream),tanker,SG-AU
+319149000,MIRACULOUS ACE,Vehicles Carrier,other_cargo,SG-AU
+319156100,STAR LAETITIA,Bulk Carrier,other_cargo,SG-JP; SG-AU
+319211600,ONE ARCADIA,Container Ship,container,SG-JP
+319282000,STOLT SAGALAND,tanker (original source stream),tanker,SG-JP
+319409000,GLORIOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+319479000,STOLT CONCEPT,tanker (original source stream),tanker,SG-JP
+319570000,AMETHYST ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+319605000,STOLT PERSEVERANCE,tanker (original source stream),tanker,SG-JP
+319673000,STOLT SAKURA,tanker (original source stream),tanker,SG-AU
+338009000,GREEN BAY,Vehicles Carrier,other_cargo,SG-JP
+351001000,SUNLIGHT EXPRESS,tanker (original source stream),tanker,SG-AU
+351011000,OCEAN CROWN,General Cargo Ship,other_cargo,SG-AU
+351026000,OCEANUS LEADER,General Cargo Ship,other_cargo,SG-JP; SG-AU
+351034000,GRAND VENUS,Vehicles Carrier,other_cargo,SG-JP
+351052000,TOKIHIME,General Cargo Ship,other_cargo,SG-JP
+351109000,SEROJA ENAM,Container Ship,container,SG-AU
+351120000,SEASTAR ENDURANCE,Bulk Carrier,other_cargo,SG-AU
+351124000,AMERICAN HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+351148000,MEDI HIROSHIMA,Bulk Carrier,other_cargo,SG-AU
+351214000,KOHZAN MARU V,tanker (original source stream),tanker,SG-JP
+351225000,GLOBAL ROUND,Bulk Carrier,other_cargo,SG-JP
+351236000,NS DREAM,tanker (original source stream),tanker,SG-JP
+351249000,NYK OCEANUS,Container Ship,container,SG-JP
+351257000,DEVON BAY,Bulk Carrier,other_cargo,SG-JP
+351285000,MSC ASTRID,Container Ship,container,SG-AU
+351366000,HEUNG-A PIONEER,tanker (original source stream),tanker,SG-JP
+351385000,GOLDEN LEADER,tanker (original source stream),tanker,SG-AU
+351405000,CORAL BREEZE,Bulk Carrier,other_cargo,SG-JP
+351446000,MORNING CAROLINE,Vehicles Carrier,other_cargo,SG-JP
+351546000,NAVIOS FULVIA,Bulk Carrier,other_cargo,SG-AU
+351550000,GENIUS STAR XII,Bulk Carrier,other_cargo,SG-AU
+351577000,FUTURE,Container Ship,container,SG-JP
+351628000,MORNING CALYPSO,Vehicles Carrier,other_cargo,SG-JP
+351646000,MITO,General Cargo Ship,other_cargo,SG-JP; SG-AU
+351734000,ABB VANESSA,General Cargo Ship,other_cargo,SG-JP
+351743000,JUSTICE VICTORIA,tanker (original source stream),tanker,SG-JP
+351757000,COMET ACE,Vehicles Carrier,other_cargo,SG-JP
+351780000,MARTORELL,Vehicles Carrier,other_cargo,SG-JP
+351849000,PACIFIC HOPE,Bulk Carrier,other_cargo,SG-JP
+351915000,TEDORIGAWA,tanker (original source stream),tanker,SG-JP
+351983000,NIAGARA HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+352023000,DIONE LEADER,Vehicles Carrier,other_cargo,SG-JP
+352044000,WISDOM ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+352059000,FU XING,Bulk Carrier,other_cargo,SG-JP
+352062000,TRIUMPH ACE,Vehicles Carrier,other_cargo,SG-JP
+352142000,PARADISE ACE,Vehicles Carrier,other_cargo,SG-JP
+352165000,HOSEI FORTUNE,General Cargo Ship,other_cargo,SG-JP
+352166000,AUDREY SW,Bulk Carrier,other_cargo,SG-AU
+352167000,AQUA BLUE,General Cargo Ship,other_cargo,SG-JP
+352204000,KISOGAWA,tanker (original source stream),tanker,SG-JP
+352258000,STOLT RINDO,tanker (original source stream),tanker,SG-AU
+352283000,FRONTIER ACE,Vehicles Carrier,other_cargo,SG-JP
+352284000,PRINCESS CRYSTAL,tanker (original source stream),tanker,SG-JP
+352292000,COREWISE OL,General Cargo Ship,other_cargo,SG-AU
+352409000,TRANS HARMONY 2,Vehicles Carrier,other_cargo,SG-JP
+352500000,HOSEI 28,General Cargo Ship,other_cargo,SG-JP
+352506000,PRIME ACE,Vehicles Carrier,other_cargo,SG-JP
+352536000,KAMO,General Cargo Ship,other_cargo,SG-JP
+352565000,GOLDEN UNITY,tanker (original source stream),tanker,SG-AU
+352596000,SHOTAN,tanker (original source stream),tanker,SG-JP
+352597000,MAGPIE SW,Bulk Carrier,other_cargo,SG-AU
+352604000,PALMA BULKER,Bulk Carrier,other_cargo,SG-AU
+352618000,GRAND ACE7,tanker (original source stream),tanker,SG-AU
+352719000,HIGH ADVENTURER,tanker (original source stream),tanker,SG-AU
+352753000,FRANBO_PROGRESS,General Cargo Ship,other_cargo,SG-JP
+352766000,QIAN DAO HU,General Cargo Ship,other_cargo,SG-JP
+352802000,BEAGLE,tanker (original source stream),tanker,SG-AU
+352816000,SOUTHERN REVERENCE,tanker (original source stream),tanker,SG-JP
+352822000,NYK ORION,Container Ship,container,SG-JP
+352828000,SKYHIGH SW,General Cargo Ship,other_cargo,SG-JP
+352843000,BUNUN GLORY,Bulk Carrier,other_cargo,SG-JP
+352882000,MIKAWA,Vehicles Carrier,other_cargo,SG-JP
+352905000,KEN HOU,Bulk Carrier,other_cargo,SG-JP
+352915000,HEROIC ACE,Vehicles Carrier,other_cargo,SG-JP
+352948000,MSC NERISSA,Container Ship,container,SG-AU
+352955000,PAPORA WISDOM,Bulk Carrier,other_cargo,SG-AU
+352975000,PAN JASMINE,Bulk Carrier,other_cargo,SG-AU
+352978142,BLANCO ACE,Vehicles Carrier,other_cargo,SG-JP
+352978206,WB PROSPECT,General Cargo Ship,other_cargo,SG-JP
+352978221,PORTO FISCARDO,tanker (original source stream),tanker,SG-JP
+352978272,SUNRISE AUTUMN,Bulk Carrier,other_cargo,SG-JP
+352979000,LAKE D,Bulk Carrier,other_cargo,SG-AU
+352986165,TBC PURPOSE,Bulk Carrier,other_cargo,SG-AU
+352986168,MV.SPIL NISAKA,Container Ship,container,SG-JP
+352986169,MV SPIL NIKEN,Container Ship,container,SG-JP
+353025000,NYK DEMETER,Container Ship,container,SG-JP
+353086000,GENIUS STAR X,General Cargo Ship,other_cargo,SG-JP
+353100000,GALVESTON HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+353105000,HORIZON HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+353111000,SINO BRIDGE,Container Ship,container,SG-JP; SG-AU
+353153000,STELLAR SUNRISE,Forest-product Carrier,other_cargo,SG-JP
+353195000,YUSHAN BLOSSOM,General Cargo Ship,other_cargo,SG-JP
+353200000,POAVOSA WISDOM III,Bulk Carrier,other_cargo,SG-JP
+353206000,MURORAN,General Cargo Ship,other_cargo,SG-JP
+353321000,EARTH OCEAN,Bulk Carrier,other_cargo,SG-AU
+353331000,VIOLET ACE,General Cargo Ship,other_cargo,SG-JP
+353332000,LAVENDER ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+353348000,MONOCEROS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+353368000,BANGKOK BRIDGE,Container Ship,container,SG-JP
+353379000,EVER SUPERIOR,General Cargo Ship,other_cargo,SG-JP
+353453000,DUGONG ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+353478000,NAVIOS SOL,Bulk Carrier,other_cargo,SG-JP; SG-AU
+353484000,FLOURISH OCEAN,General Cargo Ship,other_cargo,SG-JP
+353525000,KAMOME VICTORIA,tanker (original source stream),tanker,SG-JP
+353544000,LADY MARITE,Bulk Carrier,other_cargo,SG-AU
+353556000,OEL BADRINATH,Container Ship,container,SG-AU
+353566000,DIAMOND-T,tanker (original source stream),tanker,SG-AU
+353580000,BELUGA ACE,Vehicles Carrier,other_cargo,SG-JP
+353587000,GOLDEN WAVE,tanker (original source stream),tanker,SG-AU
+353592000,HANOI BRIDGE,Container Ship,container,SG-JP
+353639000,GLOBAL MIRAI,Bulk Carrier,other_cargo,SG-JP
+353647000,MORNING CINDY,Vehicles Carrier,other_cargo,SG-JP
+353683000,MONICA,General Cargo Ship,other_cargo,SG-JP
+353706000,IGUAZU HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+353719000,MSC MATILDE,Container Ship,container,SG-AU
+353791000,IYO,General Cargo Ship,other_cargo,SG-JP
+353816000,ANNA MARRA,Livestock Carrier,other_cargo,SG-AU
+353870000,SILVER ARIES,tanker (original source stream),tanker,SG-JP
+353873000,MSC ANS,Container Ship,container,SG-AU
+353943000,TRANQUIL ACE,Vehicles Carrier,other_cargo,SG-JP
+353952000,NAVE PYXIS,tanker (original source stream),tanker,SG-JP
+353984000,ESTEEM ENERGY,tanker (original source stream),tanker,SG-AU
+353987000,PISCES LEADER,Vehicles Carrier,other_cargo,SG-JP
+354025000,SUN JUPITER,tanker (original source stream),tanker,SG-JP
+354049000,FUJIHIME,General Cargo Ship,other_cargo,SG-JP
+354135000,ONE ALTAIR,Container Ship,container,SG-JP
+354160000,HOKO,tanker (original source stream),tanker,SG-JP
+354180000,OCEAN BARI-STAR,Bulk Carrier,other_cargo,SG-JP; SG-AU
+354247000,MATSUMAE,General Cargo Ship,other_cargo,SG-JP
+354283000,GINGA CARACAL,tanker (original source stream),tanker,SG-JP
+354331000,HOUYOSHI EXPRESS II,tanker (original source stream),tanker,SG-AU
+354393000,IWAMI,General Cargo Ship,other_cargo,SG-JP
+354410000,SAGITTARIUS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+354423000,SUNLIGHT ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+354663000,SUNNY ORION,tanker (original source stream),tanker,SG-JP
+354668000,DINO,Bulk Carrier,other_cargo,SG-AU
+354700000,NAVIOS LUMEN,Bulk Carrier,other_cargo,SG-AU
+354712000,MSC RACHELE,Container Ship,container,SG-AU
+354713000,CHORUS,Bulk Carrier,other_cargo,SG-AU
+354737000,NS FRONTIER,tanker (original source stream),tanker,SG-JP
+354738000,TAN BINH 257,Bulk Carrier,other_cargo,SG-JP
+354744000,MSC ASYA,Container Ship,container,SG-AU
+354767000,IBI,General Cargo Ship,other_cargo,SG-JP
+354776000,MSC RAFAELA,Container Ship,container,SG-JP
+354820000,POAVOSA BRAVE,Bulk Carrier,other_cargo,SG-JP
+354839000,ONE HAMMERSMITH,Container Ship,container,SG-JP
+354856000,MUROU,General Cargo Ship,other_cargo,SG-JP
+354884000,SPIL KARTIKA,Container Ship,container,SG-JP
+354899000,PHOENIX LEADER,Vehicles Carrier,other_cargo,SG-JP
+354925000,VENUS TRIUMPH,General Cargo Ship,other_cargo,SG-JP
+354949000,ZEFYROS,tanker (original source stream),tanker,SG-AU
+354959000,NAGATO,General Cargo Ship,other_cargo,SG-JP
+355076000,PROCYON,Pilot Vessel,other_cargo,SG-JP
+355139000,MERMAID ACE,Vehicles Carrier,other_cargo,SG-AU
+355271000,ONE HONG KONG,Container Ship,container,SG-JP
+355282000,STX IRIS,tanker (original source stream),tanker,SG-JP
+355297000,SHOHJIN,Vehicles Carrier,other_cargo,SG-JP
+355332000,DH EPOCH,tanker (original source stream),tanker,SG-JP
+355348000,TAKIS,tanker (original source stream),tanker,SG-JP
+355391000,SUN NOBLE,General Cargo Ship,other_cargo,SG-JP
+355395000,ESTEEM DISCOVERY,tanker (original source stream),tanker,SG-AU
+355438000,MV GRAND TAJIMA ONE,General Cargo Ship,other_cargo,SG-JP
+355464000,SILVER LIBRA,tanker (original source stream),tanker,SG-JP
+355558000,BLUE RIDGE HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+355580000,IBRI LNG,tanker (original source stream),tanker,SG-JP; SG-AU
+355615000,POSITIVE STAR,Vehicles Carrier,other_cargo,SG-JP
+355645000,BARI SILVER,General Cargo Ship,other_cargo,SG-JP
+355692000,GRAND BLUE,General Cargo Ship,other_cargo,SG-JP
+355696000,TS ALPHA,Bulk Carrier,other_cargo,SG-AU
+355729000,ANTARES LEADER,Vehicles Carrier,other_cargo,SG-JP
+355735000,DINA OCEAN,Bulk Carrier,other_cargo,SG-JP
+355768000,MORNING CARA,Vehicles Carrier,other_cargo,SG-JP
+355896000,ONE COLUMBA,Container Ship,container,SG-JP
+355924000,MORNING CORNELIA,Vehicles Carrier,other_cargo,SG-JP
+355974000,TRANS HARMONY 1,Vehicles Carrier,other_cargo,SG-JP
+356035000,ORIENTAL GOLD,tanker (original source stream),tanker,SG-AU
+356060000,LUCKY CATHERINE,General Cargo Ship,other_cargo,SG-JP
+356124000,INDIGO SW,Bulk Carrier,other_cargo,SG-AU
+356142000,DAWN HORIZON,Bulk Carrier,other_cargo,SG-AU
+356181000,PROMINENT ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+356188000,POAVOSA WISDOM VIII,Bulk Carrier,other_cargo,SG-JP; SG-AU
+356209000,SUN IRIS,tanker (original source stream),tanker,SG-JP
+356219000,CASTOR LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+356244000,FW ADVENTURER,Bulk Carrier,other_cargo,SG-AU
+356289000,MSC OLIVER,Container Ship,container,SG-JP
+356349000,MATSURI,General Cargo Ship,other_cargo,SG-JP
+356352000,BAI CHAY BRIDGE,Container Ship,container,SG-JP
+356360000,GOLDEN CHIE,tanker (original source stream),tanker,SG-AU
+356423000,TURMOIL,tanker (original source stream),tanker,SG-AU
+356446000,PRINCESS OPAL,tanker (original source stream),tanker,SG-JP
+356541000,VICTORIOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+356559000,JURONG,General Cargo Ship,other_cargo,SG-JP
+356577000,VIRGO LEADER,Vehicles Carrier,other_cargo,SG-JP
+356601000,ISE,General Cargo Ship,other_cargo,SG-JP
+356609000,FRIO LAS PALMAS,Refrigerated Cargo Ship,other_cargo,SG-JP
+356610000,SUMMIT SW,Bulk Carrier,other_cargo,SG-AU
+356641000,IKI,General Cargo Ship,other_cargo,SG-JP
+356667000,TROPICAL SENTOSA,General Cargo Ship,other_cargo,SG-JP
+356677000,LINDEN PRIDE,tanker (original source stream),tanker,SG-JP
+356688000,DENEB LEADER,Vehicles Carrier,other_cargo,SG-JP
+356789000,SUN MERCURY,tanker (original source stream),tanker,SG-JP
+356821000,ALICIA 8,Crane Ship,other_cargo,SG-JP
+356822000,BUNUN WISDOM,Bulk Carrier,other_cargo,SG-AU
+356836000,POAVOSA ACE,Bulk Carrier,other_cargo,SG-JP
+356864000,MSC ROSSELLA,Container Ship,container,SG-JP
+356879000,UNITED SAPPHIRE,Bulk Carrier,other_cargo,SG-AU
+356880000,FJ EMERALD,Bulk Carrier,other_cargo,SG-AU
+356904000,MSC   ALEXA,Container Ship,container,SG-JP
+356909000,GRAND VEGA,Vehicles Carrier,other_cargo,SG-JP
+356948000,TRANS FUTURE 3,Vehicles Carrier,other_cargo,SG-JP
+356956000,MORNING CELINE,Bulk Carrier,other_cargo,SG-JP
+357039000,GOLDEN TAKA,tanker (original source stream),tanker,SG-AU
+357075000,MEDI OSAKA,Bulk Carrier,other_cargo,SG-AU
+357076000,MORNING CHERRY,Ro-Ro Ship,other_cargo,SG-JP
+357079000,NEPTUNE LEADER,Vehicles Carrier,other_cargo,SG-JP
+357081000,NANBU,General Cargo Ship,other_cargo,SG-JP
+357144000,ESTEEM ENDEAVOR,tanker (original source stream),tanker,SG-AU
+357155000,SARA LEADER,Vehicles Carrier,other_cargo,SG-JP
+357194000,KEN UN,Bulk Carrier,other_cargo,SG-AU
+357197000,CHEMROUTE SKY,tanker (original source stream),tanker,SG-JP
+357217000,TRANS FUTURE 2,Vehicles Carrier,other_cargo,SG-JP
+357239000,KOBARID,General Cargo Ship,other_cargo,SG-JP
+357242000,APOLLO TROTH,General Cargo Ship,other_cargo,SG-JP
+357247000,GRAND CHOICE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+357254000,TS CHALLENGE,Bulk Carrier,other_cargo,SG-JP; SG-AU
+357295000,BERGE SNOWDON,Bulk Carrier,other_cargo,SG-AU
+357304000,THORCO LUNA,General Cargo Ship,other_cargo,SG-AU
+357460000,GINGA BOBCAT,tanker (original source stream),tanker,SG-JP
+357591000,SAYSIAT BENEFIT,Bulk Carrier,other_cargo,SG-JP
+357656000,OCEAN FALCON,Bulk Carrier,other_cargo,SG-AU
+357682000,LEO LEADER,Vehicles Carrier,other_cargo,SG-JP
+357741000,LOTUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+357759000,LOCH MAREE,Bulk Carrier,other_cargo,SG-AU
+357795000,TRITON LEADER,Vehicles Carrier,other_cargo,SG-JP
+357802000,GRAND QUEST,Vehicles Carrier,other_cargo,SG-JP
+357839000,TAO BRAVE,Bulk Carrier,other_cargo,SG-JP; SG-AU
+357840000,HOSEI CROWN,General Cargo Ship,other_cargo,SG-JP
+357843000,GOLDEN MIND,tanker (original source stream),tanker,SG-AU
+357880000,AURIGA LEADER,Vehicles Carrier,other_cargo,SG-JP
+357994000,ASAHI OCEAN,Bulk Carrier,other_cargo,SG-JP
+367125000,LIBERTY,Vehicles Carrier,other_cargo,SG-JP
+367503980,OCEAN FREEDOM,General Cargo Ship,other_cargo,SG-JP
+370011000,GRAND VICTORY,Vehicles Carrier,other_cargo,SG-JP
+370055000,MATSUSHIRO,General Cargo Ship,other_cargo,SG-JP
+370122000,GOLDEN YOSA,tanker (original source stream),tanker,SG-AU
+370170000,SUN SIRIUS,tanker (original source stream),tanker,SG-JP
+370295000,GLOBAL MERMAID,Bulk Carrier,other_cargo,SG-AU
+370299000,MORNING CAMILLA,Vehicles Carrier,other_cargo,SG-JP
+370304000,HOSEI OCEAN,Bulk Carrier,other_cargo,SG-JP
+370313000,NADESHIKO GAS,tanker (original source stream),tanker,SG-JP
+370314000,HOSEI PEARL,General Cargo Ship,other_cargo,SG-JP
+370343000,ASIAN EXPLORER,Vehicles Carrier,other_cargo,SG-JP
+370419000,HOYU,tanker (original source stream),tanker,SG-JP
+370437000,MSC CORINNA,Container Ship,container,SG-AU
+370450000,PINE LEADER,General Cargo Ship,other_cargo,SG-JP
+370455000,HAIMA,tanker (original source stream),tanker,SG-JP
+370458000,BROOKLYN BRIDGE,Container Ship,container,SG-JP
+370503000,LILY PROMENADE,tanker (original source stream),tanker,SG-AU
+370615000,SEIYO GODDESS,General Cargo Ship,other_cargo,SG-JP
+370637000,HORIZON STAR,tanker (original source stream),tanker,SG-JP
+370644000,MERCURY ACE,Vehicles Carrier,other_cargo,SG-AU
+370645000,PRINCESS TOPAZ,tanker (original source stream),tanker,SG-JP
+370661000,CRONUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+370681000,ARIES LEADER,Vehicles Carrier,other_cargo,SG-JP
+370713000,NEW BREEZE,tanker (original source stream),tanker,SG-JP; SG-AU
+370744000,ENISHI,Bulk Carrier,other_cargo,SG-AU
+370756000,T MATTERHORN,tanker (original source stream),tanker,SG-AU
+370763000,LEGAZPI,General Cargo Ship,other_cargo,SG-JP
+370777000,HYPERION LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+370813000,YELENA,tanker (original source stream),tanker,SG-JP
+370849000,PRINCESS GARNET,tanker (original source stream),tanker,SG-JP
+370851000,SEA CORAL,General Cargo Ship,other_cargo,SG-JP
+370852000,PLEIADES SPIRIT,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+370869000,MORNING CECILIE,Vehicles Carrier,other_cargo,SG-JP
+370896000,FRANBO PROSPECT,General Cargo Ship,other_cargo,SG-JP
+370956000,KUMANO MARU,Bulk Carrier,other_cargo,SG-AU
+370967000,MORNING LISA,Vehicles Carrier,other_cargo,SG-JP
+371059000,MSC LUCY,Container Ship,container,SG-AU
+371060000,DIVINE ACE,Vehicles Carrier,other_cargo,SG-JP
+371139000,APOLLO OAK,General Cargo Ship,other_cargo,SG-JP
+371140000,MORNING CHRISTINA,Vehicles Carrier,other_cargo,SG-JP
+371158000,GAIA LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+371172000,COLUMBIA HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+371185000,PLUTO LEADER,Vehicles Carrier,other_cargo,SG-JP
+371206000,SUN UNITY,General Cargo Ship,other_cargo,SG-JP
+371244000,MAHO CORAL,General Cargo Ship,other_cargo,SG-JP
+371263000,ATLANTIC CLOVER,Bulk Carrier,other_cargo,SG-JP; SG-AU
+371270000,MOUNT HOPE,Bulk Carrier,other_cargo,SG-AU
+371310000,SILVER SCORPIO,tanker (original source stream),tanker,SG-JP
+371320000,TRANS FUTURE 8,Vehicles Carrier,other_cargo,SG-JP
+371332000,RISING WIND,Bulk Carrier,other_cargo,SG-AU
+371384000,GRAND DUKE,Vehicles Carrier,other_cargo,SG-JP
+371489000,KEIO CORAL,General Cargo Ship,other_cargo,SG-JP
+371516000,SERENITY BLUE,General Cargo Ship,other_cargo,SG-JP
+371521000,PRINCESS SANGO,tanker (original source stream),tanker,SG-JP
+371546000,ALL RICH,General Cargo Ship,other_cargo,SG-JP
+371560000,ORIENTAL PROTEA,tanker (original source stream),tanker,SG-JP
+371563000,ORCA ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+371590000,GLOBAL SUCCESS,Bulk Carrier,other_cargo,SG-AU
+371602000,MSC ALABAMA,Container Ship,container,SG-AU
+371617000,TIMU,General Cargo Ship,other_cargo,SG-JP
+371618000,EUPHONY ACE,Vehicles Carrier,other_cargo,SG-AU
+371648000,GRAND COSMO,Vehicles Carrier,other_cargo,SG-JP
+371671000,GRAND LEGACY,Vehicles Carrier,other_cargo,SG-JP
+371697000,GUANGZHOU HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+371714000,MARGARETRIVERBRIDGE,Container Ship,container,SG-AU
+371798000,GRAND ORION,Vehicles Carrier,other_cargo,SG-JP
+371836000,MOL ENDOWMENT,Container Ship,container,SG-JP
+371896000,SILVER ATLAS,tanker (original source stream),tanker,SG-JP
+371899000,LIXIANGZIGUANG,General Cargo Ship,other_cargo,SG-JP
+371924000,YAYOI EXPRESS,tanker (original source stream),tanker,SG-JP
+371969000,LI XIANG,Bulk Carrier,other_cargo,SG-JP
+371987000,GARNET ACE,Vehicles Carrier,other_cargo,SG-JP
+372024000,NORD SETOUCHI,Bulk Carrier,other_cargo,SG-JP
+372043000,MOMO GLORY,Bulk Carrier,other_cargo,SG-JP
+372050000,MSC JOANNA,Container Ship,container,SG-AU
+372053000,BRIGHT CORAL,General Cargo Ship,other_cargo,SG-JP
+372076000,PRIME EXPRESS,tanker (original source stream),tanker,SG-AU
+372077000,EAST WIND I,Bulk Carrier,other_cargo,SG-JP
+372085000,BLESSING SW,Bulk Carrier,other_cargo,SG-JP; SG-AU
+372101000,KLARA,tanker (original source stream),tanker,SG-AU
+372116000,MARS,General Cargo Ship,other_cargo,SG-JP
+372140000,DORADO LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+372158000,MARGUERITE ACE,Vehicles Carrier,other_cargo,SG-JP
+372218000,NYK VEGA,Container Ship,container,SG-JP
+372241000,BARI GOLD,General Cargo Ship,other_cargo,SG-JP
+372242000,GREEN HORIZON,Container Ship,container,SG-JP
+372246000,NORD TRUST,Bulk Carrier,other_cargo,SG-JP
+372298000,GRAND WINNER 2,tanker (original source stream),tanker,SG-AU
+372319000,NYK DIANA,Container Ship,container,SG-JP
+372335000,SUN ORION,tanker (original source stream),tanker,SG-JP
+372339000,GENIUS STAR IX,General Cargo Ship,other_cargo,SG-JP
+372346000,SIERRA NEVADA HWY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+372367000,ONE HARBOUR,Container Ship,container,SG-JP
+372419000,GRAND ACE6,tanker (original source stream),tanker,SG-JP; SG-AU
+372427000,PRINCE RUPERT,General Cargo Ship,other_cargo,SG-JP
+372512000,NYK VENUS,Container Ship,container,SG-JP
+372531000,NYK VESTA,Container Ship,container,SG-JP
+372556000,NEW LEADER,Bulk Carrier,other_cargo,SG-AU
+372653000,SUN APOLLON,tanker (original source stream),tanker,SG-JP
+372712000,PHOENIX K,Bulk Carrier,other_cargo,SG-JP
+372719000,OCEAN IBIS,General Cargo Ship,other_cargo,SG-JP
+372724000,ONE HAMBURG,Container Ship,container,SG-JP
+372728000,NANIWA,General Cargo Ship,other_cargo,SG-JP
+372736000,MSC SINDY,Container Ship,container,SG-AU
+372747000,CYGNUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+372789000,TRANSFORMER OL,Bulk Carrier,other_cargo,SG-AU
+372792000,GINGA PANTHER,tanker (original source stream),tanker,SG-JP
+372805000,FLORIDA HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+372820000,ULTRA EUROPE,Ro-Ro Ship,other_cargo,SG-JP
+372849000,TRANS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+372856000,DREAM DIVA,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+372870000,ARIKUN,General Cargo Ship,other_cargo,SG-JP
+372884000,VOLANS LEADER,Vehicles Carrier,other_cargo,SG-JP
+372936000,HOANH SON STAR,Bulk Carrier,other_cargo,SG-AU
+372945000,ANDROMEDA SPIRIT,Vehicles Carrier,other_cargo,SG-JP
+372972000,MSC BANU,Container Ship,container,SG-AU
+372981000,BOSPORUS HIGHWAY,Vehicles Carrier,other_cargo,SG-AU
+373057000,LEO SPIRIT,Vehicles Carrier,other_cargo,SG-JP
+373078000,PERMATA,Bulk Carrier,other_cargo,SG-JP
+373096000,KEY JOURNEY,Bulk Carrier,other_cargo,SG-AU
+373108000,DL MARIGOLD,Bulk Carrier,other_cargo,SG-AU
+373121000,ALAM SURIA,Bulk Carrier,other_cargo,SG-AU
+373202000,IMARI,General Cargo Ship,other_cargo,SG-JP
+373228000,EUPHRATES HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+373230000,SPRING BREEZE,Bulk Carrier,other_cargo,SG-JP; SG-AU
+373239000,MUTIARA,Bulk Carrier,other_cargo,SG-AU
+373281000,SAKURA GLORY,Bulk Carrier,other_cargo,SG-JP
+373334000,NORD COPENHAGEN,General Cargo Ship,other_cargo,SG-AU
+373343000,SULPHUR GUARDIAN,tanker (original source stream),tanker,SG-JP
+373350000,DANCEFLORA SW,Bulk Carrier,other_cargo,SG-AU
+373363000,JUPITER LEADER,General Cargo Ship,other_cargo,SG-JP; SG-AU
+373372000,MIHO,General Cargo Ship,other_cargo,SG-AU
+373394000,AQUILA GLORY,Bulk Carrier,other_cargo,SG-JP
+373398000,MORNING CLAIRE,Vehicles Carrier,other_cargo,SG-JP
+373412000,GLOBAL EFFORT,Bulk Carrier,other_cargo,SG-JP
+373421000,DAMPIER MARU,Bulk Carrier,other_cargo,SG-AU
+373459000,SPIL CITRA,Container Ship,container,SG-JP
+373494000,AFRICAN SETO,Bulk Carrier,other_cargo,SG-AU
+373542000,MILKY WAY,General Cargo Ship,other_cargo,SG-JP
+373594000,SEA STAR,tanker (original source stream),tanker,SG-JP
+373595000,KMTC PENANG,Container Ship,container,SG-JP
+373619000,EPOCH WIND,General Cargo Ship,other_cargo,SG-JP
+373630000,AQUARIUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+373680000,FUGA,Bulk Carrier,other_cargo,SG-AU
+373733000,SKY KNIGHT,Bulk Carrier,other_cargo,SG-JP
+373738000,SEN TREASURE,Bulk Carrier,other_cargo,SG-JP
+373756000,ATLANTIC VENUS,Bulk Carrier,other_cargo,SG-AU
+373757000,EOS VICTORY,Bulk Carrier,other_cargo,SG-AU
+373768000,MITAKE,tanker (original source stream),tanker,SG-JP
+373816000,BRIGHT OCEAN,Bulk Carrier,other_cargo,SG-JP; SG-AU
+373840000,PACIFIC ISLAND,Bulk Carrier,other_cargo,SG-JP
+373885000,LUCTOR,tanker (original source stream),tanker,SG-JP; SG-AU
+373889000,GLOBAL GOLD,Bulk Carrier,other_cargo,SG-JP
+373943000,ELM K,General Cargo Ship,other_cargo,SG-JP
+373996000,HOEGH BRASILIA,Vehicles Carrier,other_cargo,SG-JP
+374016000,BERGE JEBEL JAIS,Bulk Carrier,other_cargo,SG-AU
+374060000,BELFOREST,Bulk Carrier,other_cargo,SG-JP
+374069000,VICTORIA HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+374151000,SUN GAIA,tanker (original source stream),tanker,SG-JP
+374161000,GOLDEN PROCYON,tanker (original source stream),tanker,SG-JP
+374217000,IRIS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+374291000,THORCO LOGIC,General Cargo Ship,other_cargo,SG-AU
+374316000,SUN TRITON,tanker (original source stream),tanker,SG-JP
+374346000,HORIZON 9,General Cargo Ship,other_cargo,SG-JP
+374353000,COSMIC ACE,General Cargo Ship,other_cargo,SG-JP
+374494000,GLOBAL HIGHWAY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+374519000,TS DELTA,Bulk Carrier,other_cargo,SG-AU
+374542000,ENEOS EARTH,tanker (original source stream),tanker,SG-JP
+374577000,FUTURE ACE,tanker (original source stream),tanker,SG-AU
+374589000,KEN SKY,Bulk Carrier,other_cargo,SG-JP
+374602000,MSC MELINE,Container Ship,container,SG-AU
+374613000,SHOSHUN,tanker (original source stream),tanker,SG-JP
+374614000,ASTOMOS VENUS,tanker (original source stream),tanker,SG-JP
+374643000,GRACE ZEPHYR,General Cargo Ship,other_cargo,SG-JP
+374669000,SEDONA,Bulk Carrier,other_cargo,SG-JP
+374674000,COSMIC POLARIS,General Cargo Ship,other_cargo,SG-JP
+374686000,HIBARINO,General Cargo Ship,other_cargo,SG-JP
+374715000,CORAL EXPRESS,tanker (original source stream),tanker,SG-AU
+374717000,GOLDEN ASPIRANT,tanker (original source stream),tanker,SG-AU
+374745000,AFRICAN ALKE,Bulk Carrier,other_cargo,SG-AU
+374788000,PRELUDE,tanker (original source stream),tanker,SG-JP
+374820000,COSMIC OAK,General Cargo Ship,other_cargo,SG-JP
+374858000,ONE AQUILA,Container Ship,container,SG-JP
+374870000,SOUTHERN GLORY,tanker (original source stream),tanker,SG-JP
+374909000,GOLDEN CREATION,tanker (original source stream),tanker,SG-AU
+374956000,KEN BREEZE,Bulk Carrier,other_cargo,SG-JP
+374986000,SPRING GLORY,General Cargo Ship,other_cargo,SG-JP
+403524000,KHAFJI,tanker (original source stream),tanker,SG-JP
+412523890,YU LONG LING,Bulk Carrier,other_cargo,SG-AU
+412706000,YUAN LAN WAN,tanker (original source stream),tanker,SG-JP
+413017000,XIN FA HAI,Bulk Carrier,other_cargo,SG-AU
+413065000,XIN XIA MEN,Container Ship,container,SG-AU
+413182000,JING YU ZUO,tanker (original source stream),tanker,SG-AU
+413192000,CUI PING FENG,Bulk Carrier,other_cargo,SG-AU
+413279020,LU YANG SHUN,Bulk Carrier,other_cargo,SG-AU
+413295770,YONG ANG,tanker (original source stream),tanker,SG-AU
+413492450,DA GUI,General Cargo Ship,other_cargo,SG-AU
+413527080,TAI HUA WAN,tanker (original source stream),tanker,SG-AU
+413556780,ZHUCHENGXINZHOU,Container Ship,container,SG-JP
+414044000,YUE DIAN 103,Bulk Carrier,other_cargo,SG-AU
+414267000,LIAN HUAN HU,tanker (original source stream),tanker,SG-AU
+414360000,LIAN BAI HU,tanker (original source stream),tanker,SG-AU
+416038000,EVER BOARD,Container Ship,container,SG-JP
+419000160,MARATHA PRESTIGE,Bulk Carrier,other_cargo,SG-AU
+419001223,JAG LEELA,tanker (original source stream),tanker,SG-AU
+419001624,MP MR TANKER 3,tanker (original source stream),tanker,SG-AU
+431013000,CASSIOPEIA LEADER,Vehicles Carrier,other_cargo,SG-JP
+431024000,ASTERIA LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431058000,MARVELOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431082000,MIRACULOUS ACE,Vehicles Carrier,other_cargo,SG-JP
+431094000,BRILLIANT DISCOVERY,Bulk Carrier,other_cargo,SG-AU
+431104000,AL JASRA,tanker (original source stream),tanker,SG-JP
+431190000,LYRA LEADER,Vehicles Carrier,other_cargo,SG-JP
+431221000,MERIDIAN ACE,Vehicles Carrier,other_cargo,SG-JP
+431305000,AQUARIUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+431312000,COURAGEOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431315000,ONE COMPETENCE,Container Ship,container,SG-JP
+431323000,CEPHEUS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431339000,PEGASUS ACE,Vehicles Carrier,other_cargo,SG-JP
+431349000,SPLENDID ACE,Vehicles Carrier,other_cargo,SG-JP
+431432000,MERCURY LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431496000,ONE CONTRIBUTION,Container Ship,container,SG-JP
+431534000,ARTEMIS LEADER,Vehicles Carrier,other_cargo,SG-JP
+431540000,ENERGY LIBERTY,tanker (original source stream),tanker,SG-AU
+431550000,DELPHINUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+431552000,ONE EAGLE,Container Ship,container,SG-JP
+431554000,LIBERTY ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431556000,ORION LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431557000,PROCYON LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431573000,CATTLEYA ACE,Vehicles Carrier,other_cargo,SG-JP
+431640000,MONOCEROS LEADER,Vehicles Carrier,other_cargo,SG-JP
+431647000,AURIGA LEADER,Vehicles Carrier,other_cargo,SG-JP
+431654000,ONE GRUS,Container Ship,container,SG-JP
+431660000,FUJISAN MARU,tanker (original source stream),tanker,SG-JP
+431740000,PRECIOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431747000,THEMIS LEADER,Vehicles Carrier,other_cargo,SG-JP
+431766000,DEMETER LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431772000,NYK OWL,Container Ship,container,SG-JP
+431776000,ENERGY GLORY,tanker (original source stream),tanker,SG-JP
+431824000,VENUS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431868000,FREEDOM ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+431870000,BROOG,tanker (original source stream),tanker,SG-JP
+431908000,AL WAJBAH,tanker (original source stream),tanker,SG-JP
+431934000,ETERNAL ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+432420000,ENERGY FRONTIER,tanker (original source stream),tanker,SG-JP; SG-AU
+432495000,ENERGY ADVANCE,tanker (original source stream),tanker,SG-JP; SG-AU
+432624000,POSEIDON LEADER,Vehicles Carrier,other_cargo,SG-JP
+432651000,ORCHID ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+432664000,RHEA LEADER,Vehicles Carrier,other_cargo,SG-JP
+432669000,HESTIA LEADER,Vehicles Carrier,other_cargo,SG-JP
+432694000,ENERGY CONFIDENCE,tanker (original source stream),tanker,SG-JP; SG-AU
+432712000,ZEUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+432716000,BISHU HIGHWAY,Vehicles Carrier,other_cargo,SG-JP
+432722000,DIONYSOS LEADER,Vehicles Carrier,other_cargo,SG-JP
+432723000,HELIOS LEADER,Vehicles Carrier,other_cargo,SG-JP
+432729000,DAEDALUS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+432734000,PLEIADES LEADER,Vehicles Carrier,other_cargo,SG-JP
+432783000,ATLAS LEADER,Vehicles Carrier,other_cargo,SG-JP
+432803000,HERCULES LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+432817000,ALTAIR LEADER,Vehicles Carrier,other_cargo,SG-JP
+432820000,HAKKAISAN,tanker (original source stream),tanker,SG-JP
+432831000,TAKAMATSU MARU,tanker (original source stream),tanker,SG-JP
+432986000,ENEOS OCEAN,tanker (original source stream),tanker,SG-JP
+440047000,CNC DREAM,tanker (original source stream),tanker,SG-JP
+440058000,ASIAN DYNASTY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+440077000,OCEAN CHEMIST,tanker (original source stream),tanker,SG-JP
+440198000,DL BEGONIA,tanker (original source stream),tanker,SG-JP
+440253000,MORNING MENAD,Vehicles Carrier,other_cargo,SG-JP
+440269000,GLOVIS COMET,Vehicles Carrier,other_cargo,SG-JP
+440292000,GLOVIS CHORUS,Vehicles Carrier,other_cargo,SG-AU
+440999000,SILVER HANA,tanker (original source stream),tanker,SG-JP
+441100000,GREEN GAS,tanker (original source stream),tanker,SG-JP
+441101000,GRAND ACE11,tanker (original source stream),tanker,SG-AU
+441115000,MORNING LENA,Vehicles Carrier,other_cargo,SG-JP
+441151000,GLOVIS SPIRIT,Vehicles Carrier,other_cargo,SG-JP
+441156000,GLOVIS SUPERIOR,Vehicles Carrier,other_cargo,SG-JP
+441200000,GLOVIS CENTURY,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+441262000,WOOLIM DRAGON,tanker (original source stream),tanker,SG-JP
+441302000,GLOVIS COUGAR,Vehicles Carrier,other_cargo,SG-AU
+441467000,MORNING LADY,Vehicles Carrier,other_cargo,SG-JP
+441548000,ANTWERP BRIDGE,Container Ship,container,SG-AU
+441661000,CNC RICH,tanker (original source stream),tanker,SG-JP
+441708000,PAN BONITA,Bulk Carrier,other_cargo,SG-AU
+441746000,CH BELLA,Bulk Carrier,other_cargo,SG-JP
+441888000,GRAND ACE1,tanker (original source stream),tanker,SG-AU
+441947000,ASIAN MAJESTY,Vehicles Carrier,other_cargo,SG-JP
+441964000,HAPPY GAS,tanker (original source stream),tanker,SG-JP
+441970000,ORIENT GLORY,Bulk Carrier,other_cargo,SG-AU
+441986000,YN BUSAN,tanker (original source stream),tanker,SG-JP
+441995000,ASIAN TRUST,Vehicles Carrier,other_cargo,SG-JP
+447302000,AL KUWAIT,Livestock Carrier,other_cargo,SG-AU
+466543000,MAJD,Container Ship,container,SG-AU
+477003800,SILVER LAKE,Bulk Carrier,other_cargo,SG-AU
+477010100,TENACITY VENTURE,tanker (original source stream),tanker,SG-AU
+477014400,SEASPAN VANCOUVER,Container Ship,container,SG-JP; SG-AU
+477014900,SEASPAN NEW YORK,Container Ship,container,SG-JP
+477017200,SITC HUANGSHAN,Bulk Carrier,other_cargo,SG-AU
+477030800,ECO SPLENDOR,Bulk Carrier,other_cargo,SG-AU
+477035600,TAIHAI 1,tanker (original source stream),tanker,SG-AU
+477036300,EL MAR VICTORIA,General Cargo Ship,other_cargo,SG-JP
+477036600,OOCL TEXAS,Container Ship,container,SG-AU
+477043300,NARUTO STRAIT,Bulk Carrier,other_cargo,SG-JP
+477043800,IRIS TRIUMPH,General Cargo Ship,other_cargo,SG-JP
+477045400,SH3302,Bulk Carrier,other_cargo,SG-AU
+477046100,GH POWER,Bulk Carrier,other_cargo,SG-AU
+477046800,PORT ALBERNI,Bulk Carrier,other_cargo,SG-AU
+477050900,MING DE,Bulk Carrier,other_cargo,SG-AU
+477056600,OOCL PANAMA,Container Ship,container,SG-AU
+477056800,MATSUSAKA,General Cargo Ship,other_cargo,SG-JP
+477058500,CSC AUSPICIOUS,tanker (original source stream),tanker,SG-AU
+477058900,DAPENG MOON,tanker (original source stream),tanker,SG-AU
+477076300,SEASPAN NEW DELHI,Container Ship,container,SG-AU
+477083600,FS ENDEAVOR,tanker (original source stream),tanker,SG-JP
+477096100,BBG DREAM,Bulk Carrier,other_cargo,SG-AU
+477096300,YM WREATH,Container Ship,container,SG-JP
+477096700,DA WEI SHAN,tanker (original source stream),tanker,SG-AU
+477096900,SHAKESPEARE BAY,Bulk Carrier,other_cargo,SG-AU
+477098300,FORTUNE VIOLET,Bulk Carrier,other_cargo,SG-AU
+477100200,LIAN LE HU,tanker (original source stream),tanker,SG-AU
+477103600,BAUSTELLA,tanker (original source stream),tanker,SG-AU
+477103700,SPRING AMIR,General Cargo Ship,other_cargo,SG-JP
+477107300,MT ALQADISIA,tanker (original source stream),tanker,SG-AU
+477108800,KING ISLAND,Bulk Carrier,other_cargo,SG-AU
+477110700,ATLANTIC LILY,tanker (original source stream),tanker,SG-JP; SG-AU
+477111700,CSCL SAO PAULO,Container Ship,container,SG-AU
+477114400,LR2 PIONEER,tanker (original source stream),tanker,SG-AU
+477125800,CORIO BAY,Bulk Carrier,other_cargo,SG-AU
+477133100,ANSAC PHOENIX,Bulk Carrier,other_cargo,SG-AU
+477135200,JIN FAN,Bulk Carrier,other_cargo,SG-AU
+477139300,OCEAN ANGEL,tanker (original source stream),tanker,SG-AU
+477141900,LR2 POLARIS,tanker (original source stream),tanker,SG-JP
+477142700,PAN AMERICAS,tanker (original source stream),tanker,SG-JP
+477142800,KAN WO,tanker (original source stream),tanker,SG-AU
+477147100,FOREVER GLORY,tanker (original source stream),tanker,SG-AU
+477148500,KOTA LARIS,Container Ship,container,SG-AU
+477150900,OCEAN GLORY,General Cargo Ship,other_cargo,SG-JP
+477153900,FOREVER HARMONY,tanker (original source stream),tanker,SG-AU
+477157900,ZEA SERVANT,General Cargo Ship,other_cargo,SG-AU
+477162400,FOREVER SPLENDOR,tanker (original source stream),tanker,SG-AU
+477168500,FOREVER PROSPERITY,tanker (original source stream),tanker,SG-AU
+477177600,CSC CYANITE,tanker (original source stream),tanker,SG-JP
+477185800,ALPINE MOMENT,tanker (original source stream),tanker,SG-JP; SG-AU
+477189700,OOCL NORFOLK,Container Ship,container,SG-AU
+477191100,LOTSTELLA,tanker (original source stream),tanker,SG-AU
+477191700,OCEAN GEMSTONE,General Cargo Ship,other_cargo,SG-JP
+477196700,UNISON STAR,Bulk Carrier,other_cargo,SG-AU
+477201700,AWASAN PIONEER,tanker (original source stream),tanker,SG-JP
+477202500,LIAN SHAN HU,tanker (original source stream),tanker,SG-AU
+477203900,UNISON SPARK,Bulk Carrier,other_cargo,SG-JP
+477207700,SEASPAN EMERALD,Container Ship,container,SG-JP
+477229900,SAN DU AO,tanker (original source stream),tanker,SG-AU
+477232300,M/T ALJALAA,tanker (original source stream),tanker,SG-JP
+477244600,FLC HAPPINESS,Bulk Carrier,other_cargo,SG-JP
+477250500,CHERRY POINT,Bulk Carrier,other_cargo,SG-AU
+477257300,PIONEER,General Cargo Ship,other_cargo,SG-AU
+477274500,SFL TRENT,Bulk Carrier,other_cargo,SG-AU
+477280900,PORT PEGASUS,Bulk Carrier,other_cargo,SG-AU
+477289700,KSL SEVILLE,Bulk Carrier,other_cargo,SG-AU
+477293400,JIN XIA FENG,Bulk Carrier,other_cargo,SG-AU
+477293600,JUMEIRAH BEACH,Bulk Carrier,other_cargo,SG-AU
+477302200,SEASPAN HANNOVER,Container Ship,container,SG-JP
+477302800,KOTA LUMAYAN,Container Ship,container,SG-AU
+477314600,GOLDEN ASO,Bulk Carrier,other_cargo,SG-AU
+477319600,CSC REN HAI,General Cargo Ship,other_cargo,SG-JP
+477328700,CSC ZHONG HAI,General Cargo Ship,other_cargo,SG-JP
+477334100,EASTERN CAPE,Bulk Carrier,other_cargo,SG-AU
+477340400,TIAN E ZUO,tanker (original source stream),tanker,SG-AU
+477346500,MOL GLIDE,Container Ship,container,SG-JP
+477351300,BOCHEM GHENT,tanker (original source stream),tanker,SG-AU
+477353900,SFL SPEY,Bulk Carrier,other_cargo,SG-AU
+477372200,PHOENIX 8,Bulk Carrier,other_cargo,SG-AU
+477390300,SEASPAN ZAMBEZI,Container Ship,container,SG-JP
+477390400,SEASPAN AMAZON,Container Ship,container,SG-JP
+477399800,DARYA LAKSHMI,Bulk Carrier,other_cargo,SG-AU
+477444200,THERESA HAINAN,Bulk Carrier,other_cargo,SG-AU
+477463900,ISLAND EXPRESS,tanker (original source stream),tanker,SG-AU
+477468700,DARYA SINDHU,Bulk Carrier,other_cargo,SG-AU
+477486600,HARUNA EXPRESS,tanker (original source stream),tanker,SG-AU
+477486700,SEVGI,Sailing vessel,other_cargo,SG-JP
+477504900,OOCL AUSTRALIA,Container Ship,container,SG-JP
+477518600,SEASPAN BRIGHTNESS,Container Ship,container,SG-JP
+477519800,ZHONG XIN PEARL,Bulk Carrier,other_cargo,SG-AU
+477524700,YM WHOLESOME,Container Ship,container,SG-JP
+477528400,SEASPAN ADONIS,Container Ship,container,SG-JP
+477534800,PACIFIC JEWEL,tanker (original source stream),tanker,SG-JP
+477541100,OOCL BRISBANE,Container Ship,container,SG-AU
+477547100,SEASPAN EMINENCE,Container Ship,container,SG-JP
+477547300,AEGEAN WAVE,tanker (original source stream),tanker,SG-JP
+477548800,GOLDEN ACE,tanker (original source stream),tanker,SG-AU
+477598300,DARYA JAMUNA,Bulk Carrier,other_cargo,SG-AU
+477607200,SEASENATOR,tanker (original source stream),tanker,SG-AU
+477612200,OOCL NEW ZEALAND,Container Ship,container,SG-JP
+477615600,CHEKIANG,Container Ship,container,SG-AU
+477617300,ATLANTIC SYMPHONY,tanker (original source stream),tanker,SG-AU
+477620700,OCEAN ANG,Bulk Carrier,other_cargo,SG-AU
+477620900,PACIFIC DONGYING,tanker (original source stream),tanker,SG-AU
+477627800,OOCL DALIAN,Container Ship,container,SG-JP
+477629800,FOREVER ASSURANCE,tanker (original source stream),tanker,SG-AU
+477632200,FOREVER BRILLIANCY,tanker (original source stream),tanker,SG-AU
+477633300,LUZON STRAIT,Bulk Carrier,other_cargo,SG-AU
+477637200,GOLDEN RESOLUTION,tanker (original source stream),tanker,SG-AU
+477639300,BERNHARD SCHULTE,Container Ship,container,SG-AU
+477655700,OOCL LE HAVRE,Container Ship,container,SG-JP
+477655800,OOCL CHARLESTON,Container Ship,container,SG-JP
+477655900,MOL EMPIRE,Container Ship,container,SG-JP
+477698700,SEASPAN BRILLIANCE,Container Ship,container,SG-JP
+477699500,GOLDEN KATHRINE,Bulk Carrier,other_cargo,SG-AU
+477699600,SEASPAN HUDSON,Container Ship,container,SG-JP
+477699800,DARYA TIANA,Bulk Carrier,other_cargo,SG-AU
+477700400,OCEAN EMERALD,Bulk Carrier,other_cargo,SG-AU
+477712300,KOTA LEGIT,Container Ship,container,SG-AU
+477714600,GULF BRIDGE,Container Ship,container,SG-AU
+477716400,CSSC IMMINGHAM,Bulk Carrier,other_cargo,SG-AU
+477717600,BEICHUAN1854,Bulk Carrier,other_cargo,SG-AU
+477721800,GULLHOLMEN ISLAND,Bulk Carrier,other_cargo,SG-AU
+477723900,IRVINE BAY,Bulk Carrier,other_cargo,SG-AU
+477728300,TAI CHANG,Bulk Carrier,other_cargo,SG-AU
+477730100,SHAN HU HAI,Bulk Carrier,other_cargo,SG-AU
+477733800,ALPINE MAYA,tanker (original source stream),tanker,SG-JP
+477738100,GREAT RESOURCE,Bulk Carrier,other_cargo,SG-AU
+477738800,OOCL JAKARTA,Container Ship,container,SG-JP
+477738900,OOCL SAVANNAH,Container Ship,container,SG-JP
+477776100,SEASPAN GANGES,Container Ship,container,SG-JP
+477790200,PACIFIC PIONEER,Bulk Carrier,other_cargo,SG-AU
+477814700,PROMISE 3,Bulk Carrier,other_cargo,SG-AU
+477815500,JIN XING LING,Bulk Carrier,other_cargo,SG-AU
+477815600,GLORY FORTUNE,Container Ship,container,SG-JP
+477851300,CAPE VICTORY,Bulk Carrier,other_cargo,SG-AU
+477852900,WESTERN MAPLE,Bulk Carrier,other_cargo,SG-AU
+477855600,YOCHOW,Bulk Carrier,other_cargo,SG-AU
+477858600,DARYA PADMA,Bulk Carrier,other_cargo,SG-AU
+477866200,BREVIK BRIDGE,Container Ship,container,SG-JP
+477866500,AMP PRINCESS,Bitumen Tanker,other_cargo,SG-JP
+477899100,YANGTZE ETERNAL,Bulk Carrier,other_cargo,SG-AU
+477899800,OUTRIVALING 3,General Cargo Ship,other_cargo,SG-JP
+477900400,OCEAN AMBITIOUS,Bulk Carrier,other_cargo,SG-AU
+477905000,KAITI HILL,Bulk Carrier,other_cargo,SG-AU
+477925400,JIN GUANG LING,Bulk Carrier,other_cargo,SG-JP
+477936300,CSC PROGRESS,tanker (original source stream),tanker,SG-AU
+477936600,GENCO LONDON,Bulk Carrier,other_cargo,SG-AU
+477938700,ZHUANG YUAN AO,tanker (original source stream),tanker,SG-AU
+477950500,GLORY ENERGY,Bulk Carrier,other_cargo,SG-JP; SG-AU
+477958300,OOCL HOUSTON,Container Ship,container,SG-AU
+477978900,GRANDSOAR,General Cargo Ship,other_cargo,SG-JP
+477985100,CSC PEACE,tanker (original source stream),tanker,SG-JP; SG-AU
+477985200,CSC FRIENDSHIP,tanker (original source stream),tanker,SG-AU
+477985700,DAPENG SUN,tanker (original source stream),tanker,SG-AU
+477985800,STOLT SUISEN,tanker (original source stream),tanker,SG-AU
+503000051,NORTHWEST SNIPE,tanker (original source stream),tanker,SG-JP; SG-AU
+503587000,BHAGWAN MOVER,Landing Craft,other_cargo,SG-AU
+525125019,MERATUS JAYAGIRI,Container Ship,container,SG-JP
+525125021,MERATUS JIMBARAN,Container Ship,container,SG-JP
+533002720,SHINLINE 10,General Cargo Ship,other_cargo,SG-JP
+533130553,DUTA AZZAM         (,Bulk Carrier,other_cargo,SG-AU
+533130753,SERI CEMARA,tanker (original source stream),tanker,SG-AU
+533130882,ALAM KUASA,Bulk Carrier,other_cargo,SG-AU
+533132164,MALAYSIA GRACE,Vehicles Carrier,other_cargo,SG-JP
+533170514,MALAYSIA BRAVE,Vehicles Carrier,other_cargo,SG-JP
+533170658,MALAYSIA PASSION,Vehicles Carrier,other_cargo,SG-JP
+533180014,ECO DESTINY,Bulk Carrier,other_cargo,SG-AU
+533180090,"GRAND VISION       ,",Ro-Ro Ship,other_cargo,SG-JP
+533180193,TASIK SAKURA,Bulk Carrier,other_cargo,SG-AU
+533957000,SERI ANGKASA,tanker (original source stream),tanker,SG-AU
+538001583,RELIANCE,Cable Layer,other_cargo,SG-AU
+538002090,CONSTELLATION,tanker (original source stream),tanker,SG-JP
+538002591,CAPE FARO,Container Ship,container,SG-JP
+538002630,STAR HELENA,Bulk Carrier,other_cargo,SG-AU
+538002700,PUZE,tanker (original source stream),tanker,SG-AU
+538002920,AL GHARRAFA,tanker (original source stream),tanker,SG-JP
+538003004,GLADIATOR,Bulk Carrier,other_cargo,SG-JP
+538003023,AVIATOR,Bulk Carrier,other_cargo,SG-JP
+538003180,NAVIOS DOMINO,Container Ship,container,SG-AU
+538003273,ROYAL JASPER,tanker (original source stream),tanker,SG-JP
+538003347,AL REKAYYAT,tanker (original source stream),tanker,SG-JP
+538003402,BALTIC BEAR,Bulk Carrier,other_cargo,SG-AU
+538003467,AP DRZIC,Bulk Carrier,other_cargo,SG-JP
+538003632,VASILIS,Bulk Carrier,other_cargo,SG-AU
+538003686,MYKONOS,Bulk Carrier,other_cargo,SG-JP; SG-AU
+538003750,GENCO CLAUDIUS,Bulk Carrier,other_cargo,SG-AU
+538003794,GOLDEN EAGLE,Bulk Carrier,other_cargo,SG-AU
+538003876,IRIS VICTORIA,tanker (original source stream),tanker,SG-AU
+538003905,GREBE BULKER,Bulk Carrier,other_cargo,SG-AU
+538003988,SAGITTA,Container Ship,container,SG-AU
+538004024,OCEAN UTE,General Cargo Ship,other_cargo,SG-AU
+538004099,TUAN TU :- 54>28A,Container Ship,container,SG-AU
+538004159,LILAC VICTORIA,tanker (original source stream),tanker,SG-JP
+538004160,AL RAWDAH,Container Ship,container,SG-AU
+538004165,CAPE MOSS,Container Ship,container,SG-AU
+538004170,UACC FALCON,tanker (original source stream),tanker,SG-JP
+538004181,INTERLINK EQUITY,Bulk Carrier,other_cargo,SG-AU
+538004214,POLAR COD,tanker (original source stream),tanker,SG-JP
+538004217,HYUNDAI ULSAN,General Cargo Ship,other_cargo,SG-AU
+538004251,GOLDEN MYRTALIA,Bulk Carrier,other_cargo,SG-AU
+538004301,SAVINA,Bulk Carrier,other_cargo,SG-AU
+538004461,CAPE MAYOR,Container Ship,container,SG-JP
+538004493,DAYDREAM BELIEVER,Bulk Carrier,other_cargo,SG-JP; SG-AU
+538004534,STI TOPAZ,tanker (original source stream),tanker,SG-AU
+538004542,IONIC HAWK,Bulk Carrier,other_cargo,SG-AU
+538004586,NEUTRINO,Bulk Carrier,other_cargo,SG-AU
+538004619,CRYSTAL ACE,General Cargo Ship,other_cargo,SG-JP; SG-AU
+538004656,LONE STAR,Bulk Carrier,other_cargo,SG-JP; SG-AU
+538004669,GOLDEN DAISY,Bulk Carrier,other_cargo,SG-AU
+538004697,EMERALD ACE,General Cargo Ship,other_cargo,SG-JP; SG-AU
+538004759,VALIANT ACE,General Cargo Ship,other_cargo,SG-JP; SG-AU
+538004792,THE SHERIFF,tanker (original source stream),tanker,SG-AU
+538005007,FLAGSHIP LOTUS,tanker (original source stream),tanker,SG-AU
+538005092,ARDMORE ENTERPRISE,tanker (original source stream),tanker,SG-AU
+538005107,UACC SILA,tanker (original source stream),tanker,SG-AU
+538005118,STI FONTVIEILLE,tanker (original source stream),tanker,SG-AU
+538005119,STI LARVOTTO,tanker (original source stream),tanker,SG-AU
+538005163,GARNET EXPRESS,tanker (original source stream),tanker,SG-AU
+538005175,STI MAYFAIR,tanker (original source stream),tanker,SG-AU
+538005240,BOUGAINVILLE,tanker (original source stream),tanker,SG-AU
+538005300,FLAGSHIP SAGE,tanker (original source stream),tanker,SG-AU
+538005317,BALEARES,Container Ship,container,SG-JP
+538005330,BALTIC LION,Bulk Carrier,other_cargo,SG-AU
+538005351,CLEAN PLANET,tanker (original source stream),tanker,SG-AU
+538005388,STI CONDOTTI,tanker (original source stream),tanker,SG-AU
+538005389,STI VENETO,tanker (original source stream),tanker,SG-AU
+538005413,STI SAN ANTONIO,tanker (original source stream),tanker,SG-AU
+538005425,STI BATTERY,tanker (original source stream),tanker,SG-AU
+538005439,GOLDEN SHINER,tanker (original source stream),tanker,SG-AU
+538005452,MORNING POST,General Cargo Ship,other_cargo,SG-JP
+538005471,MADREDEUS,Bulk Carrier,other_cargo,SG-AU
+538005482,MATISSE,Bulk Carrier,other_cargo,SG-AU
+538005510,STI ORCHARD,tanker (original source stream),tanker,SG-AU
+538005511,STI WINNIE,tanker (original source stream),tanker,SG-AU
+538005518,SEAMAX GREENWICH,Container Ship,container,SG-AU
+538005532,STI MILWAUKEE,tanker (original source stream),tanker,SG-AU
+538005535,JENNINGS BAY,tanker (original source stream),tanker,SG-AU
+538005536,LAFAYETTE BAY,tanker (original source stream),tanker,SG-AU
+538005609,STI SENECA,tanker (original source stream),tanker,SG-AU
+538005642,STI SELATAR,tanker (original source stream),tanker,SG-JP
+538005645,STI RAMBLA,tanker (original source stream),tanker,SG-JP
+538005672,GLOVIS SYMPHONY,General Cargo Ship,other_cargo,SG-JP
+538005709,INTERLINK UTILITY,Bulk Carrier,other_cargo,SG-AU
+538005750,WIDE HOTEL,Container Ship,container,SG-JP; SG-AU
+538005816,ARDMORE SEALIFTER,tanker (original source stream),tanker,SG-AU
+538005832,GOLDEN AMREEN,Bulk Carrier,other_cargo,SG-AU
+538005860,SPOTTAIL,tanker (original source stream),tanker,SG-AU
+538005892,NOZOMI,Bulk Carrier,other_cargo,SG-AU
+538005938,TIANJIN BRIDGE,Container Ship,container,SG-AU
+538005946,SEA BREEZE,Bulk Carrier,other_cargo,SG-AU
+538005960,GLOVIS SPLENDOR,General Cargo Ship,other_cargo,SG-JP
+538005974,KP ALBATROSS,Bulk Carrier,other_cargo,SG-AU
+538005985,STI EXPEDITE,tanker (original source stream),tanker,SG-AU
+538005987,STI EXCELSIOR,tanker (original source stream),tanker,SG-AU
+538005988,STI EXECUTIVE,tanker (original source stream),tanker,SG-AU
+538005994,STI PRIDE,tanker (original source stream),tanker,SG-JP; SG-AU
+538006010,STI MEMPHIS,tanker (original source stream),tanker,SG-AU
+538006042,TR PRINCESS,Bulk Carrier,other_cargo,SG-AU
+538006075,STI CARNABY,tanker (original source stream),tanker,SG-AU
+538006076,STI SOLIDARITY,tanker (original source stream),tanker,SG-JP
+538006082,STI STABILITY,tanker (original source stream),tanker,SG-AU
+538006089,ROBERTA,Bulk Carrier,other_cargo,SG-AU
+538006100,NAVE VELOCITY,tanker (original source stream),tanker,SG-AU
+538006103,YANGTZE KEEPER,Bulk Carrier,other_cargo,SG-AU
+538006130,ARDMORE SEAFOX,tanker (original source stream),tanker,SG-AU
+538006207,HOPE ISLAND,Container Ship,container,SG-AU
+538006318,CTG COBALT,tanker (original source stream),tanker,SG-AU
+538006326,HAWAIIAN HIGHWAY,General Cargo Ship,other_cargo,SG-JP
+538006427,RB ARIANA,Bulk Carrier,other_cargo,SG-AU
+538006435,CP GUANGZHOU,Bulk Carrier,other_cargo,SG-AU
+538006441,FLAGSHIP TULIP,tanker (original source stream),tanker,SG-JP
+538006490,SILVER EBALINA,tanker (original source stream),tanker,SG-JP
+538006550,ASIAN PIONEER,tanker (original source stream),tanker,SG-JP
+538006676,SOHO PRINCIPAL,Bulk Carrier,other_cargo,SG-AU
+538006744,SILVER ENTALINA,tanker (original source stream),tanker,SG-AU
+538006802,MARIA TOPIC,Bulk Carrier,other_cargo,SG-AU
+538006814,CP CHONGQING,Bulk Carrier,other_cargo,SG-AU
+538006824,TS FLOWER,Bulk Carrier,other_cargo,SG-AU
+538006844,SEA HAZEL,tanker (original source stream),tanker,SG-AU
+538006893,NAVIG8 STELLAR,tanker (original source stream),tanker,SG-JP
+538007037,STI GALATA,tanker (original source stream),tanker,SG-AU
+538007040,STI LA BOCA,tanker (original source stream),tanker,SG-AU
+538007096,SUPER KATE,Bulk Carrier,other_cargo,SG-JP; SG-AU
+538007122,ULTRA TATIO,Bulk Carrier,other_cargo,SG-AU
+538007133,FRONT ANTARES,tanker (original source stream),tanker,SG-JP
+538007136,PALANCA MIAMI,tanker (original source stream),tanker,SG-AU
+538007193,STAR LUNA,Bulk Carrier,other_cargo,SG-AU
+538007250,MORNING PROSPERITY,Vehicles Carrier,other_cargo,SG-JP
+538007407,GH ZONDA,Container Ship,container,SG-AU
+538007408,GH SCIROCCO,Container Ship,container,SG-JP; SG-AU
+538007414,GLOVIS SONIC,Vehicles Carrier,other_cargo,SG-JP
+538007429,ATLANTIC INFINITY,tanker (original source stream),tanker,SG-AU
+538007440,GLOVIS SUNLIGHT,Vehicles Carrier,other_cargo,SG-JP
+538007468,TR PORTHOS,Container Ship,container,SG-JP
+538007469,"TR ARAMIS          """"",Container Ship,container,SG-JP
+538007508,SSI FORMIDABLE,Bulk Carrier,other_cargo,SG-AU
+538007546,MEDITERRANEAN BRIDGE,Container Ship,container,SG-AU
+538007570,NORDIC BULKER 2,Bulk Carrier,other_cargo,SG-JP
+538007571,SEAPEARL,Bulk Carrier,other_cargo,SG-AU
+538007573,SANDERLING ACE,Vehicles Carrier,other_cargo,SG-JP
+538007574,LARGO MARINER,tanker (original source stream),tanker,SG-AU
+538007620,FLEX RAINBOW,tanker (original source stream),tanker,SG-JP; SG-AU
+538007733,GOLDEN ARCUS,Bulk Carrier,other_cargo,SG-AU
+538007798,PULAU GALEN,General Cargo Ship,other_cargo,SG-JP
+538007819,GOLDEN PIONEER,tanker (original source stream),tanker,SG-JP
+538007897,SULPHUR ESPERANZA,tanker (original source stream),tanker,SG-JP
+538007972,KLARA SELMER,Bulk Carrier,other_cargo,SG-AU
+538007973,BIRTE SELMER,Bulk Carrier,other_cargo,SG-AU
+538007977,THOMAS SELMER,Bulk Carrier,other_cargo,SG-AU
+538008020,DALLY,General Cargo Ship,other_cargo,SG-AU
+538008034,IONIC ASTRAPI,tanker (original source stream),tanker,SG-AU
+538008047,MATTINA,Container Ship,container,SG-AU
+538008092,LARGO DESERT,tanker (original source stream),tanker,SG-AU
+538008139,CELSIUS RICHMOND,tanker (original source stream),tanker,SG-AU
+538008142,LARGO CALIFORNIA,tanker (original source stream),tanker,SG-AU
+538008167,SEA WOLF,tanker (original source stream),tanker,SG-AU
+538008205,FLEX CONSTELLATION,tanker (original source stream),tanker,SG-JP; SG-AU
+538008206,FLEX COURAGEOUS,tanker (original source stream),tanker,SG-AU
+538008220,PULAU TOUYI,General Cargo Ship,other_cargo,SG-JP
+538008231,GODAM,tanker (original source stream),tanker,SG-AU
+538008267,TOPAZ TANGAROA,Offshore Vessel,other_cargo,SG-JP
+538008358,ELANDRA SEA,tanker (original source stream),tanker,SG-AU
+538008372,STAR LIFE,Bulk Carrier,other_cargo,SG-AU
+538008396,HONGKONG ENERGY,tanker (original source stream),tanker,SG-JP
+538008466,LACTA,Bulk Carrier,other_cargo,SG-JP
+538008494,CAPRICORN CONFIDENCE,Bulk Carrier,other_cargo,SG-AU
+538008501,GREAT LAMDA,tanker (original source stream),tanker,SG-AU
+538008519,EVGENIA K,Bulk Carrier,other_cargo,SG-AU
+538008559,PAN ENERGEN,Bulk Carrier,other_cargo,SG-AU
+538008561,PAN KRISTINE,Bulk Carrier,other_cargo,SG-AU
+538008610,WONDERFUL WORLD,Bulk Carrier,other_cargo,SG-AU
+538008627,SDTR DORA,Bulk Carrier,other_cargo,SG-AU
+538008641,SANTOS EAGLE,Bulk Carrier,other_cargo,SG-AU
+538008655,LAKE STARS,tanker (original source stream),tanker,SG-JP
+538008665,JASON,tanker (original source stream),tanker,SG-AU
+538008745,IVS MAGPIE,Bulk Carrier,other_cargo,SG-AU
+538008748,ALKYONI,Bulk Carrier,other_cargo,SG-AU
+538008753,FEDERAL INNOKO,Bulk Carrier,other_cargo,SG-AU
+538008754,DESPINA D,Bulk Carrier,other_cargo,SG-JP
+538008773,GOLDEN SKIES,Bulk Carrier,other_cargo,SG-AU
+538008812,ATLANTIC PRINCE,tanker (original source stream),tanker,SG-AU
+538008814,FLEX FREEDOM,tanker (original source stream),tanker,SG-AU
+538008833,COSMIC GLORY,tanker (original source stream),tanker,SG-AU
+538008875,BUMBLEBEE,Bulk Carrier,other_cargo,SG-JP; SG-AU
+538008880,WOOYANG VENUS,Bulk Carrier,other_cargo,SG-AU
+538008888,GOLDEN SPIRIT,Bulk Carrier,other_cargo,SG-AU
+538008956,GOLDEN COMPETENCE,Bulk Carrier,other_cargo,SG-AU
+538008958,GOLDEN FELLOW,Bulk Carrier,other_cargo,SG-AU
+538008990,MAGNOLIA EXPRESS,tanker (original source stream),tanker,SG-AU
+538009002,GREEN CREST,General Cargo Ship,other_cargo,SG-JP
+538009005,HYDRA DAWN,Bulk Carrier,other_cargo,SG-AU
+538009050,HAKUBA GALAXY,tanker (original source stream),tanker,SG-JP
+538009061,CYGNUS,tanker (original source stream),tanker,SG-JP
+538009101,FUAT BEY,Bulk Carrier,other_cargo,SG-AU
+538009104,GREEN FUTURE,General Cargo Ship,other_cargo,SG-JP
+538009117,NORD MIYAKO,tanker (original source stream),tanker,SG-AU
+538009134,REDWOODMARINER,tanker (original source stream),tanker,SG-AU
+538009222,MAERSK TIMARU,tanker (original source stream),tanker,SG-AU
+538009224,HUGO SCHULTE,Container Ship,container,SG-JP
+538009236,TIMBERWOLF,tanker (original source stream),tanker,SG-AU
+538009283,LIONHEART,tanker (original source stream),tanker,SG-AU
+538009337,TS HAIPHONG,Container Ship,container,SG-AU
+538009418,BLUE EVERTON,Bulk Carrier,other_cargo,SG-AU
+538009454,PACIFIC 06,Bulk Carrier,other_cargo,SG-AU
+538009510,FAIR SKIES,tanker (original source stream),tanker,SG-AU
+538009588,VENTURE OCEAN,Bulk Carrier,other_cargo,SG-AU
+538009624,LADY JANE,Container Ship,container,SG-AU
+548612000,WHITE LILY,General Cargo Ship,other_cargo,SG-JP
+548676000,WHITE INABA,General Cargo Ship,other_cargo,SG-JP
+548809000,ALAHAS,General Cargo Ship,other_cargo,SG-JP
+548827000,BAYANI,General Cargo Ship,other_cargo,SG-JP
+548830000,KAISA,General Cargo Ship,other_cargo,SG-JP
+548835000,DAGAT,General Cargo Ship,other_cargo,SG-JP
+548837000,ENGKANTO,General Cargo Ship,other_cargo,SG-JP
+548849000,HIMALA,General Cargo Ship,other_cargo,SG-JP
+548853000,PRINSESA MAGANDA,Bulk Carrier,other_cargo,SG-JP
+548854000,ISTORYA,General Cargo Ship,other_cargo,SG-AU
+548908000,LAKAS,General Cargo Ship,other_cargo,SG-JP
+548945000,KALAPATI,General Cargo Ship,other_cargo,SG-JP
+548946000,NY TRADER III,Bulk Carrier,other_cargo,SG-AU
+548956000,PERLAS,General Cargo Ship,other_cargo,SG-JP
+548971000,PULANG TALA,General Cargo Ship,other_cargo,SG-JP
+548974000,OPALO,General Cargo Ship,other_cargo,SG-JP
+548979000,WHITE TOMONY,General Cargo Ship,other_cargo,SG-JP
+548999000,HONO SMILE,General Cargo Ship,other_cargo,SG-JP
+563001900,STRATEGIC SAVANNAH,Bulk Carrier,other_cargo,SG-JP
+563003600,FOMENTO ONE,Bulk Carrier,other_cargo,SG-AU
+563007500,LILSTELLA,tanker (original source stream),tanker,SG-JP; SG-AU
+563010700,BW KALLANG,tanker (original source stream),tanker,SG-JP
+563013300,ARPEGGIO,tanker (original source stream),tanker,SG-JP
+563014300,ANSAC COLUMBIA,Bulk Carrier,other_cargo,SG-AU
+563017300,ORCSTELLA,tanker (original source stream),tanker,SG-AU
+563017700,ROSTELLA,tanker (original source stream),tanker,SG-AU
+563020300,ST.PAULI,tanker (original source stream),tanker,SG-AU
+563022800,ORIENT INNOVATION,tanker (original source stream),tanker,SG-AU
+563026300,CHALLENGE PRIME,tanker (original source stream),tanker,SG-AU
+563026800,CSK VALIANT,tanker (original source stream),tanker,SG-JP; SG-AU
+563030300,ASL TRIBUTE,tanker (original source stream),tanker,SG-JP
+563032900,MAERSK SEOUL,Container Ship,container,SG-AU
+563036700,ENSEMBLE,tanker (original source stream),tanker,SG-JP
+563037400,PUSAKA JAVA,tanker (original source stream),tanker,SG-JP
+563040500,FOMENTO THREE,Bulk Carrier,other_cargo,SG-AU
+563046100,HODAKA GALAXY,tanker (original source stream),tanker,SG-JP
+563050200,RIO BLANCO,Container Ship,container,SG-AU
+563050300,RIO BRAVO,Container Ship,container,SG-AU
+563051400,MONTE ROSA,Container Ship,container,SG-AU
+563051600,RIO MADEIRA,Container Ship,container,SG-AU
+563052200,RIO DE LA PLATA,Container Ship,container,SG-AU
+563052300,RIO NEGRO,Container Ship,container,SG-AU
+563052900,RIO DE JANEIRO,Container Ship,container,SG-AU
+563053700,INTERASIA PROGRESS,Container Ship,container,SG-JP
+563061300,NYK ORPHEUS,Container Ship,container,SG-JP
+563062600,ALS VESTA,Container Ship,container,SG-JP
+563062800,PUSAKA BORNEO,tanker (original source stream),tanker,SG-JP
+563063500,MARLIN MAJESTIC,tanker (original source stream),tanker,SG-AU
+563068400,BW DESPINA,tanker (original source stream),tanker,SG-JP
+563073500,YM WISDOM,Container Ship,container,SG-JP
+563073900,STI LAVENDER,tanker (original source stream),tanker,SG-JP
+563074100,EAGLE BAY,tanker (original source stream),tanker,SG-AU
+563077000,MORNING MARGARETA,Ro-Ro Ship,other_cargo,SG-JP
+563082400,BW PAVILION ARANDA,tanker (original source stream),tanker,SG-JP
+563084900,FAIRCHEM INTEGRITY,tanker (original source stream),tanker,SG-AU
+563085100,OCEANA RIVER,tanker (original source stream),tanker,SG-JP
+563090700,BASSET,tanker (original source stream),tanker,SG-AU
+563091600,MP MR TANKER 2,tanker (original source stream),tanker,SG-JP
+563092400,MARLIN MAVERICK,tanker (original source stream),tanker,SG-AU
+563093600,BULLDOG,tanker (original source stream),tanker,SG-AU
+563095500,SHIMIN,Container Ship,container,SG-AU
+563096600,HAFNIA ANDREA,tanker (original source stream),tanker,SG-AU
+563098600,STI MIRACLE,tanker (original source stream),tanker,SG-AU
+563099300,STI MAESTRO,tanker (original source stream),tanker,SG-AU
+563102300,GOLDEN AUSTRALIS,tanker (original source stream),tanker,SG-AU
+563103500,CHALLENGE PROCYON,tanker (original source stream),tanker,SG-JP; SG-AU
+563108100,PUFFIN PACIFIC,tanker (original source stream),tanker,SG-JP; SG-AU
+563108800,NORD ARIES,Bulk Carrier,other_cargo,SG-AU
+563112300,ENDURANCE IV,tanker (original source stream),tanker,SG-AU
+563112500,PETRONIA PACIFIC,tanker (original source stream),tanker,SG-AU
+563113100,ARDMORE SEAFARER,tanker (original source stream),tanker,SG-AU
+563113400,HARRISBURG,tanker (original source stream),tanker,SG-AU
+563113600,PRATINCOLE PACIFIC,tanker (original source stream),tanker,SG-JP; SG-AU
+563114300,VENTURE III,tanker (original source stream),tanker,SG-AU
+563116900,ISEACO HORIZON,Container Ship,container,SG-JP
+563118300,WAN HAI 323,Container Ship,container,SG-JP
+563121700,BW LESMES,tanker (original source stream),tanker,SG-AU
+563123700,APODA,tanker (original source stream),tanker,SG-AU
+563124200,WAN HAI 326,Container Ship,container,SG-JP
+563124300,WAN HAI 327,Container Ship,container,SG-JP
+563128200,WAN HAI 328,Container Ship,container,SG-JP
+563129300,JAL SASVATA,tanker (original source stream),tanker,SG-AU
+563133500,KOTA LARIS,Container Ship,container,SG-AU
+563134400,WAN HAI 288,Container Ship,container,SG-JP
+563139300,DILI CHIEF,General Cargo Ship,other_cargo,SG-AU
+563178000,PRACHI,tanker (original source stream),tanker,SG-AU
+563184000,BUENA FORTUNA,tanker (original source stream),tanker,SG-JP
+563248000,HOEGH OSAKA,Ro-Ro Ship,other_cargo,SG-JP
+563270000,PIS POLARIS,tanker (original source stream),tanker,SG-JP
+563312000,STELLA LUCY,Bulk Carrier,other_cargo,SG-AU
+563358000,CANOPUS LEADER,Ro-Ro Ship,other_cargo,SG-JP
+563382000,WAN HAI 501,Container Ship,container,SG-JP
+563472000,TORM SOFIA,tanker (original source stream),tanker,SG-JP
+563479000,CHRISTA SCHULTE,Container Ship,container,SG-AU
+563540000,LEOPARD SUN,tanker (original source stream),tanker,SG-JP
+563589000,NYK FUJI,Container Ship,container,SG-JP
+563648000,ST.KATHARINEN,tanker (original source stream),tanker,SG-AU
+563701000,AZUMASAN,tanker (original source stream),tanker,SG-JP
+563827000,BOW SUN,tanker (original source stream),tanker,SG-JP
+564079000,OCEAN SWAGMAN,Livestock Carrier,other_cargo,SG-AU
+564111000,TORM SARA,tanker (original source stream),tanker,SG-AU
+564165000,GELBRAY EXPRESS,Livestock Carrier,other_cargo,SG-AU
+564168000,GUDALI EXPRESS,Livestock Carrier,other_cargo,SG-AU
+564189000,CHANG HANG XING YUN,tanker (original source stream),tanker,SG-AU
+564246000,SATTHA BHUM,Container Ship,container,SG-JP
+564281000,ZHU JIANG,tanker (original source stream),tanker,SG-AU
+564391000,ALS SUMIRE,Container Ship,container,SG-JP
+564407000,SZECHUEN,Container Ship,container,SG-AU
+564420000,SHAN YING ZUO,tanker (original source stream),tanker,SG-AU
+564547000,GIROLANDO EXPRESS,Livestock Carrier,other_cargo,SG-AU
+564629000,WOODSIDE DONALDSON,tanker (original source stream),tanker,SG-JP; SG-AU
+564640000,WAN HAI 305,Container Ship,container,SG-JP
+564755000,HOEGH MASAN,Ro-Ro Ship,other_cargo,SG-JP; SG-AU
+564756000,THOR MAXIMUS,Bulk Carrier,other_cargo,SG-JP
+564768000,WAN HAI 306,Container Ship,container,SG-JP
+564794000,THOR MADOC,Bulk Carrier,other_cargo,SG-AU
+564868000,WAN HAI 307,Container Ship,container,SG-JP
+564870000,KARA SEA,tanker (original source stream),tanker,SG-AU
+564893000,VIKING CORAL,Ro-Ro Ship,other_cargo,SG-JP
+564902000,CAPRICORNUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+564939000,EAGLE KINARUT,tanker (original source stream),tanker,SG-JP
+564943000,VIKING DRIVE,Vehicles Carrier,other_cargo,SG-JP
+565005000,THANH TUAN BAN 3 S36,Container Ship,container,SG-JP
+565032000,WAN HAI 312,Container Ship,container,SG-JP
+565099000,LEO SUNRISE,tanker (original source stream),tanker,SG-AU
+565156000,SWAN RIVER BRIDGE,Container Ship,container,SG-AU
+565220000,"WAN HAI 315        """"",Container Ship,container,SG-JP
+565223000,FSL LONDON,tanker (original source stream),tanker,SG-JP
+565252000,OCEAN WINTER,tanker (original source stream),tanker,SG-JP
+565265000,ALAM SEJAHTERA,Container Ship,container,SG-AU
+565344000,MORNING CHORUS,Vehicles Carrier,other_cargo,SG-JP
+565385000,MIA SCHULTE,Container Ship,container,SG-JP
+565397000,BOW STAR,tanker (original source stream),tanker,SG-JP
+565425000,WAN HAI 316,Container Ship,container,SG-JP
+565460000,SHAHRASTANI,tanker (original source stream),tanker,SG-JP
+565491000,STELLA ALICE,Bulk Carrier,other_cargo,SG-AU
+565503000,CENTAURUS LEADER,Vehicles Carrier,other_cargo,SG-JP
+565605000,CHALLENGE PHOENIX,tanker (original source stream),tanker,SG-AU
+565665000,STELLA CHERISE,Bulk Carrier,other_cargo,SG-AU
+565677000,MTM SOUTHPORT,tanker (original source stream),tanker,SG-JP
+565712000,ASHLEY LADY,tanker (original source stream),tanker,SG-JP
+565731000,CHANGHANGGUANGRONG,tanker (original source stream),tanker,SG-AU
+565741000,WAN HAI 510,Container Ship,container,SG-JP
+565777000,WAN HAI 317,Container Ship,container,SG-JP
+565787000,LOUISA SCHULTE,Container Ship,container,SG-AU
+565807000,NYK CLARA,Container Ship,container,SG-JP
+565824000,VIKING ADVENTURE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+565841000,EPIC STLUCIA,tanker (original source stream),tanker,SG-AU
+565846000,TACOMA TRADER,Container Ship,container,SG-AU
+565876000,GREYMAN EXPRESS,Livestock Carrier,other_cargo,SG-AU
+565889000,OSGOOD,tanker (original source stream),tanker,SG-JP
+565909000,KOTA LAMBAI,Container Ship,container,SG-AU
+565947000,LORD VISHNU,Ro-Ro Ship,other_cargo,SG-JP
+565955000,HIMAWARI K,Bulk Carrier,other_cargo,SG-JP
+565970000,LUDWIG SCHULTE,Container Ship,container,SG-JP
+566044000,THEBEN,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+566060000,STAR ENDEAVOUR I,Refrigerated Cargo Ship,other_cargo,SG-JP
+566085000,PARSIFAL,Vehicles Carrier,other_cargo,SG-AU
+566086000,SALOME,Ro-Ro Ship,other_cargo,SG-AU
+566095000,TAURUS LEADER,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+566162000,ASIA EMERALD IV,Bulk Carrier,other_cargo,SG-JP
+566184000,MANON,Vehicles Carrier,other_cargo,SG-JP
+566242000,HAFNIA AFRICA,tanker (original source stream),tanker,SG-AU
+566335000,NYK FUSHIMI,Container Ship,container,SG-JP
+566387000,HAN YI,General Cargo Ship,other_cargo,SG-JP
+566388000,OOCL DUBAI,Container Ship,container,SG-AU
+566421000,IVS IBIS,Bulk Carrier,other_cargo,SG-AU
+566433000,CHALLENGE PEAK,tanker (original source stream),tanker,SG-JP; SG-AU
+566468000,DIAMANTINA,Livestock Carrier,other_cargo,SG-AU
+566485000,VIKING EMERALD,Vehicles Carrier,other_cargo,SG-JP
+566548000,ASIAN CHAMPION,Bulk Carrier,other_cargo,SG-AU
+566554000,BW HAWK,tanker (original source stream),tanker,SG-AU
+566588000,MAPLE,tanker (original source stream),tanker,SG-JP
+566594000,OCEAN HIRYU,Bulk Carrier,other_cargo,SG-AU
+566603000,PAC SHAULA,Bulk Carrier,other_cargo,SG-JP
+566613000,VIKING OCEAN,Vehicles Carrier,other_cargo,SG-JP
+566645000,SAVITA NAREE,Bulk Carrier,other_cargo,SG-AU
+566679000,JS JAGUAR,tanker (original source stream),tanker,SG-AU
+566738000,JAMES COOK,tanker (original source stream),tanker,SG-JP
+566763000,MAREX SARA,tanker (original source stream),tanker,SG-JP
+566765000,CHINA FORTUNE,Bulk Carrier,other_cargo,SG-AU
+566779000,MAERSK INNOSHIMA,Container Ship,container,SG-JP
+566798000,THOR CHAICHANA,Bulk Carrier,other_cargo,SG-AU
+566847000,MAREX EXPRESS,tanker (original source stream),tanker,SG-JP
+566858000,KOTA LEMBAH,Container Ship,container,SG-AU
+566908000,CARPENTERS SIRIUS,Container Ship,container,SG-AU
+566926000,OCEAN ACE,Bulk Carrier,other_cargo,SG-AU
+566950000,APL BOSTON,Container Ship,container,SG-AU
+566951000,APL PHOENIX,Container Ship,container,SG-AU
+566952000,APL SAVANNAH,Container Ship,container,SG-AU
+566956000,APL HOUSTON,Container Ship,container,SG-AU
+566957000,APL MIAMI,Container Ship,container,SG-AU
+566961000,APL MEXICO CITY,Container Ship,container,SG-AU
+566971000,VIKING CONQUEST,Bulk Carrier,other_cargo,SG-JP
+566997000,LAKE COMO,Vehicles Carrier,other_cargo,SG-JP
+567104000,LANNA NAREE,Bulk Carrier,other_cargo,SG-JP
+567226000,TASCO AMATA,tanker (original source stream),tanker,SG-AU
+567303000,URU BHUM,Container Ship,container,SG-AU
+567383000,NORDANA MALEE,General Cargo Ship,other_cargo,SG-JP
+567463000,TASCO AMARIT,tanker (original source stream),tanker,SG-AU
+567468000,FREDENSBORG,General Cargo Ship,other_cargo,SG-AU
+567548000,SPM BANGKOK,General Cargo Ship,other_cargo,SG-JP
+574244000,M.V THANH THUY,General Cargo Ship,other_cargo,SG-JP
+574248000,THANH BA,General Cargo Ship,other_cargo,SG-JP
+574252000,"PETROLIMEX 16      """"",tanker (original source stream),tanker,SG-AU
+574266000,DONG AN,General Cargo Ship,other_cargo,SG-JP
+574340000,AQUAMARINE,General Cargo Ship,other_cargo,SG-JP
+574475000,VINALINES GLORY,tanker (original source stream),tanker,SG-JP
+574534000,VAN PHONG 1,tanker (original source stream),tanker,SG-JP
+636009832,OURO DO BRASIL,Fruit Juice Tanker,other_cargo,SG-AU
+636010034,AL KHAZNAH,tanker (original source stream),tanker,SG-JP
+636010380,STOLT CAPABILITY,tanker (original source stream),tanker,SG-JP
+636012314,CHRISOPIGI LADY,tanker (original source stream),tanker,SG-JP
+636012464,NS SILVER,tanker (original source stream),tanker,SG-JP
+636012794,YM INCREMENT,Container Ship,container,SG-JP
+636012855,NS COLUMBUS,tanker (original source stream),tanker,SG-AU
+636013055,"KANPUR             """"",tanker (original source stream),tanker,SG-AU
+636013121,YM IMPROVEMENT,Container Ship,container,SG-JP
+636013143,GENOVA,Container Ship,container,SG-AU
+636013644,ANL TONGALA,Container Ship,container,SG-AU
+636014114,IASONAS,tanker (original source stream),tanker,SG-AU
+636014368,ZENOVIA LADY,tanker (original source stream),tanker,SG-AU
+636014379,BLUE SEA,tanker (original source stream),tanker,SG-AU
+636014638,NEW AWARD,tanker (original source stream),tanker,SG-AU
+636014704,ALMERIA,Bulk Carrier,other_cargo,SG-AU
+636014712,GLENDA MELANIE,tanker (original source stream),tanker,SG-JP
+636014783,GENCO OCEAN,Bulk Carrier,other_cargo,SG-AU
+636014799,GENCO SPIRIT,Bulk Carrier,other_cargo,SG-JP
+636014806,DORIC WARRIOR,Bulk Carrier,other_cargo,SG-AU
+636014890,ATOUT,Container Ship,container,SG-AU
+636014899,SARONIC TRADER,Bulk Carrier,other_cargo,SG-AU
+636014927,ENTERPRISE,Bulk Carrier,other_cargo,SG-AU
+636014974,STOLT STRENGTH,tanker (original source stream),tanker,SG-JP
+636014999,GLENDA MERYL,tanker (original source stream),tanker,SG-AU
+636015051,SCF PROVIDER,tanker (original source stream),tanker,SG-AU
+636015110,COPACABANA,Bulk Carrier,other_cargo,SG-JP; SG-AU
+636015141,FPMC 25,tanker (original source stream),tanker,SG-AU
+636015144,FPMC B 104,Bulk Carrier,other_cargo,SG-AU
+636015154,PACIFIC QUARTZ,tanker (original source stream),tanker,SG-JP
+636015181,POHORJE,Container Ship,container,SG-AU
+636015228,AZALEA ACE,Vehicles Carrier,other_cargo,SG-JP
+636015248,FPMC 27,tanker (original source stream),tanker,SG-JP
+636015302,DIMITRIS P,tanker (original source stream),tanker,SG-AU
+636015337,HIGH TIDE,tanker (original source stream),tanker,SG-JP; SG-AU
+636015349,MARIA PRINCESS,tanker (original source stream),tanker,SG-AU
+636015361,SCF PACIFICA,tanker (original source stream),tanker,SG-JP
+636015417,FALCON CONFIDENCE,Bulk Carrier,other_cargo,SG-AU
+636015557,GENUINE ACE,Vehicles Carrier,other_cargo,SG-JP
+636015657,GRACIOUS ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636015667,CALI,Container Ship,container,SG-AU
+636015685,GSLCHRISTELELISABETH,Container Ship,container,SG-AU
+636015771,CARNATION ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636015790,TRITON,Bulk Carrier,other_cargo,SG-AU
+636015819,GALAXY ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636015875,DORIC PIONEER,tanker (original source stream),tanker,SG-AU
+636015916,MAGDALENA OLDENDORFF,Bulk Carrier,other_cargo,SG-AU
+636015949,PRIMROSE ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636015980,CSAV TOCONAO,Container Ship,container,SG-AU
+636015988,FLAG TOM,Bulk Carrier,other_cargo,SG-AU
+636016005,DORIC BREEZE,tanker (original source stream),tanker,SG-JP; SG-AU
+636016053,W SMASH,Bulk Carrier,other_cargo,SG-AU
+636016077,CORONADO BAY,Container Ship,container,SG-AU
+636016081,FULHAM ROAD,tanker (original source stream),tanker,SG-JP
+636016096,ONYX ACE,Vehicles Carrier,other_cargo,SG-JP
+636016114,MARTHA OLDENDORFF,Bulk Carrier,other_cargo,SG-JP; SG-AU
+636016212,MATHILDE OLDENDORFF,Bulk Carrier,other_cargo,SG-JP; SG-AU
+636016291,GREEN SEA,tanker (original source stream),tanker,SG-AU
+636016293,FOREVER MELODY,tanker (original source stream),tanker,SG-AU
+636016302,HIGH FIDELITY,tanker (original source stream),tanker,SG-AU
+636016304,NAUTICAL DREAM,Bulk Carrier,other_cargo,SG-AU
+636016327,FUJITRANS WORLD,Vehicles Carrier,other_cargo,SG-JP
+636016414,MORNING SWAN,tanker (original source stream),tanker,SG-JP
+636016420,WISTERIA ACE,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636016699,CATALAN SEA,tanker (original source stream),tanker,SG-AU
+636016800,HIGH TRADER,tanker (original source stream),tanker,SG-AU
+636016912,AAL MERKUR,General Cargo Ship,other_cargo,SG-AU
+636017007,MSC CARLA 3,Container Ship,container,SG-AU
+636017016,THORSTAR,Container Ship,container,SG-JP; SG-AU
+636017038,SPECTRUM N,Container Ship,container,SG-JP
+636017062,CLOVER ACE,Vehicles Carrier,other_cargo,SG-JP
+636017066,RED SUN,tanker (original source stream),tanker,SG-AU
+636017107,KERKYRA,Bulk Carrier,other_cargo,SG-AU
+636017143,QUEBEC,tanker (original source stream),tanker,SG-AU
+636017158,KORONA D,Bulk Carrier,other_cargo,SG-AU
+636017175,ALS KRONOS,Container Ship,container,SG-AU
+636017191,BELLATRIX I,Container Ship,container,SG-JP
+636017236,MOUNT ULURU,Bulk Carrier,other_cargo,SG-AU
+636017239,BOMAR SPRING,Container Ship,container,SG-AU
+636017262,CAPE,Bulk Carrier,other_cargo,SG-AU
+636017392,BBC SKIPPER,General Cargo Ship,other_cargo,SG-JP; SG-AU
+636017399,MOUNT HERMON,Bulk Carrier,other_cargo,SG-AU
+636017407,BLUE PRIDE,tanker (original source stream),tanker,SG-JP
+636017413,TRUE PATRIOT,Bulk Carrier,other_cargo,SG-AU
+636017422,KAIROS TRIUMPH,General Cargo Ship,other_cargo,SG-JP
+636017481,SUNRISE,tanker (original source stream),tanker,SG-JP
+636017560,ROSSANA,Bulk Carrier,other_cargo,SG-JP
+636017576,KOUNDOUROS,Bulk Carrier,other_cargo,SG-AU
+636017608,BOMAR RENAISSANCE,Container Ship,container,SG-JP
+636017622,HIGH CHALLENGE,tanker (original source stream),tanker,SG-AU
+636017673,JAZAN,Bulk Carrier,other_cargo,SG-AU
+636017718,ST GREEN,Container Ship,container,SG-JP
+636017722,MAERSK SURABAYA,Container Ship,container,SG-AU
+636017817,SAPPORO PRINCESS,tanker (original source stream),tanker,SG-AU
+636017830,STOLT SYPRESS,tanker (original source stream),tanker,SG-JP
+636017831,STOLT SELJE,tanker (original source stream),tanker,SG-JP
+636017833,STOLT LOTUS,tanker (original source stream),tanker,SG-JP
+636017835,STOLT CEDAR,tanker (original source stream),tanker,SG-JP
+636017838,STOLT ACER,tanker (original source stream),tanker,SG-JP
+636017870,DONINGTON,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636017934,STAR ARIADNE,Bulk Carrier,other_cargo,SG-AU
+636017986,BSL ELSA,tanker (original source stream),tanker,SG-AU
+636017987,HSL ANNA,tanker (original source stream),tanker,SG-JP; SG-AU
+636017995,TRF PESCARA,Container Ship,container,SG-JP
+636018037,ATHOS,Container Ship,container,SG-JP
+636018069,NAVIOS UNISON,Container Ship,container,SG-JP
+636018075,MSC ROMA,Container Ship,container,SG-AU
+636018077,STAR ELENI,Bulk Carrier,other_cargo,SG-AU
+636018140,AAL NANJING,Heavy Load Carrier,other_cargo,SG-JP; SG-AU
+636018146,AAL NEWCASTLE,General Cargo Ship,other_cargo,SG-AU
+636018155,NEPTUNE CROWN,General Cargo Ship,other_cargo,SG-JP
+636018231,GOLDEN SKY,tanker (original source stream),tanker,SG-AU
+636018293,OBERON,tanker (original source stream),tanker,SG-JP
+636018313,TRUE CONDOR,Bulk Carrier,other_cargo,SG-AU
+636018350,SCF YENISEI,tanker (original source stream),tanker,SG-JP
+636018378,MOZART,Container Ship,container,SG-JP
+636018464,CAPTAIN J. PAPADAKIS,Bulk Carrier,other_cargo,SG-AU
+636018494,LYDDEN,Vehicles Carrier,other_cargo,SG-JP; SG-AU
+636018514,CIELO ROSSO,tanker (original source stream),tanker,SG-AU
+636018544,ELANDRA PINE,tanker (original source stream),tanker,SG-AU
+636018553,BOMAR ROSSI,Container Ship,container,SG-JP
+636018574,MEDI PALMAROLA,Bulk Carrier,other_cargo,SG-AU
+636018632,NAUTICAL DEBORAH,tanker (original source stream),tanker,SG-AU
+636018671,LEVANTINE SEA,tanker (original source stream),tanker,SG-AU
+636018693,GSL VALERIE,Container Ship,container,SG-AU
+636018713,CHIPOL BAOAN,General Cargo Ship,other_cargo,SG-AU
+636018715,BUXMELODY,Container Ship,container,SG-JP
+636018751,PROSKY,tanker (original source stream),tanker,SG-AU
+636018760,NORD VALOROUS,tanker (original source stream),tanker,SG-AU
+636018826,ROSE HARMONY,General Cargo Ship,other_cargo,SG-AU
+636018846,ELA,Container Ship,container,SG-JP
+636018858,ESSTAR,tanker (original source stream),tanker,SG-JP
+636018860,LR2 ETERNITY,tanker (original source stream),tanker,SG-JP; SG-AU
+636018965,MARS HARMONY,Bulk Carrier,other_cargo,SG-AU
+636018968,BULK SANDEFJORD,Bulk Carrier,other_cargo,SG-AU
+636018973,BULK SYDNEY,Bulk Carrier,other_cargo,SG-AU
+636019017,ETERNAL SUNSHINE,tanker (original source stream),tanker,SG-AU
+636019062,JOHNNY TRAVELLER,tanker (original source stream),tanker,SG-AU
+636019069,BAY SPIRIT,tanker (original source stream),tanker,SG-JP
+636019109,JY LAKE,Bulk Carrier,other_cargo,SG-AU
+636019138,STAR JANNI,Bulk Carrier,other_cargo,SG-AU
+636019143,VANTAGE DREAM,Bulk Carrier,other_cargo,SG-AU
+636019153,CLEAROCEAN APOLLON,tanker (original source stream),tanker,SG-JP
+636019167,SELIGER,tanker (original source stream),tanker,SG-JP
+636019283,AM TARANG,Bulk Carrier,other_cargo,SG-AU
+636019443,BOMAR RESILIENT,Container Ship,container,SG-AU
+636019508,MP THE KRAFT,Bulk Carrier,other_cargo,SG-AU
+636019510,MP_THE_BRUSCHI,Bulk Carrier,other_cargo,SG-AU
+636019537,AMIS STAR,Bulk Carrier,other_cargo,SG-AU
+636019548,GOLDEN SAGITTARIUS,tanker (original source stream),tanker,SG-JP; SG-AU
+636019641,STAR GINA 2GR,Bulk Carrier,other_cargo,SG-AU
+636019700,MAERSK HAI PHONG,Container Ship,container,SG-JP
+636019714,GLORIOUS SUNSHINE,tanker (original source stream),tanker,SG-AU
+636019716,VELA,Container Ship,container,SG-JP
+636019862,KETA,Container Ship,container,SG-JP
+636019875,PHOEBE,Container Ship,container,SG-JP; SG-AU
+636019892,YM CELEBRITY,Container Ship,container,SG-JP
+636019893,YM CONTINENT,Container Ship,container,SG-JP
+636019895,YM CENTENNIAL,Container Ship,container,SG-JP
+636019896,YM CAPACITY,Container Ship,container,SG-JP
+636019899,YM CONSTANCY,Container Ship,container,SG-JP
+636019901,YM CONTIUNITY,Container Ship,container,SG-JP
+636019924,OCEAN BRAVE,Bulk Carrier,other_cargo,SG-AU
+636019982,YM TRIUMPH,Container Ship,container,SG-JP
+636019983,YM TRUTH,Container Ship,container,SG-JP
+636020097,KRITI KING,tanker (original source stream),tanker,SG-AU
+636020185,SUSANOO HARMONY,Bulk Carrier,other_cargo,SG-AU
+636020213,KMTC YOKOHAMA,Container Ship,container,SG-JP
+636020249,KOHZAN MARU 6,tanker (original source stream),tanker,SG-JP
+636020256,BERGE BINTUMANI,Bulk Carrier,other_cargo,SG-AU
+636020331,ANTWERP,Bulk Carrier,other_cargo,SG-AU
+636020426,STOLT MERCURY,tanker (original source stream),tanker,SG-JP
+636020428,STOLT ARGCN,tanker (original source stream),tanker,SG-JP
+636020437,NEWARK,Container Ship,container,SG-JP
+636020475,ARIES,Container Ship,container,SG-JP
+636020497,MSC TOKYO,Container Ship,container,SG-AU
+636020501,MSC TIANSHAN,Container Ship,container,SG-AU
+636020538,CORNELIA M,Bulk Carrier,other_cargo,SG-JP
+636020648,ALS JUNO,Container Ship,container,SG-AU
+636020702,MSC TIPHAINE,Container Ship,container,SG-JP
+636020715,GOLDEN PRELUDE,tanker (original source stream),tanker,SG-AU
+636020781,MSC LANGSAR,Container Ship,container,SG-AU
+636020782,MSC SHAHAR,Container Ship,container,SG-AU
+636020783,MSC MATTINA,Container Ship,container,SG-AU
+636020848,STELLAR ENGURI,Bulk Carrier,other_cargo,SG-JP
+636020953,MSC ELIZABETH III,Container Ship,container,SG-JP
+636020958,HOPE 1,Bulk Carrier,other_cargo,SG-JP
+636020961,TACOMA TRADER,Container Ship,container,SG-AU
+636020967,ERACLE,Bulk Carrier,other_cargo,SG-AU
+636021013,SFL MAUI,Container Ship,container,SG-AU
+636021031,MSC VAIGA III,Container Ship,container,SG-JP; SG-AU
+636021264,R SKYWAKER,Bulk Carrier,other_cargo,SG-AU
+636090899,CARPATHIA,Container Ship,container,SG-JP
+636090902,CIMBRIA,Container Ship,container,SG-AU
+636090965,MSC TOKYO,Container Ship,container,SG-AU
+636091116,SANTA VANESSA,Container Ship,container,SG-AU
+636091232,MARTINIQUE,Container Ship,container,SG-AU
+636091237,NEWARK,Container Ship,container,SG-JP
+636091310,HANSA DRAKENBURG,Container Ship,container,SG-AU
+636091525,NORTHERN DECISION,Container Ship,container,SG-JP
+636091527,NORTHERN DIAMOND,Container Ship,container,SG-JP; SG-AU
+636091629,HANSA REGENSBURG,Container Ship,container,SG-AU
+636091716,NORTHERN PRECISION,Container Ship,container,SG-AU
+636091848,BUXFAVOURITE,Container Ship,container,SG-JP
+636091916,PORTO,Container Ship,container,SG-AU
+636092137,TILL JACOB,tanker (original source stream),tanker,SG-AU
+636092155,PHILIPP OLDENDORFF,Bulk Carrier,other_cargo,SG-AU
+636092238,VEGA ALPHA,Container Ship,container,SG-JP
+636092313,HR REVOLUTION,General Cargo Ship,other_cargo,SG-AU
+636092331,LILY AUERBACH,General Cargo Ship,other_cargo,SG-AU
+636092552,ARIANE,tanker (original source stream),tanker,SG-JP
+636092600,VOGE EMMA,Bulk Carrier,other_cargo,SG-AU
+636092630,ULTRA DANIELA,Bulk Carrier,other_cargo,SG-AU
+636092675,NORDIC MALMOE,Bulk Carrier,other_cargo,SG-AU
+636092729,SEA FALCON,Bulk Carrier,other_cargo,SG-AU
+636092733,HARVESTER,Bulk Carrier,other_cargo,SG-AU
+636092749,ROBERT OLDENDORFF,Bulk Carrier,other_cargo,SG-AU
+636092811,BBC UTAH,General Cargo Ship,other_cargo,SG-AU
+636092820,VICTOR,Container Ship,container,SG-JP
+636092822,AAL PARIS,General Cargo Ship,other_cargo,SG-AU
+636092864,AS PAULINE,Container Ship,container,SG-JP
+636092869,HANSA EUROPE,Container Ship,container,SG-JP
+636092890,LISA AUERBACH,General Cargo Ship,other_cargo,SG-JP; SG-AU
+636092929,CONTI EVEREST,Container Ship,container,SG-AU
+636092953,CONTI STOCKHOLM,Container Ship,container,SG-AU
+636092965,CELINE OLDENDORFF,Bulk Carrier,other_cargo,SG-AU
+636092992,ELLENSBORG,General Cargo Ship,other_cargo,SG-AU
+636092998,HANSA BITBURG,Container Ship,container,SG-AU
